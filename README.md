@@ -37,6 +37,40 @@ Open the repository in Codex and say: "Use the genealogy-research skill in this 
 - Builds a chronology and a documented source list with exact act/page/file identifiers; explains which archives have been searched and which still need attention.
 - Provides a framework for collaborative contributions, review, duplicate detection, privacy and public release.
 
+
+## Recreate the Family Folio design
+
+**[Explore the live Family Folio site](https://family-folio-83e74.heshiebee.chatgpt.site).** It is the real design inspiration. The screenshots below are from the included fictional design demo, not copied family records.
+
+After your research is ready, [open the design blueprint](design/README.md), copy the prompt at the top and send it to ChatGPT or Codex with your own approved data. It describes the fan chart, sibling colors, profile sheets, document gallery, mobile navigation, map, chronological narrative and URL sharing. Design tokens and a standalone illustrative HTML demo are provided.
+
+### Example screens
+
+**Family tree:** Four ancestor generations, color-coded branches, amber siblings, and floating navigation.
+
+![Desktop fan chart, using fictional data](design/screenshots/fan-desktop.jpg)
+
+**Profile and evidence:** Person detail, relationships, and source preview cards.
+
+![Person detail sheet](design/screenshots/person-detail.jpg)
+
+**Chronological timeline and archive:** Distinct events, source citations, and document previews.
+
+![Timeline view](design/screenshots/timeline.jpg)
+
+![Source gallery with fictional placeholders](design/screenshots/artifacts.jpg)
+
+**Story:** Chronological editorial narrative with inline sources.
+
+![Historical narrative example](design/screenshots/summary.jpg)
+
+**Phone layout:** Centered navigation and compact controls with key data intact.
+
+<img src="design/screenshots/fan-mobile.jpg" width="340" alt="Mobile family tree mockup using fictional data"/>
+
+The [design blueprint](design/README.md), [design tokens](design/tokens.json), and [synthetic visual demo](design/demo.html) are optional reference material. The demo is illustrative, not a production app or a real genealogy archive. No real family documents or people appear in these screenshots.
+
+
 ## Evidence and privacy
 
 No AI workflow guarantees that every document survives, that every archive is searchable, or that a matching name is the right person. The skill distinguishes a possible lead from a documented fact and does not turn a missing-person search into a death claim. The optional validator tests structural integrity, NOT historical truth.
