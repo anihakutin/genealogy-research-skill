@@ -2,7 +2,7 @@
 
 "No stones left unturned" is an auditable coverage goal, not a promise that records exist. For each open question, state search space, what was actually inspected, unresolved barriers, and the next highest-yield route.
 
-For the expanded regional archive and source directory, see [research website directory](resource-catalog.md).
+For archive selection, use [research website directory](resource-catalog.md) and [international archival coverage](international-archives.md). When an initial search stalls, apply [advanced discovery](advanced-discovery.md) to trace emigrant siblings, alternate spellings, unindexed documents and substitute record classes.
 
 ## Build a plan
 

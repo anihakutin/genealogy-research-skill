@@ -38,6 +38,29 @@ Open the repository in Codex and say: "Use the genealogy-research skill in this 
 - Provides a framework for collaborative contributions, review, duplicate detection, privacy and public release.
 
 
+## Geographic and record coverage
+
+The workflow works with any historical family, not only Jewish or Holocaust-era genealogy. Its curated [research website directory](genealogy-research/references/resource-catalog.md) and [international archive directory](genealogy-research/references/international-archives.md) provide country-specific starting points for more than 30 countries, plus cross-border databases.
+
+| Region | Included research routes |
+|---|---|
+| United States | Federal censuses through 1950, immigration and naturalization, passports, military, land, newspapers, state and county vital/probate records, Freedmen's Bureau and tribal-roll finding aids. |
+| Russia, former Russian Empire and USSR | Russian archival fonds, Imperial metric/revision records, WWI and Soviet WWII archives; Ukrainian, Belarusian, Lithuanian, Latvian and Estonian regional repositories. |
+| Central and Eastern Europe | Poland, Hungary, Slovakia, Czechia, Romania, Austria and historic Galicia: civil and religious registers, census, military, local archives and historical jurisdiction guides. |
+| Western and Southern Europe | Germany, France, Italy (including Salerno, Cosenza and Messina military records), Spain, Portugal and the Netherlands, with neighboring cross-border collections. |
+| UK, Ireland and Nordics | England and Wales, Scotland, Northern Ireland, Republic of Ireland, Sweden, Norway and Denmark; parish/civil records, census, probate, land valuation and migration. |
+| North and South America, Oceania | Canada, Mexico, Brazil, Argentina, Australia and New Zealand: immigration, military, census, provincial/state and local civil or church sources. |
+| Israel, Asia and Africa | Israel, India, Japan, China, Philippines, Singapore and South Africa, including national archival portals, selected civil/parish and family-book collections, and Jewish diaspora records. |
+| Holocaust and displacement, worldwide | Yad Vashem, USHMM, Arolsen, JDC, local and national archives, displaced-person files, refugee migration and postwar tracing. |
+
+**Coverage means research pathways, not universal digitization or a guaranteed match.** The skill distinguishes searchable indexes, original records, finding aids and request-only material. Many archives are partial, restricted or require a local-language search. It also guides researchers to additional repositories not listed for a country. No account or paid subscription is required to read the guide; individual repositories may have separate access conditions.
+
+### When a search hits a dead end
+
+The [advanced discovery guide](genealogy-research/references/advanced-discovery.md) covers tracing emigrant siblings to discover their home village, reconstructing spelling variants, searching alternate record classes and unindexed documents, and investigating historical town boundaries, witnesses and neighbors. These strategies never override the requirement to document each relationship.
+
+For further specialized tools, see [Genealogy Agent Skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) by Jacob Cuthbertson ([@ItsCuthulhu](https://x.com/ItsCuthulhu)), which inspired additional US census, Southern Italian, Ulster-Scots, archive-search and surname research pathways. Its independent CLI tools are optional; this package does not bundle them, and the no-code ChatGPT workflow still works without installing anything.
+
 ## Recreate the Family Folio design
 
 **[Explore the live Family Folio site](https://family-folio-83e74.heshiebee.chatgpt.site).** It is the real design inspiration. The screenshots below are from the included fictional design demo, not copied family records.
