@@ -57,7 +57,7 @@ The workflow is not limited to any religion, ancestry, or historical period. Its
 | Israel, Asia and Africa | Israel, India, Japan, China, Philippines, Singapore and South Africa, including national archival portals, selected civil/parish and family-book collections, and Jewish diaspora records. |
 | Holocaust and displacement, worldwide | Yad Vashem, USHMM, Arolsen, JDC, local and national archives, displaced-person files, refugee migration and postwar tracing. |
 
-**Coverage means research pathways, not universal digitization or a guaranteed match.** The skill distinguishes searchable indexes, original records, finding aids and request-only material. Many archives are partial, restricted or require a local-language search. It also guides researchers to additional repositories not listed for a country. No account or paid subscription is required to read the guide; individual repositories may have separate access conditions.
+**Coverage means research pathways, not universal digitization or a guaranteed match.** The skill distinguishes searchable indexes, original records, finding aids and request-only material. Many archives are partial, restricted or require a local-language search. It also guides researchers to additional repositories not listed for a country. No account or paid subscription is required to read the guide; individual repositories may have separate access conditions. With the researcher’s permission, the skill can use or create free archive accounts, and complete a permitted verification challenge once. It stops immediately at a rejection, access block, payment requirement or site-policy restriction, and never bypasses those controls.
 
 ### When a search hits a dead end
 
