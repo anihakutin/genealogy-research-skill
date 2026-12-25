@@ -65,6 +65,10 @@ The [advanced discovery guide](genealogy-research/references/advanced-discovery.
 
 For further specialized tools, see [Genealogy Agent Skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) by Jacob Cuthbertson ([@ItsCuthulhu](https://x.com/ItsCuthulhu)), which inspired additional US census, Southern Italian, Ulster-Scots, archive-search and surname research pathways. Its independent CLI tools are optional; this package does not bundle them, and the no-code ChatGPT workflow still works without installing anything.
 
+### Jewish family-history specialization
+
+The [Jewish research guide](genealogy-research/references/jewish-genealogy.md) explains how to interpret Hebrew gravestones, find patronymics and maternal surnames, reconcile Hebrew dates and historical jurisdictions, search across Yiddish/Hebrew and European-language variants, and use Holocaust testimonies, compensation archives and postwar tracing. It also sets a five-angle minimum before declaring a dead end, distinguishes blocked collections from genuine negatives, and asks for an archive-letter draft in the local language plus translation before any approved outreach. Living relatives’ identifying details stay out of public outputs and archival correspondence.
+
 ## Recreate the Family Folio design
 
 **[Explore the live Family Folio site](https://family-folio-83e74.heshiebee.chatgpt.site).** It is the real design inspiration. The screenshots below are from the included fictional design demo, not copied family records.

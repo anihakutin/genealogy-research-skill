@@ -4,11 +4,13 @@ A practical directory based on the repositories, catalogs, indexes and source le
 
 For broader country-by-country coverage, including US federal/state archives, the Russian Empire, Europe, Canada, Latin America, Oceania and selected Asian and African sources, consult [international archival coverage](international-archives.md). For difficult searches and migration bridges, consult [advanced discovery](advanced-discovery.md).
 
+For Jewish-specific name patterns, gravestone interpretation, calendar and religious-marriage discrepancies, see [Jewish family-history research](jewish-genealogy.md).
+
 ## 1. Holocaust, wartime and displaced-person records
 
 | Website | What to search / how to use |
 |---|---|
-| [Yad Vashem Digital Collections](https://collections.yadvashem.org/en/names) / [documents](https://collections.yadvashem.org/en/documents) | Search victims, survivors, Pages of Testimony, identity-card lists, transport and work registers, original scans. Open the source collection underneath an index; identify the informant and date. A status of "not stated" is not death. |
+| [Yad Vashem Digital Collections](https://collections.yadvashem.org/en/names) / [documents](https://collections.yadvashem.org/en/documents) | Search victims, survivors, Pages of Testimony, identity-card lists, transport and work registers, original scans. Open the source collection underneath an index; identify the informant and date; also search by Page of Testimony submitter for other relatives. A status of "not stated" is not death. |
 | [US Holocaust Memorial Museum name database](https://www.ushmm.org/remember/resources-holocaust-survivors-victims/database-of-holocaust-survivor-and-victim-names) and [collection search](https://collections.ushmm.org/) | Search exact and alternate given names, birth date/place, source lists, index record IDs, linked household members, occupation, ID card and file numbers. Card approval, scheduled appointment, issuance and physical pickup are distinct events. |
 | [USHMM Holocaust Encyclopedia](https://encyclopedia.ushmm.org/) | Historical timelines, contemporaneous persecution, records context and documented deception; not individual ancestry proof. |
 | [Arolsen Archives search](https://collections.arolsen-archives.org/en/search/) / [research](https://arolsen-archives.org/en/archive/research/) / [inquiries](https://arolsen-archives.org/en/archive/inquiry/) | Camp, forced-labor, transport, displaced-person, postwar search inquiries, and original files; save exact object, document and person identifiers. |
@@ -23,6 +25,13 @@ For broader country-by-country coverage, including US federal/state archives, th
 | [Magen David Adom](https://www.mdais.org/en) / [ICRC archives](https://www.icrc.org/en/archives) | Potential historical family-tracing channels; verify current archive procedure, scope and cost before a specifically authorized contact. |
 | [ISPMN Romania](https://www.ispmn.gov.ro/) | Historical scholarship and published lists of wartime survivors and deportees from northern Transylvania; distinguish the underlying questionnaire from later publication. |
 | [EHRI research portal](https://portal.ehri-project.eu/) | Archive and collection discovery for Holocaust research; search archival institutions and document groups, then consult the repository itself. |
+| [USC Shoah Foundation Visual History Archive](https://sfi.usc.edu/vha/access) / [public testimonies](https://sfi.usc.edu/full-length-testimonies) | Survivor and witness testimonies; search public access or institutional holdings, cite interview ID, segment/time and speaker. Some recordings require account or institution access. |
+| [Holocaust.cz victims](https://www.holocaust.cz/en/database-of-victims/) / [digitised documents](https://www.holocaust.cz/en/database-of-digitised-documents/) | Terezín and related persecution records, transport and death documents. Distinguish index from original and documented from falsely recorded cause/date. |
+| [Mapping the Lives](https://mappingthelives.org/) | Nazi-era persecution and residence records including historical address search; check source group and exact identifiers. |
+| [Bundesarchiv online memorial book guide](https://www.bundesarchiv.de/nachricht/ns-verfolgung-von-juedinnen-und-juden-erweiterte-funktionen-im-online-gedenkbuch/) | German Jewish persecution and memorial records; follow the archive's current online book and associated original sources. |
+| [Stolpersteine](https://www.stolpersteine.eu/en/search) | Memorial stones and biographical research; also look for local municipal/community projects. A memorial is not an original civil record. |
+| [Archivportal-D Wiedergutmachung person search guide](https://cms.archivportal-d.de/de/aktuelles/wiedergutmachung/suche-nach-personen-im-themenportal-wiedergutmachung) | German restitution/compensation file discovery, including claims after the war; locate responsible archive and original file, subject to access restrictions. An index listing is not permission to see the file. |
+| [JewishGen Yizkor book database](https://www.jewishgen.org/yizkor/database.html) / [necrology](https://www.jewishgen.org/databases/Yizkor/) | Memorial books, towns and named members; compare actual book page and date with original records and informant. |
 
 ## 2. Civil records, historical locality, census and archive catalogs
 
@@ -78,6 +87,11 @@ For broader country-by-country coverage, including US federal/state archives, th
 | [National Library of Israel](https://www.nli.org.il/en) | Historical newspapers, Hebrew books, manuscripts, catalog entries, rabbinic bibliography and community histories; inspect editions and actual folios. |
 | [Center for Jewish Art, Hebrew University](https://cja.huji.ac.il/) | Jewish art, manuscripts, memorial/printed-object catalog and iconography. Confirm edition, date and title; not lineage proof. |
 | [Avotaynu](https://avotaynuonline.com/) | Jewish genealogy research methods and archive guides, including tracing collections. Secondary guidance, not a primary act. |
+| [JewishGen Worldwide Burial Registry (JOWBR)](https://www.jewishgen.org/databases/cemetery/) / [Hebrew tombstone guide](https://www.jewishgen.org/InfoFiles/Tombstones.html) | Search historic Hebrew names, fathers' names, dates and cemetery/plot, then inspect original stone and burial record. |
+| [BillionGraves](https://billiongraves.com/) | Headstone photos and transcriptions, where available GPS identification; verify inscriptions and avoid publishing precise private information. |
+| [Find a Grave](https://www.findagrave.com/) | Contributor memorials, cemetery entries and photographs. The image/inscription and a contributor's inferred relationship have different evidentiary weight. |
+| [Atlit clandestine immigration center (official site)](https://www.shimur.org/sites/atlit-detention-camp/?lang=en) | Research center and database of clandestine immigrants, activists and volunteers; verify remote access, draft a lookup request for approval if not publicly searchable. |
+| [JewishGen KehilaLinks](https://kehilalinks.jewishgen.org/) | Search by town and landsmanshaft/n (hometown societies): burial societies, community records, migration associations, membership and memorial publications. |
 
 ## 5. Historical books, local press, secondary leads and discovery
 
@@ -94,6 +108,8 @@ For broader country-by-country coverage, including US federal/state archives, th
 | [Academia.edu](https://www.academia.edu/) / [Scribd](https://www.scribd.com/) | Secondary publications and hosted copies; seek the publisher's version or original edition and honor access conditions. |
 | [PagePlace](https://www.pageplace.de/) / [Flipdocs](https://www.flipdocs.com/) | Publisher preview or digitized publication delivery, not authoritative names indexes; identify actual book, article, edition, page and copyright/reproduction terms. |
 | [Jewish community news and blogs](https://bshch.blogspot.com/) | Unverified community notices are leads, not authoritative records. Verify attribution, identity, dates and original records before use. |
+| [Geni](https://www.geni.com/) / [MyHeritage](https://www.myheritage.com/) | Contributor family trees are clues; historical-record collections may include primary source images and indexes. Distinguish them, verify originals and do not assume subscription access. |
+| [GEDBAS](https://genealogienetz.de/gedbas/suche) | German genealogical database and contributed pedigrees; inspect the stated sources rather than infer relationships. |
 
 Some original scan URLs use document delivery hosts (e.g. Yad Vashem assets, JDC names assets, public AWS/Flipdocs and ShulCloud file hosting). They are not independent sources. Do not publish temporary signed URLs, full personal record URLs, private inbox links, original files with unclear rights or access tokens. Prefer a stable repository catalog entry and exact public locator.
 
