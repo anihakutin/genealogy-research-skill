@@ -1,0 +1,4 @@
+interface:
+  display_name: "Genealogy Research"
+  short_description: "Trace families with evidence and careful identity matching"
+  default_prompt: "Use $genealogy-research to build an evidence-backed family lineage, track searches, and identify unresolved questions."

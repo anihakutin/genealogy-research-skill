@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "people": [
+    {
+      "visibility": "private",
+      "id": "p1",
+      "display_name": "Elias Example",
+      "living_status": "unknown"
+    },
+    {
+      "visibility": "private",
+      "id": "p2",
+      "display_name": "Daniel Example",
+      "living_status": "unknown"
+    },
+    {
+      "visibility": "private",
+      "id": "p3",
+      "display_name": "Daniel Example",
+      "living_status": "unknown"
+    }
+  ],
+  "artifacts": [
+    {
+      "visibility": "private",
+      "id": "a1",
+      "label": "Synthetic original",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "rights": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "visibility": "private",
+      "id": "s1",
+      "title": "Synthetic form",
+      "kind": "original",
+      "locator": "Fictional act A",
+      "rights": "unknown",
+      "artifact_ids": [
+        "a1"
+      ]
+    },
+    {
+      "visibility": "private",
+      "id": "s2",
+      "title": "Synthetic index",
+      "kind": "index",
+      "locator": "Fictional record B",
+      "rights": "link_only",
+      "underlying_source_id": "s1"
+    }
+  ],
+  "places": [
+    {
+      "visibility": "private",
+      "id": "l1",
+      "name": "Fictional Town"
+    }
+  ],
+  "assertions": [
+    {
+      "visibility": "private",
+      "id": "c1",
+      "subject_id": "p1",
+      "predicate": "name_in_record",
+      "value": "Elias Example",
+      "status": "documented",
+      "evidence": [
+        {
+          "source_id": "s1",
+          "relation": "supports",
+          "locator": "synthetic page 1"
+        }
+      ],
+      "rationale": "Fictional test evidence.",
+      "review": "approved"
+    },
+    {
+      "visibility": "private",
+      "id": "c2",
+      "subject_id": "p1",
+      "predicate": "name_in_record",
+      "value": "Emil Example",
+      "status": "documented",
+      "evidence": [
+        {
+          "source_id": "s2",
+          "relation": "supports",
+          "locator": "synthetic page 1"
+        }
+      ],
+      "rationale": "Fictional test evidence.",
+      "review": "approved"
+    },
+    {
+      "visibility": "private",
+      "id": "c3",
+      "subject_id": "p1",
+      "predicate": "fate",
+      "value": null,
+      "status": "unknown",
+      "evidence": [],
+      "rationale": "No established later evidence.",
+      "review": "pending"
+    }
+  ],
+  "relationships": [
+    {
+      "visibility": "private",
+      "id": "r1",
+      "from_id": "p1",
+      "to_id": "p2",
+      "type": "parent_of",
+      "status": "documented",
+      "evidence": [
+        {
+          "source_id": "s1",
+          "relation": "supports",
+          "locator": "synthetic page 1"
+        }
+      ],
+      "rationale": "Fictional test evidence.",
+      "review": "approved"
+    }
+  ],
+  "events": [
+    {
+      "visibility": "private",
+      "id": "e1",
+      "type": "application_approval",
+      "participant_ids": [
+        "p1"
+      ],
+      "date": {
+        "text": "15 February 1940",
+        "precision": "day",
+        "start": "1940-02-15",
+        "end": "1940-02-15"
+      },
+      "place_id": "l1",
+      "status": "documented",
+      "evidence": [
+        {
+          "source_id": "s1",
+          "relation": "supports",
+          "locator": "synthetic page 1"
+        }
+      ],
+      "rationale": "Fictional test evidence.",
+      "review": "approved"
+    },
+    {
+      "visibility": "private",
+      "id": "e2",
+      "type": "planned_departure",
+      "participant_ids": [
+        "p1"
+      ],
+      "date": {
+        "text": "unknown date",
+        "precision": "unknown",
+        "start": null,
+        "end": null
+      },
+      "place_id": "l1",
+      "status": "possible",
+      "evidence": [
+        {
+          "source_id": "s2",
+          "relation": "supports",
+          "locator": "synthetic page 1"
+        }
+      ],
+      "rationale": "Fictional test evidence.",
+      "review": "pending"
+    }
+  ],
+  "matches": [
+    {
+      "visibility": "private",
+      "id": "m1",
+      "left_id": "p2",
+      "right_id": "p3",
+      "decision": "different_person",
+      "evidence": [
+        {
+          "source_id": "s1",
+          "relation": "supports",
+          "locator": "synthetic page 1"
+        }
+      ],
+      "rationale": "Synthetic distinct parents.",
+      "review": "approved"
+    }
+  ],
+  "searches": [
+    {
+      "visibility": "private",
+      "id": "q1",
+      "question": "Was departure completed?",
+      "repository": "Fictional archive",
+      "collection": "Fictional departures",
+      "query": "Elias Example",
+      "coverage": "Index 1940 only",
+      "outcome": "searched-no-match",
+      "result_source_ids": [],
+      "checked_at": "2026-01-01",
+      "next_step": "Check original ledger"
+    }
+  ],
+  "submissions": [
+    {
+      "visibility": "private",
+      "id": "sub1",
+      "submitted_at": "2026-01-01",
+      "contributor_ref": "synthetic-contributor",
+      "consent": {
+        "research": true,
+        "publish": false
+      },
+      "artifact_ids": [
+        "a1"
+      ],
+      "status": "reviewed"
+    }
+  ],
+  "reviews": [
+    {
+      "visibility": "private",
+      "id": "rev1",
+      "target_id": "c1",
+      "decision": "approved",
+      "reviewer_ref": "synthetic-reviewer",
+      "reviewed_at": "2026-01-01",
+      "rationale": "Synthetic fixture"
+    }
+  ]
+}
