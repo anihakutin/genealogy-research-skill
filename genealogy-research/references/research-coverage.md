@@ -2,6 +2,8 @@
 
 "No stones left unturned" is an auditable coverage goal, not a promise that records exist. For each open question, state search space, what was actually inspected, unresolved barriers, and the next highest-yield route.
 
+For the expanded regional archive and source directory, see [research website directory](resource-catalog.md).
+
 ## Build a plan
 
 Construct a timeline of known anchors and historical jurisdictions. Determine which institutions created relevant records at that date and which repository holds the originals now. Work out where a person could be recorded independently (birth, marriage, family, death, census, residence, religion, school, occupation, war, displacement, immigration, citizenship, burial). Rank routes by discriminatory value, availability, relevance and user budget. Search exact current and historical locality names, parish/district and neighboring registers, not just country.

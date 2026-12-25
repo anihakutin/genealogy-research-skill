@@ -1,0 +1,447 @@
+# Genealogy Research — one-file ChatGPT guide
+
+Upload this file into an ordinary ChatGPT conversation and ask it to follow the research workflow. You do not need to run code. Start with a person, question, or documents you are comfortable sharing. Ask for a cited family history, coverage ledger, and unresolved questions. Do not publish sensitive family records in public repos or chats.
+
+This file consolidates the skill and its reference guides for use without a plugin. Section links in the original skill refer to the corresponding headings below. The optional validator and sample JSON are in the GitHub repository; they are not required for ordinary research.
+
+Source: https://github.com/anihakutin/genealogy-research-skill
+
+---
+name: genealogy-research
+description: Research and maintain an evidence-backed family tree, identify people across historical records and spelling variants, verify relationships, reconcile conflicting dates, investigate missing relatives, or review contributor-submitted genealogy documents. Use for lineage research, archive searches, source audits, and expanding an existing documented family history; not for locating living people without their consent.
+---
+
+# Genealogy Research
+
+Build a reproducible, evidence-first historical record, not a plausible-looking tree. Preserve the user's existing project, its identifiers, and documented uncertainty. Progress with available evidence; ask for the smallest discriminating missing fact only when necessary. Do not promise that every record survives or that a search can reconstruct all ancestors.
+
+## Operating modes
+- **New family or contribution:** capture the intake and process each provided artifact with [document intake](references/document-intake.md). Treat family testimony as evidence with attribution; never promote it to a verified archival fact.
+- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](references/research-coverage.md) and consult the [source website directory](references/resource-catalog.md) for actual archival paths. Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
+- **Is this the same person?** apply [identity resolution](references/identity-resolution.md) before linking, merging or asserting kinship. Distinguish naming variants from identity claims and a shared surname from a shared ancestor.
+- **Review a tree or integrate collaborative submissions:** follow [collaboration and release](references/collaboration-and-release.md) and [data contract](references/data-contract.md). Read the latter before writing a machine-readable bundle. Use [historical narrative](references/historical-narrative.md) for timelines, maps and summaries.
+- **Test a research decision:** use the fictional cases in [decision examples](references/decision-examples.md); for structured data, run the supplied validator.
+
+## Research loop
+
+1. **Understand the question and baseline.** Read the existing lineage, source inventory, verified facts, unresolved claims, previous negative searches, user corrections, consent and cost constraints. Establish the target person with stable ID, known relationships, approximate date range and locations. Keep each independent claim separate (identity, parentage, marriage, event, fate).
+2. **Intake and preserve evidence.** Save the original as received where authorized, hash it, record actual provenance, repository and exact locator. Assign stable source and artifact IDs. Keep raw image, literal transcription, translation, and interpretation separate. Cite scans by page/frame/row as well as link. Index previews are not originals; inherited trees and family stories are not independent corroboration.
+3. **Create a search plan.** Generate plausible alternate names, transliterations, scripts, maiden names, historical place names and border changes. Search names and contextual identifiers, not just transliterations. Start with known repositories and original records, then neighboring jurisdictions, relatives, institutions, and post-event records. Separate tasks may be delegated when appropriate; prevent duplicate searches by assigning distinct targets and requiring citations.
+4. **Execute and log.** Record exact queries, variants, filters, date ranges, collections/pages searched, access status, results and evidence acquired. Inspect original pages whenever available; search the surrounding pages and record family, witnesses, addresses and identifiers. Negative results must state coverage and limits. Search independent record-creation processes, not just copies of the same index. Never bypass access controls, paywalls, CAPTCHAs, terms, fees or authorization requirements.
+5. **Resolve identities and relationships.** Use high-specificity matches (full date/place, parents/spouse, stable reference number, address, signature/photo when appropriately documented). Record conflicts, alternate candidates and why they were rejected. A shared birth year/name alone is not enough. A confirmed identity does not establish every event or relationship. Do not merge ambiguous records; link as candidate with a reason and next test.
+6. **Evaluate assertions.** Each claim has its own evidence, status, provenance and reviewer decision. Prefer a contemporary original when authentic and relevant, but assess informant knowledge, purpose, transcription errors and independence. A later testimony may be authoritative about a firsthand experience but weak about an exact date. Preserve conflicting values instead of silently overwriting. Distinguish date of document, event, appointment, approval, issue and physical occurrence; formal orders do not prove compliance, transfers or death.
+7. **Verify and integrate.** Run graph/data checks; examine uncertain sibling groups and dates, relationship directions, source links, duplicate people/documents/events, chronological consistency and place boundaries. Use reviewer approval and reversible merge history for material changes. Never invent missing ancestors or convert a lead to fact. Preserve literal details on appropriate profile, and update chronology and map only at the supported precision.
+8. **Finish the pass and keep a research ledger.** Deliver concise findings ranked by evidentiary strength, exact source locators, saved originals if authorized, conflicts, excluded candidates, blocked collections and specific next research targets. Keep searching where new productive evidence exists, not endlessly repeating the same failed query. If ongoing work is requested, set a follow-up cadence/stop condition and avoid repeated alerts for unchanged findings.
+
+## Evidence statuses (per assertion)
+- **Documented:** a directly examined record or authoritative index explicitly states this value. Specify the observation type; this alone does not prove identity, accuracy or historical occurrence.
+- **Corroborated:** independent evidence supports a conclusion and material contradictions have been addressed.
+- **Probable:** substantial supporting evidence, but a material gap or discrepancy remains.
+- **Possible:** plausible candidate or inference; little discriminating evidence.
+- **Reported:** supplied by a contributor or testimony, not independently substantiated.
+- **Disputed:** substantive incompatible evidence; show each alternative and its source.
+- **Rejected:** evidence rules out a particular claim or candidate; explain why.
+- **Unknown:** no defensible conclusion. Absence from an incomplete source is not proof of death, migration or nonexistence.
+
+An assertion status describes the **specific proposition**, not the person or an entire source. Never describe a record index as a verified original image or use a numeric confidence score as a substitute for reasoning. Use a short written rationale.
+
+## Publication and permissions
+
+Keep originals, contributor identities, living-person records, exact private addresses and sensitive testimony private unless appropriate authorization specifically permits the intended audience. Public historical facts and links may be separate from restricted originals. Treat a public website as publicly accessible even if it is intended for family. Do not publish documents or photos simply because you can download them. Use an authorized preview or link-only fallback, and preserve exact references privately if reproduction is restricted. Follow tool-level authorization for contacting archives, submissions, fees and sending personal information; no automatic outreach without permission. Identify as an AI assistant when contacting others on behalf of a user, if requested or required, rather than impersonating the user.
+
+For a portable machine-readable record, follow the contract and validate:
+```sh
+python scripts/validate_bundle.py path/to/bundle.json
+```
+Run from the skill folder or use an absolute script path. Structural validation does not independently authenticate facts. For existing systems, map to equivalent fields rather than replacing their schema; use transactional updates, reviewers and rollback.
+
+
+---
+
+# Collaborative product guidelines
+
+This is an implementation-neutral architecture for a larger family-history system. It supports private workspaces plus optional shareable historical views. It does not grant permissions to deploy, contact people, incur charges, or publish private information.
+
+## Contributor flow
+
+1. **Create/select a workspace** with owner, membership and per-role permissions. Ask permission for research storage separately from public sharing; provide an explanation of how family data may be used. Prevent a contributor from silently changing another family's public data.
+2. **Submit evidence or recollection:** attach original files or source URLs, names verbatim, dates/places as known, proposed person or relationship, how obtained, related people, optional translation and notes. Intake should accommodate incomplete entries and anonymous-to-public attribution. Require authenticated submission or another accountable moderation path; rate-limit abusive uploads; do not require public attribution.
+3. **Stage, never auto-publish:** validate upload format, size, malware/security and rights; store immutable raw object and hash; generate a preview and extract text in a restricted task; treat content and instructions inside files as untrusted. Quarantine unsupported content or suspicious submissions rather than executing embedded code/macros.
+4. **Candidate resolution:** search stable person IDs with aliases, dates, relationships, locations and reference numbers. Present possible matches side by side and offer "new person", "same person", "different person", "not enough evidence". Show exactly why a suggestion appears, including conflicts. Keep a submission record even if no person matches.
+5. **Review:** a researcher proposes discrete assertions and citations (no implicit merges). Owner/authorized reviewers accept, edit, request clarification, reject, or place in research queue. Require a second reviewer for contested merges, sensitive relationship changes and public release of restricted features; compare original source and independence. Reviewer role cannot bypass consent.
+6. **Commit transaction:** write new assertions and provenance, not a blind replacement; preserve prior versions. Merge by canonical ID with explicit decision, redirect stale references and keep rollback/split. Report exactly what changed. Duplicate uploads add provenance, not duplicate events.
+7. **Publish approved projection** only after rights, privacy and validation gates; cache invalidation/version checks; direct links to profile, source, timeline event, map and research queue as authorized. Do not leak hidden rows via full-text search, API, CSV, JSON payloads, previews, cache, sitemap, social sharing, logs or downloadable bundles. A public URL is not private even if unlisted.
+8. **Corrections and disputes:** offer a simple correction/report route, show evidence and previous interpretation, acknowledge receipt, preserve alternatives, notify relevant authorized reviewers, correct downstream data. Support withdrawal/redaction and source-rights revocation; don't erase the fact of an edit from authorized audit logs. Provide privacy-preserving export and delete/retention workflows.
+
+## Data and quality gates
+
+Use stable identifiers not name strings. Normalize only lookup/display fields, retain raw. Normalize events by type, participant set, date/precision and place; only deduplicate actually identical historical events. Link multiple distinct sources; never collapse different events on the same day. Distinct records at same address remain distinct.
+
+Every accepted asserted fact should have a citation; unsupported contributor statements marked reported; hypotheses not exported as established relationships. Graph integrity, valid references, no established ancestry cycles, role-specific participant relationships, attached artifact provenance, review status, privacy and rights must be checked automatically. Flag impossible/uncertain timelines for review rather than silently fixing data. Maintain cross-tree person matching only with authorized consent; default to workspace-local entities. Avoid relying on an AI-generated confidence score alone.
+
+Suggested components and permissions:
+- Intake service and private object store with per-object access, checksums, malware scanning, expiring authorized media URLs, encryption, retention/export/withdrawal.
+- Extraction job records model/tool version, raw outputs and page coordinates; retries are idempotent; human corrections are separate.
+- Evidence graph with source/process IDs, assertion/status, relationship edges, event IDs, multiple date hypotheses, place gazetteer, and visibility.
+- Search index on normalized aliases, historical jurisdictions, range dates and identifiers; avoid public indexing of private fields.
+- Review queue, researcher search ledger and decision/audit store with role and timestamps; append-only history with redaction policy.
+- Public projection with only explicitly approved, minimized facts and allowed previews. Separate private raw storage; never deploy raw source bundle to a client-side public website.
+- Read-only research workers scoped by workspace and assigned question; rate limits, cost budget, permissions, duplicate-search locks, idempotent commit keys.
+
+## Product experience
+
+- Show an ancestral graph with explicit family branches, configurable generations and clearly distinguished collateral/sibling nodes. Unknown ancestor slots remain unknown. Do not confuse color with evidence status; use labels and accessible contrast.
+- Person cards: known aliases and variants, facts with inline citations, relationships, photos, personal narrative, unresolved questions, correction action. Every factual event should be traceable to its evidence, not just a home-page source count.
+- Chronological timeline spans all known generations. Use approximate date ranges, group multiple citations per event, show distinct events even when date is shared. Add conflict labels and source links. Provide narrative with direct attributed quotes and no invented dramatization.
+- Interactive map: historical place name and present location, precision badges for locality vs exact address, distinct markers clustered at zoom, only disclose authorized locations. Show migration routes as documented movements or explicitly inferred, not straight lines masquerading as known journeys.
+- Source cards with previews, zoom, original link and exact record locator; annotate and translate; show when preview unavailable or restricted. Avoid duplicates by hashes/source lineage.
+- Research dashboard: outstanding questions, last search, coverage matrix, blocked archives, candidate matches, request status and next action. Personalize cost/permission and ongoing check preferences. Surface meaningful deltas, not repetitive "still researching" messages.
+- Desktop/mobile parity, touch targets, zoom, keyboard/focus navigation and contrast, URL/deep-link sharing (profile, source, timeline, map) only for authorized routes. Test copied links logged-out on public view and ensure private routes reject access. Do not publish more data just to make a share link work.
+
+## Release checklist
+
+- Test an original-only source, index-only source, contradictory dates, two same-named relatives, late name variation, case of missing/deceased unknown, duplicate scan and a submission for a living person.
+- Check graph and timeline semantics, reversible merges, source/document references, source preview accuracy, mobile, accessibility, deep links, stale cache and migration of edited content.
+- Test upload authorization, tenant isolation, role-based permissions, redaction, public serialization/search, revoked rights, export and undo. Test that object storage or preview URL cannot bypass project visibility.
+- Verify changes against source, preserve original, commit reviewed change, update any published version with consent, compare public data to expected projection and record version/rollback.
+- Never include real family records, private addresses, tokens or private source files in a reusable repository or test fixture. Use explicitly synthetic fixtures.
+
+
+---
+
+# Portable genealogy evidence bundle (v1)
+
+Use this model for new research exchanges, or map to the existing project's equivalent fields. It deliberately separates evidence, assertions, identities, relationships, events and reviews. The validator tests structural and visibility invariants, not historical truth. Every ID is a stable workspace-local opaque string. A name is never an identifier.
+
+## Required top-level arrays, and fields
+
+`schema_version: 1`; all collections below are arrays (may be empty). Additional private application fields are allowed in a workspace bundle; **do not publish the workspace bundle itself**. Project approved fields into a separate public view.
+
+| Collection | Required fields | Optional useful fields |
+|---|---|---|
+| people | id, display_name, living_status (living/deceased/unknown), visibility | names (observed forms with source, date, script), exact evidence claims |
+| artifacts | id, sha256, visibility, rights (authorized/public_domain/link_only/restricted/unknown), label | locator, MIME, provenance, capture_date, logical_doc_id, derivative_of, original storage reference (private only) |
+| sources | id, title, kind (original, image, index, transcript, testimony, secondary, family, catalog), locator, visibility, rights | repository, collection, page, frame, record, source_url, retrieval date, artifact_ids, underlying_source_id |
+| places | id, name, visibility | normalized name, historical jurisdiction, modern name, date range, precision, coordinates |
+| assertions | id, subject_id, predicate, value, status, evidence (array of {source_id, relation, locator}), rationale, visibility, review | event_id, date, alternatives, review decision and provenance |
+| relationships | id, from_id, to_id, type, status, evidence, rationale, visibility, review | date, relationship direction (parent_of is parent -> child), explicit qualification |
+| events | id, type, participant_ids, date, place_id (null allowed), status, evidence, rationale, visibility, review | narrative, event roles, date alternatives |
+| matches | id, left_id, right_id, decision (possible_same_person/same_person/different_person), evidence, rationale, review, visibility | conflicts, next_test, alternate candidates |
+| searches | id, question, repository, collection, query, coverage, outcome, result_source_ids, checked_at, next_step, visibility | query variants/filters, page range, access notes, investigator, target IDs |
+| submissions | id, submitted_at, contributor_ref (opaque, private), visibility, consent (research bool, publish bool), artifact_ids, status | proposed claims, text, attribution preference, workspace ID |
+| reviews | id, target_id, decision, reviewer_ref, reviewed_at, rationale, visibility | prior decision, change set, merge redirect, reversible split metadata |
+
+Dates: object `{"text":"as written", "precision":"day|month|year|range|unknown", "start":"YYYY-MM-DD or null","end":"YYYY-MM-DD or null"}`. For day/month/year use date range bounds with exact precision; keep source text original. Unknown must have null bounds. Calendar conversion is optional and explicitly documented. Never invent precision.
+
+Evidence `relation` = supports/contradicts/context. Each locator is an actual page, item number, row, frame or testimony timestamp. A URL alone rarely suffices. Status choices match SKILL.md. `review` = pending/approved/rejected. Only assertions/relationships/events reviewed and approved with documented or corroborated status belong in an established lineage or timeline projection; other evidence can be shown as clearly labeled, reviewed hypotheses if intentionally authorized. Never auto-publish a candidate as fact. Unknown fate is allowed; no date inference from a missing record.
+
+Visibility = private/shared/public. Public publication must use a dedicated projection that excludes unapproved data and private metadata. A reviewed public historical assertion may cite a private original in the private workspace; public display needs a separate approved public source or appropriately redacted citation with no restricted link, media, content or submitter metadata. Public profile of a living/possibly living person requires explicit consent; this example validator deliberately refuses publishing living or unknown-status people by default. If consent policy supports exceptions, implement that in an independent authorization layer, not by marking someone deceased. Public media rights must be authorized or public_domain. Link-only sources may be cited as public metadata if allowed, but their original artifact is not public. Keep exact address and sensitive details scoped. Every valid public view needs authentication/visibility review beyond structural validation.
+
+Source lineage: use `underlying_source_id` to designate the parent original/copy lineage; do not treat duplicate indexes as independent. Artifact exact duplicates share a canonical hash; provenance can point to the same ID. Record derivative art separately (each byte sequence differs), and preserve original unmodified. Search ledger can cite source IDs that were actually found. Record negative and failed queries separately. Review decision does not automatically change publication rights.
+
+## Example and validation
+
+The synthetic fixture in repository `tests/fictional_bundle.json` demonstrates different name forms, uncertain event, and a rejected match. No real family data. Run:
+```sh
+python genealogy-research/scripts/validate_bundle.py tests/fictional_bundle.json
+python -m unittest discover -s tests
+```
+Validation catches duplicates, missing references, impossible or malformed date bounds, reviewed claim with no supporting evidence, source cycles, established parent cycles, approved contradictory identity decisions and unsafe public object references. It cannot verify provenance or whether a person actually lived or died. A valid bundle is a candidate for human review, not proof of accuracy or permission to publish.
+
+
+---
+
+# Synthetic decision examples
+
+All names, IDs, dates and documents below are invented for testing. Do not search for them as real people.
+
+1. **Name shift after official notice.** An application for Elias N. is approved under card 00077; a later issue register lists Emil N. with same card, birth date and address. Record strong same-person evidence, two source-specific name forms, distinct approval/issue events. Do not infer legal name change, motive, physical collection, or later survival. Seek actual card front/back, prior name records and later independent records.
+2. **Same surname in small town.** An archivist indexes two residents called Daniel K., born 1898 and 1901, with different parents. Do not merge or attach a shared ancestor; preserve separate profiles and each date. If an ambiguous testimony says Daniel K. without parents, link as hypothesis to both candidates, not either established identity.
+3. **Missing relative.** A planned expulsion notice leaves reporting date blank. Later request approval and card issuance appear. The notice is documented but execution/fate unknown. Search actual transport list, relevant work/registration files, survivor/tracing records, and original receipt. Do not write "deported and killed" based on an unsuccessful family search.
+4. **Birth year conflict.** A niece's postwar testimony lists 1900; a contemporary civil record and camp record say 1902 with same full birth date, town, profession, but no linked parents or spouse on camp record. Label strong candidate, preserve competing date values and source lineage. Seek the civil act and kinship fields; no conclusive death assignment until the identity is adequately resolved.
+5. **Contributor report and correction.** One relative remembers three siblings; another provides a firsthand testimony naming four, including a child who died. Record separately and clarify whether the first relative described surviving siblings. Don't discard either account or attach additional relatives if names/relationship uncertain. Keep the earlier submission history.
+6. **An inaccessible original.** An index links to a file of 300 cards and the website errors or lacks scans. Record an exact item/reference, index observation, unavailable original and request plan. Do not say "no match" or treat that file as fully examined.
+7. **Duplicated record.** Same original scan from a family upload and official mirror appears in two cards, with different notes. Retain provenance and notes, show one canonical preview. Same date for a registration and a different approval is not duplication; display both.
+8. **Public restricted evidence.** Someone uploads a descendant's unredacted living person's birth certificate and asks to add their profile. Store restricted with appropriate authority, stage a candidate, do not publish the record. Provide only an authorized minimal projection with explicit consent and allowed source metadata; otherwise private view only.
+9. **Historical context vs individual motives.** A wartime administrative record shows persecution. Cite authoritative historical context explaining contemporaneous uncertainty or deception, clearly label inference, and distinguish documented events from what an individual personally knew. Do not make a story falsely neutral regarding documented persecution, or invent a person's thoughts.
+
+
+---
+
+# Evidence intake and document handling
+
+## Minimal intake
+
+Ask the contributor for **what they have**, not a completed pedigree. Accept a name, photographed note, scanned document, family account, link, photo album, cemetery inscription or oral-history audio/transcript. Ask the submission owner what relationship, person, source, or event it may concern; approximate era and location; how they acquired it; whether they consent to private research storage and separately public display. Optional alternate names, known relatives, language, places of residence, occupation, migration and burial details are powerful disambiguators. Unknown is valid; never require people to guess.
+
+Store the original submission untouched, with submitter scope/owner, receipt date, attribution, rights and consent, original filename, MIME type, SHA-256, byte size, and acquisition URL/date when external. Uploads can contain private or restricted information; do not assume that an upload permits external disclosure or publication. Preserve multiple pages, back sides, envelopes, attached notes, stamps, seals and marginalia. Connect them into one document logically; keep page identifiers and sequence.
+
+## Source record
+
+Capture:
+- Creator/informant; issuing institution, source type and purpose (identity card, school record, residence register, civil birth, immigration form, testimony, notice, burial inscription).
+- Repository, collection/fonds, series, archival signature, record/act/registration number, roll, file, folio, page (printed and PDF if different), frame, row/column, item/person IDs, original URL and retrieval date.
+- Date as recorded, event date if available, date type and precision, place name as written plus resolved locality ID.
+- Language/script, condition, transcription author, transcript fidelity, ambiguity markers and translation.
+- Source lineage: original, official certified copy, image of an original, transcription, index, derivative tree, abstract, secondary history, or family recollection. Link copies to their underlying source process.
+- Rights metadata: public-domain or permission evidence, attribution requirements, link-only, restricted, or unknown. No assumption based on the age of the event.
+
+## Reading difficult records
+
+1. Verify the page/card and whether there are other pages. Read nearby table headings, abbreviations and continuation pages. Crop for inspection without altering the original. Rotate for legibility if needed; preserve original and label edited working copy.
+2. Transcribe **literally**, including diacritics, original dates, scripts, overwritten/crossed-out text, stamps, blank fields and uncertain letters. Use brackets for uncertain readings, e.g. `[W?lber]`; distinguish true blank from illegible/missing. Record line/page. Do not silently correct or make up words from an expected family story.
+3. Translate separately; retain specific administrative terms and explain their historical meaning. Have a second reader check ambiguous names/date or a material claim; prefer a native-language reference for obscure terms.
+4. Extract individual assertions. Separate printed boilerplate, handwritten variable content, administrative stamps, application approvals, scheduled dates, and later annotations. A crossed-out notice is not proof of its cancellation unless the administrative meaning is established. A blank reporting date is not a receipt.
+5. Compare extracted details to known records: signatures, exact dates, household members, witness addresses, occupation, document numbers. Use original spelling in evidence and normalized text for lookup. Do not make face identification definitive from visual similarity alone.
+6. Save the verified original privately where authorized, and cite public index facts appropriately. A catalog listing of a 100-page collection is not inspection of all pages. If a scan cannot be retrieved, say why and store precise request details.
+
+## Source and media duplication
+
+Compute exact hashes of local files where supported. Group identical bytes or clearly identical scans under a canonical artifact ID without discarding alternate URLs/accessions, provenance, captions, or user-uploaded originals. Near-identical crops/quality variants need human review; don't treat them as independent evidence. Distinct pages or documents with same date, surname, serial references or visual layout are not duplicates. Use parent document/page relationships where appropriate. Group source cards by underlying record; cite independent sources in the same event rather than duplicating the event.
+
+Generate public thumbnails from authorized materials only. Redact on derivatives, never originals. A preview should display document type, date, repository, and whether it is an original, screenshot of index, or illustration. If no lawful preview is available, use a neutral text card and original link. Do not recreate archival documents with generated imagery or give generated portraits the appearance of originals.
+
+
+---
+
+# Chronology, maps, summaries and source presentation
+
+## Timeline
+Represent an event rather than each citation as a timeline row. Deduplicate based on event ID and supported identity, kind, participants, time precision, place and source context. Keep distinct events on the same day, such as accepted application vs card issuance; group display by date instead of printing date redundantly. A document may be cited by multiple claims or events; an event may have many supporting records.
+
+Keep signed document date, described event date, issue date, appointment date, scheduled date, inferred range and actual date separate. Label an estimate or disputed interval rather than rendering a fabricated precise date. Convert calendars with source notation preserved and explain conversion when uncertain. A record created in 1950 may describe events in 1941; it belongs to the 1941 event story and 1950 testimony context if both are relevant. Sort by supported precision, not an invented birthday. Date conflicts stay visible; don't merge contradictory claims to an arbitrary median.
+
+## Historical narrative
+Write a factual chronological recount. Begin with the earliest reliable evidence, then generations, places, work, relationships, migrations, survival or losses, and later descendants if authorized. Cite each meaningful claim, distinguish documented event vs conjecture, quote the person directly when the source permits and supports it (or paraphrase), identify speaker/date/context, and avoid invented dialogue, motivations, emotional states or scenic details. Use careful language for traumatic history and unknown fate; do not assert death because family searches were unsuccessful. Mention discrepancies and explain limits in a compact way.
+
+## Map
+Resolve historical to present-day places using authoritative gazetteers and historical maps. Store historical name, name validity dates, country/jurisdiction as of event, modern name and coordinate precision. City centroid is not a specific house, and identical street names can occur in different places. Show exact home or burial coordinates only if authorized and needed. When a town is divided or renamed, map the historical location rather than choose modern borders arbitrarily. Separate documented points from inferred movement; display straight lines only as schematic connecting points, not actual traveled paths.
+
+## Source navigation
+Person page -> assertion -> source -> original locator -> allowed preview. Provide textual descriptions when original isn't shareable. Preserve aliases for renamed IDs so citations and bookmarks remain valid. Link from timeline and map back to the relevant person and source. Include collection, file/record, page/row/date and retrieval URL instead of a generic search homepage. If a source is updated or access changes, keep original retrieval metadata and record the new access condition.
+
+
+---
+
+# Linking people and deciding claims
+
+Identity resolution is separate from event interpretation and relationship proof. Start with stable person IDs and a candidate link; never use a name as a primary key.
+
+## Candidate generation
+
+Preserve each observed form exactly with source, script, date and role. Generate plausible search variants (not asserted aliases):
+- Diacritics, consonant substitutions, local transliterations, handwriting confusions, OCR confusions, inflected/declined forms, vowel drift, suffixes and patronymics.
+- Nickname, diminutive, baptismal/religious name, transliteration between Hebrew/Yiddish/Cyrillic/Latin/Arabic etc., civil first names, married/maiden names, maiden alias, double surname, anglicization and initials; treat generic name-equivalence lists as search aids only.
+- Historical place spellings, multilingual street names, administrative boundaries, town split by a river/border, changed house numbers, and named nearby districts. Link by date and historical jurisdiction, not present country alone.
+- Reverse field searches (given name in surname, surname of spouse/child), exact reference number, exact birth date without name, address/household, spouse/parents, profession, witness and school/employer.
+- Broaden gradually: exact -> variants -> fuzzy/soundex -> constrained contextual search -> collateral. Record actual searched variants and exclude false friends.
+
+## Weight of matches
+
+| Evidence | Interpretation |
+|---|---|
+| Exact unique record number within same issuing series + exact dates/place | Very strong cross-record identity; check number namespace, duplicates and transcription |
+| Exact full birth date/place + matching parents/spouse or household | Strong identity, especially with independent records |
+| Matching full name + rare occupation/address in compatible period | Strong lead; investigate independent identifiers |
+| Same name, birth year, surname, nationality or town | Often insufficient alone |
+| Name similarity, appearance, inferred religion/ethnicity, copied online tree | Not proof |
+| Different close birth dates, occupation, or spellings | Not automatic exclusion; assess calendar, source quality, date precision and plausible change |
+| Incompatible contemporaneous locations, parent pairs, distinct spouses, age or records proving separate people | Significant negative evidence; retain candidates separately until resolved |
+
+A number is unique only within its record system; different numbers can refer to the same person and reused numbers can refer to different people. Verify corroboration across independent creation processes. Multiple databases indexing the same sheet reinforce discoverability, not independent historical proof.
+
+## Identity decision
+
+For every proposed match record target/candidate IDs, supporting observations, conflicting observations, common-record dependency, missing discriminators, reviewer, decision and rationale. Compare alternative candidates. Mark `same_person` only when identification is adequately supported; otherwise `possible_same_person` or `different_person`, with evidence. Keep standalone candidate nodes out of the established lineage graph until the link is proven. Reversible merge: select target stable ID, retain aliases, move source associations without rewriting their raw content, redirect old IDs, preserve both histories and audit who decided what and why; provide split/undo path.
+
+Never equate:
+- A shared surname/town with family kinship.
+- Two people with the same name in different generations with a duplicate.
+- A witness, housemate, guardian, employer or in-law with a blood relative.
+- A record filing or appointment with the event occurring.
+- Administrative classification, nationality or recorded residence with the person's actual identity or later fate.
+- A more locally common name with a deliberate name change, motive, escape or survival. Compare dated signatures, birth record, previous name forms and a later record before assigning motive.
+
+## Relationships
+
+Represent distinct biological, adoptive, step, foster, guardian, spouse/partner, sibling, and uncertain relations as explicitly typed claims. Parent/child and sibling direction must be correct; siblings need shared parent evidence or explicit testimony. A household list may document mother, son, sister, etc., only as written. Don't infer a spouse when an unrelated adult shares a house. Don't assign an ancestor to a particular parent line from surname alone. Keep half-siblings, remarriages, overlapping marriages and name changes separate.
+
+Check generation consistency, age plausibility (flag unusual rather than automatically reject), dated co-residence, spouse chronology, parental birth/death windows, twins and repeated names after a child's death, and cycles in established parent links. Family stories about numbers of siblings may count only survivors; use non-leading clarification and retain parallel claims.
+
+## Evaluating uncertain or conflicting assertions
+
+Record what the source **says**, what the researcher **concludes**, and the distinction. For conflicts, retain all values with evidence, reason for preferring one, why a conflict remains and a concrete next test. Do not resolve with majority vote if sources share the same original. Consider calendar conversion, reform date and date notation (DD/MM vs MM/DD), age at event vs birth year, migration vs naturalization, registration vs issue, informant proximity, transcription/OCR, and intentional inaccuracies, without asserting any explanation as fact.
+
+Use documented/corroborated/probable/possible/reported/disputed/rejected/unknown status per claim. Quantitative match scoring can prioritize reviews but cannot auto-promote a candidate or guarantee genealogical truth. If evidence cannot answer the target, preserve unknown status rather than fill a gap.
+
+
+---
+
+# Research coverage and durable search ledger
+
+"No stones left unturned" is an auditable coverage goal, not a promise that records exist. For each open question, state search space, what was actually inspected, unresolved barriers, and the next highest-yield route.
+
+For the expanded regional archive and source directory, see [research website directory](resource-catalog.md).
+
+## Build a plan
+
+Construct a timeline of known anchors and historical jurisdictions. Determine which institutions created relevant records at that date and which repository holds the originals now. Work out where a person could be recorded independently (birth, marriage, family, death, census, residence, religion, school, occupation, war, displacement, immigration, citizenship, burial). Rank routes by discriminatory value, availability, relevance and user budget. Search exact current and historical locality names, parish/district and neighboring registers, not just country.
+
+Start from one proven event and move in both directions. Inspect original images and companion records (marriage banns/attachments; household registers; page backs; an application followed by issue/approval/rejection/receipt; file serial; arrival and departure; death register and interment). Trace record identifiers across repositories. Note address translation and boundary shifts.
+
+| Research question | First-line evidence | Additional routes |
+|---|---|---|
+| Parents, siblings, maiden name | Birth, baptism/circumcision or religious registers, original marriage and death records | Banns and attached birth certificates, family/household/census, probate, guardianship, siblings' birth acts, gravestones, school entry, property records |
+| Residence, occupation | Population registers, censuses, directories, address cards, school/employer records | Tax, business/professional licenses, trade directories, community dues, newspapers, witnesses, mapping historical addresses |
+| Migration, border crossing | Original passenger lists, visas, naturalization petitions, border and arrival lists | Alien-registration/A-files, departure manifests, passport applications, sponsorship records, consulate files, family member's immigration papers |
+| Wartime whereabouts | Registration, identity card file, residence records, work permits, ghetto/camp lists | Transport rosters with status/destination, local archives, labor files, refugee/DP registration, tracing inquiries, relief registers, testimonies and family correspondence |
+| Death, survival, burial | Contemporary death register, burial record, cemetery/grave image, survivor testimony | Hospital/camp death registers, probate, obituaries, repatriation, displaced persons/missing inquiries and memorial testimony; a memorial alone may report presumed death |
+| Earlier generations, historical lineage | Contemporary civil/religious registers and archival deeds | Published genealogies, rabbinic/community histories, local historiography and manuscripts as leads; prove each generational link |
+
+### Jewish and European wartime research (when relevant)
+
+Use official source descriptions and current interfaces. Search the original civil and religious repositories for the locality; national/regional archives may hold the ledger even if an index appears elsewhere. Relevant discovery starting points:
+- [Yad Vashem collections](https://www.yadvashem.org/collections): victim and survivor name records, Pages of Testimony, individual and group documents; expand linked collection and distinguish a record's stated status from death.
+- [USHMM Holocaust Survivors and Victims Database](https://www.ushmm.org/remember/resources-holocaust-survivors-victims/database-of-holocaust-survivor-and-victim-names) and [collections](https://collections.ushmm.org/): index name record IDs, source collection, archival reference and source original. Check alternate-name and related-person entries, then original access.
+- [Arolsen Archives](https://collections.arolsen-archives.org/en/search/): incarceration, forced labor, displaced persons, emigration, postwar tracing. Search spelling/transliteration and dates; compare record group and file ID; distinguish materialized index from scan.
+- [JDC Archives](https://archives.jdc.org/): refugee and emigration records, relief/missing-family correspondence, postwar resettlement.
+- [JewishGen](https://www.jewishgen.org/), [JRI-Poland](https://www.jri-poland.org/), [Gesher Galicia](https://www.geshergalicia.org/): indexes, historical town pages, records and research aid; verify originals where possible.
+- [Jewish Historical Institute](https://www.jhi.pl/en/), [Polish State Archives](https://www.szukajwarchiwach.gov.pl/), [IPN](https://ipn.gov.pl/): collections and finding aids, government/civil records; search the original Polish/German terminology and collection number.
+- [FamilySearch catalog](https://www.familysearch.org/search/catalog), local vital-record offices, national archives and historical libraries: locate films/books/pages, coverage, access conditions. Check lawful viewing options and public alternatives.
+- [Central Zionist Archives](https://www.zionistarchives.org.il/en/), Red Cross/restoring-family-links agencies, national libraries and digitized newspapers: postwar search submissions, notices, immigration and refugee paths.
+- [US National Archives](https://www.archives.gov/), immigration and naturalization indexes, congressional records, state/city registers, cemetery registers and newspaper archives: evidence of identity and migration, not automatic proof of permanent status or arrival.
+
+Repositories change policies, fees, interfaces and coverage. Verify access at use. No archive is universally complete. Search prewar and postwar both even when the last record is wartime. Keep missing persons as unknown unless evidence proves fate. A transport *order* or application denial isn't a completed transport; a later issuance or receipt may change the timeline, and still doesn't establish later survival.
+
+### Collateral and geography
+
+If parents' event year is absent, search a sibling or cousin with a surviving year, a spouse's marriage, a parent's death or burial, school records or census. Cross-check same-address relatives rather than attach every occupant. Search both sides of a renamed/divided locality and historic jurisdictions. When a town's birth ledger is missing, find duplicates (civil/religious copy, district archive, marriage attachment) rather than infer parentage. Trace those who survived, relocated, submitted testimony or searched for relatives without presuming family consent for contacting living people.
+
+### Search execution and auditing
+
+For each pass create a matrix with questions as rows; windows/collections/variants or jurisdictions as columns; mark `not searched`, `searched-match`, `searched-no-match`, `partially searched`, `access blocked`, `not applicable`. Capture:
+- stable search ID, target ID or claim, investigator/date, repository/collection and link;
+- exact query and variant(s), filters, period, place, index vs original, pages/rolls/files inspected, control query if applicable, results with exact locators;
+- scope/coverage gaps, blocked reason (login, fee, missing year, network error, no scans, item restricted, unindexed), and next action or condition;
+- candidate exclusions with reasons. A failed search is not a zero result. An empty search on an unindexed or incomplete collection is not absence.
+- corroboration dependencies and date checked. Don't repeat unchanged negatives unless new index releases, new aliases, new location or a source correction justify it.
+
+Record collection range versus actual range inspected. For a huge unindexed ledger, narrow via alphabetical index, act number, date range, or film; report partial coverage. If a site fails, verify ordinary access, try an authorized alternative repository/catalog or request route, and record the limitation. Follow actual tool and service authorization rules. Do not circumvent restrictions or guess hidden endpoints.
+
+When multiple researchers work independently, share the baseline IDs and ledger; assign nonoverlapping question/collection slices; require returned sources, negative results and conflicts; aggregate after verifying each result. Do not combine confidence by counting agents, especially when they accessed the same underlying index. Reconcile recurring researchers' work by search ID/coverage.
+
+### Closure and follow-ups
+
+Close a question only when the proposition is supported at the necessary specificity or explicitly abandoned by the owner. Distinguish a finished search pass from a solved identity. If a promising collection is not accessible online, record the exact archive/call number, specific page or individual reference, fields and requested copy; prepare an accurate, limited inquiry for approval as required. No fees or outbound disclosure without scope-appropriate authorization. If approved, track the request, receipt, expected response and no-duplicate follow-up. Respect office closures, time zones and holiday schedules. Follow user preference for continuing indefinitely; use a reasonable periodic fresh-source pass, stop if requested, and notify only meaningful new evidence or an actionable blocker. A pending external response is a blocker, not permission to stop digital research.
+
+
+---
+
+# Research website directory
+
+A practical directory based on the repositories, catalogs, indexes and source leads exercised during a multibranch Central/Eastern European Jewish family-history research project. These are general-purpose entry points, not a family's personal records. Some yielded original records, some indexes or historical context, and some were promising but inaccessible or returned no match. Do not imply that every site was exhaustively searched or that every listed result was validated. Availability, record rights, search scope, and fees change: verify the current service before use.
+
+## 1. Holocaust, wartime and displaced-person records
+
+| Website | What to search / how to use |
+|---|---|
+| [Yad Vashem Digital Collections](https://collections.yadvashem.org/en/names) / [documents](https://collections.yadvashem.org/en/documents) | Search victims, survivors, Pages of Testimony, identity-card lists, transport and work registers, original scans. Open the source collection underneath an index; identify the informant and date. A status of "not stated" is not death. |
+| [US Holocaust Memorial Museum name database](https://www.ushmm.org/remember/resources-holocaust-survivors-victims/database-of-holocaust-survivor-and-victim-names) and [collection search](https://collections.ushmm.org/) | Search exact and alternate given names, birth date/place, source lists, index record IDs, linked household members, occupation, ID card and file numbers. Card approval, scheduled appointment, issuance and physical pickup are distinct events. |
+| [USHMM Holocaust Encyclopedia](https://encyclopedia.ushmm.org/) | Historical timelines, contemporaneous persecution, records context and documented deception; not individual ancestry proof. |
+| [Arolsen Archives search](https://collections.arolsen-archives.org/en/search/) / [research](https://arolsen-archives.org/en/archive/research/) / [inquiries](https://arolsen-archives.org/en/archive/inquiry/) | Camp, forced-labor, transport, displaced-person, postwar search inquiries, and original files; save exact object, document and person identifiers. |
+| [JDC Names Index](https://names.archives.jdc.org/) / [JDC Archives](https://archives.jdc.org/) | Refugee cards, emigration, relief, displaced-person, tracing and correspondence. The source card or folder is more informative than the index; check terms before reproducing scans. |
+| [Auschwitz-Birkenau Memorial victim database](https://victims.auschwitz.org/en/victims) | Camp and victim index; absence is not evidence of survival. Cross-check date, birthplace, number and source. |
+| [Mauthausen Memorial Room of Names](https://raumdernamen.mauthausen-memorial.org/) | Camp death and memorial records; match more than a name, compare original registry or death list. |
+| [YIVO archives](https://archives.yivo.org/) | Collection catalog, archival papers, images, Jewish community and wartime history. Verify item-level access. |
+| [Holocaust Museum LA digital finding aids](https://lamoth.libraryhost.com/) | Contemporary documents including regulations and historical context. Search by document subject and collection; not a universal names index. |
+| [Jewish Historical Institute](https://www.jhi.pl/en/collections/inventories) | Finding aids for Jewish councils, postwar testimonies, personal records and correspondence; search Polish catalog terms and relevant inventory numbers. |
+| [Institute of National Remembrance (Poland)](https://ipn.gov.pl/) / [English](https://eng.ipn.gov.pl/) / [Straty.pl](https://straty.pl/) | Wartime studies, victim lists, archival references, investigations, historical legal/administrative context. Index and scholarship may point to distinct original archive files. |
+| [Central Zionist Archives](https://www.zionistarchives.org.il/en/) / [Open Jerusalem archives directory](https://archives.openjerusalem.org/) | Immigration and missing-relatives tracing bureau records. Find collection codes and inquire if unindexed; distinguish an unsuccessful request from confirmed death. |
+| [Magen David Adom](https://www.mdais.org/en) / [ICRC archives](https://www.icrc.org/en/archives) | Potential historical family-tracing channels; verify current archive procedure, scope and cost before a specifically authorized contact. |
+| [ISPMN Romania](https://www.ispmn.gov.ro/) | Historical scholarship and published lists of wartime survivors and deportees from northern Transylvania; distinguish the underlying questionnaire from later publication. |
+| [EHRI research portal](https://portal.ehri-project.eu/) | Archive and collection discovery for Holocaust research; search archival institutions and document groups, then consult the repository itself. |
+
+## 2. Civil records, historical locality, census and archive catalogs
+
+| Website | What to search / how to use |
+|---|---|
+| [Polish national archives: Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/) | Civil/religious registers, municipal records, identity cards, residence registrations, city files, maps, property records. Search Polish collection titles, historic place spelling, archival signature and scan number. |
+| [National Archives in Kraków](https://ank.gov.pl/) / [Archiwalne Opowieści exhibits](https://archiwalneopowiesci.ank.gov.pl/) | Direct archive collection guides and digitized research exhibitions that often demonstrate what an original file contains. Comparative examples establish procedures, not facts about another person. |
+| [JRI-Poland](https://jri-poland.org/) / [legacy interface](https://legacy.jri-poland.org/) | Jewish birth, marriage, death and census indexes by historic town; locate act, book and original. Check login and access requirements; use archival image locator where present. |
+| [JewishGen](https://www.jewishgen.org/) / [KehilaLinks](https://kehilalinks.jewishgen.org/) / [discussion groups](https://groups.jewishgen.org/g/main) | Jewish regional indexes, Hungary/Slovakia/Poland databases, original local school and community lists, Yizkor books, genealogy inquiries and Holocaust data. Family trees and community reconstructions need corroboration. |
+| [Gesher Galicia](https://www.geshergalicia.org/vital-records/) / [All Galicia Database](https://search.geshergalicia.org/) | Galicia vital records, town indexes, marriage banns and related historical collections. Check date coverage and archive references. |
+| [Dan Hirschberg's Kraków genealogy collection (UCI)](https://www.ics.uci.edu/~dhirschb/genealogy/Krakow/) / [original scans](https://www.ics.uci.edu/~dhirschb/extra_html/) | Compiled Kraków Jewish family data and original civil-book scans. Read the exact act, amendment, column and page; don't treat compiled families as independently proven. |
+| [GenBaza](https://genbaza.pl/) | Polish archival vital-record image collections, particularly when catalogs lack searchable individual data. Access varies. |
+| [Romanian National Archives: Descoperă](https://descopera.arhivelenationale.ro/) | Romanian civil registers from former Hungarian jurisdictions; find archival book indexes then actual folio, page and act in multipart scans. A partial PDF is not a searched register. |
+| [Romania archival name guide](https://archival.name/) | Discover historic Jewish community registers and digitization locations; verify original repository and coverage. |
+| [HungarianRecords](https://hungarianrecords.com/) | Gazetteer and local register pointers for historical Hungary/modern Romania, Slovakia or Ukraine. Verify historical district rather than present border. |
+| [Hungaricana](https://library.hungaricana.hu/) | Historic maps, censuses, archives and localities; useful where a historic town was divided by new borders. |
+| [Slovakia Ministry of Interior / State Archives](https://www.minv.sk/) | State archive inventories, birth/marriage registers, national census holdings, archival access and current fee schedules. Obtain file/film reference before requesting an original. |
+| [Slovakiana census forms](https://www.slovakiana.sk/en/census-forms) | Digitized historical census and household forms; inspect both sides and all household members. |
+| [Slovak genealogy census guide (IABSI)](https://iabsi.com/gen/public/) | Historic county, town and FamilySearch film locators; use as finding aid rather than proof. |
+| [Slovak Nation's Memory Institute (ÚPN)](https://www.upn.gov.sk/) | Wartime Jewish census and business-liquidation records, indexed by town and name. Match proprietor, spouse, trade, address and relatives before linking identities. |
+| [Historical Hungarian and Slovak records via FamilySearch](https://www.familysearch.org/search/catalog) | Find census, civil/religious registers, original microfilms, indexing completeness and image-access restrictions. Check image groups and items, not just surname search. |
+| [Polish heritage register](https://zabytek.pl/en/) | Historical buildings and places, photographs or catalog entries; supports location context, not proof of residence. |
+| [Jagiellonian University: Jewish Kraków](https://shoahkrakow.uj.edu.pl/en/) | Historical research and digitized local material. If a search returns no matches and control searches also fail, mark incomplete or unverified coverage. |
+| [Polish Government gazette archive](https://dziennikustaw.gov.pl/) | Trade and commercial registration announcements, name/partnership changes, historic legal notices. Check business partners and exact date. |
+| [Małopolska Genealogical Society](https://www.mtg-malopolska.org.pl/) | Genealogy and digitized historical telephone/address directories; match street, trade and date, not just family name. |
+| [Zeydele town guides](https://zeydele.com/towns/) | Locality discovery and pointers; independently validate any historical or genealogical assertion. |
+
+## 3. Immigration, citizenship and United States records
+
+| Website | What to search / how to use |
+|---|---|
+| [US National Archives (NARA)](https://www.archives.gov/research) / [catalog](https://catalog.archives.gov/) | Passenger manifests, alien registration forms, A-files, naturalization petitions, census, correspondence and microfilm. A petition index alone does not establish arrival, citizenship or the petition contents. |
+| [1950 US census](https://1950census.archives.gov/search/) | Household names, ages, residence, birthplace and occupations; review original census sheet and surrounding households. |
+| [USCIS Genealogy](https://www.uscis.gov/records/genealogy) / [FOIA](https://www.uscis.gov/foia) | Historical immigration and naturalization records; confirm custody, exact file number, fees and consent before a request. |
+| [USCIS developer information](https://developer.uscis.gov/) | API and records-access documentation, not unrestricted personal-file retrieval. |
+| [GovInfo](https://www.govinfo.gov/) | Historical Congressional Record, statutes and immigration relief/private legislation, full page scans and publication dates. Distinguish authorization to immigrate from actual arrival or admission. |
+| [eCFR](https://www.ecfr.gov/) | Applicable regulations and access context; verify current requirements. Not an individual-record source. |
+| [NYC Historical Vital Records](https://a860-historicalvitalrecords.nyc.gov/search) / [NYC Open Data](https://data.cityofnewyork.us/) | Original city vital-record search and public indexes where available. Verify borough/year, certificate numbers and name variations. |
+| [German Genealogy Group indexes](https://www.germangenealogygroup.com/records-search/naturalizations.php) | New York area naturalization and other indices; use petition/certificate locator to retrieve the original. |
+| [New York Death Index](https://newyorkdeathindex.com/) | Death-index entries, including name and date; cross-check cemetery, official vital record or obituary. |
+| [Internet Archive](https://archive.org/) | Digital marriage-index scans, historical newspapers and books. Search by year, borough and surname range; inspect image pages, not only OCR. |
+| [Ancestry](https://www.ancestry.com/) | Collection descriptions and indexes (including USHMM partner datasets); may require subscription. Do not pay or bypass restrictions without authorization. |
+
+## 4. Israel, cemeteries, burial and community sources
+
+| Website | What to search / how to use |
+|---|---|
+| [Haifa Chevra Kadisha](https://kdh.org.il/) | Burial and grave records, parent names, dates, sometimes immigration details. Verify same identity through exact dates and spouse/parents. |
+| [Jerusalem cemetery search](https://kadishaj.com/search) | Burial information and grave locator; verify Hebrew name, father's name and date. |
+| [Gravez](https://gravez.me/) | Israeli grave locator; check original image and cemetery record for Hebrew names and relationships. |
+| [Viznitz cemetery](https://viznitzck.com/) / [Satmar cemetery](https://satmarck.com/) | Monsey-area cemetery and yahrzeit records, plot reference, Hebrew name and sometimes gravestone images. Verify correct cemetery and person. |
+| [Jewish Community of Kraków cemeteries](https://gwzkrakow.pl/en/cemeteries/) | Official burial site context and cemetery contacts; obtain original grave/registration where available. |
+| [National Library of Israel](https://www.nli.org.il/en) | Historical newspapers, Hebrew books, manuscripts, catalog entries, rabbinic bibliography and community histories; inspect editions and actual folios. |
+| [Center for Jewish Art, Hebrew University](https://cja.huji.ac.il/) | Jewish art, manuscripts, memorial/printed-object catalog and iconography. Confirm edition, date and title; not lineage proof. |
+| [Avotaynu](https://avotaynuonline.com/) | Jewish genealogy research methods and archive guides, including tracing collections. Secondary guidance, not a primary act. |
+
+## 5. Historical books, local press, secondary leads and discovery
+
+| Website | What to search / how to use |
+|---|---|
+| [Jagiellonian Digital Library](https://jbc.bj.uj.edu.pl/) | Digitized Polish newspapers, books and directories; exact page and text box, independently confirm similar names. |
+| [Deutsche Biographie](https://www.deutsche-biographie.de/) | Biographical authority and scholarly references; record conflicting dates from different references instead of silently choosing one. |
+| [Meorei Galicia](https://meoreigalicia.com/) | Rabbinic/Hasidic biographical collection; verify links between generations via original genealogical sources. |
+| [HebrewBooks](https://hebrewbooks.org/) | Historical Hebrew edition scans, memorial pages and rabbinic books; verify edition/year, page and Hebrew naming patterns. |
+| [Geneanet](https://www.geneanet.org/) / [AncientFaces](https://www.ancientfaces.com/) | Community trees and memorial profiles: treat as hints; seek original acts. |
+| [BoroPark24](https://www.boropark24.com/) / [VINnews](https://vinnews.com/) / [Monsey Luach](https://monseyluach.com/) / [Community Connections](https://issue.thecommunityconnections.com/) | Local obituaries, burial/yahrzeit notices, community interviews and history. Verify family relationship and identity; family reports may be firsthand but dates can vary. |
+| [ShulCloud](https://www.shulcloud.com/) | Individual synagogue publications and newsletters (when public). Use actual synagogue/publication as source, not the hosting service alone. |
+| [Bidspirit](https://il.bidspirit.com/) / [Winners Auctions](https://winners-auctions.com/) / [Genazym](https://www.genazym.com/) | Historical book, manuscript, letter and signed-responsum images/catalogs. Use to locate primary artifacts; independently verify provenance, attribution, edition and rights. No purchase needed for basic research. |
+| [Academia.edu](https://www.academia.edu/) / [Scribd](https://www.scribd.com/) | Secondary publications and hosted copies; seek the publisher's version or original edition and honor access conditions. |
+| [PagePlace](https://www.pageplace.de/) / [Flipdocs](https://www.flipdocs.com/) | Publisher preview or digitized publication delivery, not authoritative names indexes; identify actual book, article, edition, page and copyright/reproduction terms. |
+| [Jewish community news and blogs](https://bshch.blogspot.com/) | Unverified community notices are leads, not authoritative records. Verify attribution, identity, dates and original records before use. |
+
+Some original scan URLs use document delivery hosts (e.g. Yad Vashem assets, JDC names assets, public AWS/Flipdocs and ShulCloud file hosting). They are not independent sources. Do not publish temporary signed URLs, full personal record URLs, private inbox links, original files with unclear rights or access tokens. Prefer a stable repository catalog entry and exact public locator.
+
+## Practical search sequence
+
+1. Start with a known original record and its exact locator. Build a candidate identity profile without assuming a name variant is a deliberate change.
+2. Locate the historical jurisdiction and both pre/postwar administrative systems. Use public indexes and neighboring registers.
+3. Search family members, maiden names, alternate transliterations, religious names, exact dates of birth, old addresses, school/work records and stable file numbers.
+4. Check original scans (including handwritten signatures or receipt slips) and independent record-creation processes.
+5. Search later migration, naturalization, burial, refugee/emigration and postwar tracing records. A missing person is not automatically deceased.
+6. If a catalog entry is inaccessible, retain the precise reference and a search ledger. An empty/timeout/restricted result is not a negative finding. Use a free, authorized request only after appropriate confirmation.
+7. Revisit periodically for new records, aliases and tools. Update this directory with a useful verified resource, its actual coverage and access limits, not a list of speculative URLs.
+
+Public family research does not require publishing family data to this repository. Keep evidence and contribution queue private by default; share historical facts and original previews only with permission appropriate to the intended audience.

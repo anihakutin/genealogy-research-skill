@@ -9,7 +9,7 @@ Build a reproducible, evidence-first historical record, not a plausible-looking 
 
 ## Operating modes
 - **New family or contribution:** capture the intake and process each provided artifact with [document intake](references/document-intake.md). Treat family testimony as evidence with attribution; never promote it to a verified archival fact.
-- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](references/research-coverage.md). Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
+- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](references/research-coverage.md) and consult the [source website directory](references/resource-catalog.md) for actual archival paths. Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
 - **Is this the same person?** apply [identity resolution](references/identity-resolution.md) before linking, merging or asserting kinship. Distinguish naming variants from identity claims and a shared surname from a shared ancestor.
 - **Review a tree or integrate collaborative submissions:** follow [collaboration and release](references/collaboration-and-release.md) and [data contract](references/data-contract.md). Read the latter before writing a machine-readable bundle. Use [historical narrative](references/historical-narrative.md) for timelines, maps and summaries.
 - **Test a research decision:** use the fictional cases in [decision examples](references/decision-examples.md); for structured data, run the supplied validator.

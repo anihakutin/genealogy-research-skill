@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "genealogy-research",
+  "version": "1.1.0",
+  "description": "Evidence-first historical family research and collaborative lineage verification.",
+  "author": {
+    "name": "anihakutin",
+    "url": "https://github.com/anihakutin"
+  },
+  "homepage": "https://github.com/anihakutin/genealogy-research-skill",
+  "repository": "https://github.com/anihakutin/genealogy-research-skill",
+  "keywords": [
+    "genealogy",
+    "family history",
+    "archives",
+    "research",
+    "source verification"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Genealogy Research",
+        "shortDescription": "Evidence-first family history",
+        "longDescription": "Research historical family lineages, trace missing relatives across archives, and match names with documented evidence. Review uploaded records and family recollections, resolve conflicting dates, track source provenance, build chronological summaries and audit search coverage. Includes a structured evidence-bundle format and optional Python validation script. Does not claim to verify facts automatically, locate living people without consent, or guarantee that records survive.",
+        "developerName": "anihakutin",
+        "category": "Education & Research",
+        "capabilities": [
+          "Research archival records",
+          "Resolve candidate identities",
+          "Track evidence and conflicting dates",
+          "Review family submissions and search coverage"
+        ],
+        "websiteURL": "https://github.com/anihakutin/genealogy-research-skill",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "brandColor": "#37664C",
+        "defaultPrompt": [
+          "Research my family history from the documents I upload.",
+          "Compare these records and assess whether they describe the same person.",
+          "Audit my family tree for unsupported relationships and missing evidence."
+        ]
+      },
+      "publication": {
+        "release_notes": "Expanded archival source directory and no-code getting-started materials."
+      }
+    }
+  }
+}

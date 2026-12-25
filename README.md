@@ -1,25 +1,55 @@
-# Genealogy Research Skill
+# Genealogy Research
 
-An evidence-first agent skill for researching family lineages, preserving archival sources, resolving names across languages and times, reviewing collaborative contributions, and publishing accurate family-history stories. Built around the principle that evidence should drive the tree, not the other way around.
+Trace your family history using ChatGPT, with a method designed to find original documents, distinguish similarly named people, identify missing relatives, and show what evidence proves each link.
 
-## Use it
+**No programming required.** You can use it with uploaded documents, family stories, old photographs, or a few names and places.
 
-The installable skill is the `genealogy-research/` directory. Add the directory to the skills location of a compatible agent-skills client (e.g. your Codex skills folder), or upload/reference the directory according to your ChatGPT workspace's supported skill workflow. The entry point is [SKILL.md](genealogy-research/SKILL.md). Ask:
+## Start here
 
-> Use the genealogy-research skill. Start from my uploaded records, establish an evidence-backed tree, trace each branch and resolve conflicting identities. Keep original source locators, a coverage ledger, and unresolved leads. Show distinct historical events and cite them. Don't publish sensitive records or invent missing family links.
+### Option 1 — Use it in an ordinary ChatGPT chat
 
-This repository contains instructions and an optional portable evidence format/validator; it is not a hosted genealogy platform, crawler, or authorization to contact archives. The [collaborative product guidelines](genealogy-research/references/collaboration-and-release.md) describe an implementation for a larger system.
+1. [Download the genealogy research guide](https://raw.githubusercontent.com/anihakutin/genealogy-research-skill/main/downloads/genealogy-research-guide.md). Save the file on your device (if it opens as text, use Save As).
+2. Open a new ChatGPT conversation and attach the guide, along with the records you are comfortable sharing.
+3. Copy and paste this message:
 
-## Files
+> Use the attached genealogy research guide as your workflow. Start with the family information I provide. Ask only for missing details that matter, search the relevant archives, verify links between people, preserve citations and uncertainties, and keep a coverage log. Keep my uploaded records private unless I explicitly ask to share them.
 
-- `genealogy-research/SKILL.md` — research loop and guardrails.
-- `references/` — evidence intake, identity matching, research coverage, collaboration/publication, narrative and data model.
-- `scripts/validate_bundle.py` — standard-library structural integrity and visibility checks; not a proof engine.
-- `tests/` — synthetic fixture and regression tests.
+Start with one person or question. For example: "My grandmother was born around 1920 in Kraków. I only know her married name. Help me find her parents." The guide works as a conversation attachment, not an automatically installed skill. Actual web research depends on tools available in your chat.
 
+### Option 2 — Install it as a ChatGPT plugin
+
+1. [Download the plugin ZIP](https://raw.githubusercontent.com/anihakutin/genealogy-research-skill/main/downloads/genealogy-research-plugin.zip). **Do not unzip it.**
+2. On ChatGPT web, open [Plugins](https://chatgpt.com/plugins) and choose **Add ZIP file**, if your account has this option.
+3. Import the ZIP and follow the prompts. In a new conversation, select the Genealogy Research plugin and describe your family research goal.
+
+The import is a personal copy. It does not automatically receive updates; download the latest ZIP when you want a new version. [ChatGPT plugin import guidance](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Standalone skills are also available in eligible managed workspaces via Plugins → Skills → Add → upload; [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). A public GitHub repository is not an approved public ChatGPT directory listing. If import isn't offered, use Option 1.
+
+### Option 3 — Use it in Codex
+
+Open the repository in Codex and say: "Use the genealogy-research skill in this repository to guide the family research." You can also install the `genealogy-research/` skill directory using your Codex skills workflow.
+
+## What the skill does
+
+- Uses actual archival sources and a [large research website catalog](genealogy-research/references/resource-catalog.md).
+- Records names with original spellings, alternate names, languages, dates, places and relationships.
+- Checks proposed matches before merging anyone; preserves conflict and unverified claims.
+- Searches multiple independent record systems, including neighboring areas, family members and postwar tracing records.
+- Builds a chronology and a documented source list with exact act/page/file identifiers; explains which archives have been searched and which still need attention.
+- Provides a framework for collaborative contributions, review, duplicate detection, privacy and public release.
+
+## Evidence and privacy
+
+No AI workflow guarantees that every document survives, that every archive is searchable, or that a matching name is the right person. The skill distinguishes a possible lead from a documented fact and does not turn a missing-person search into a death claim. The optional validator tests structural integrity, NOT historical truth.
+
+This public repository contains code, generic research guidance, and fictional examples only. Do not upload private family records, living-person information, or original restricted archive scans in public GitHub issues, commits, or discussions. Keep the family's research and contribution queue private by default.
+
+## For developers and contributors
+
+The authoritative skill entry point is [SKILL.md](genealogy-research/SKILL.md). References include [archival coverage](genealogy-research/references/research-coverage.md), [source websites](genealogy-research/references/resource-catalog.md), [identity resolution](genealogy-research/references/identity-resolution.md), [collaboration guidelines](genealogy-research/references/collaboration-and-release.md) and a [data contract](genealogy-research/references/data-contract.md).
+
+Build the two downloads from the canonical files, or validate the example:
 ```bash
+python scripts/build_downloads.py
 python genealogy-research/scripts/validate_bundle.py tests/fictional_bundle.json
 python -m unittest discover -s tests
 ```
-
-All test evidence is fictional. Do not commit real family records, private notes or account credentials to this repository.
