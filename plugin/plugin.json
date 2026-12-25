@@ -1,11 +1,11 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "genealogy-research",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Evidence-first historical family research and collaborative lineage verification.",
   "author": {
-    "name": "anihakutin",
-    "url": "https://github.com/anihakutin"
+    "name": "Heshie Brody",
+    "url": "https://x.com/heshie"
   },
   "homepage": "https://github.com/anihakutin/genealogy-research-skill",
   "repository": "https://github.com/anihakutin/genealogy-research-skill",
@@ -22,7 +22,7 @@
         "displayName": "Genealogy Research",
         "shortDescription": "Evidence-first family history",
         "longDescription": "Research historical family lineages, trace missing relatives across archives, and match names with documented evidence. Review uploaded records and family recollections, resolve conflicting dates, track source provenance, build chronological summaries and audit search coverage. Includes a structured evidence-bundle format and optional Python validation script. Does not claim to verify facts automatically, locate living people without consent, or guarantee that records survive.",
-        "developerName": "anihakutin",
+        "developerName": "Heshie Brody",
         "category": "Education & Research",
         "capabilities": [
           "Research archival records",
@@ -41,7 +41,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Expanded international archive coverage across more than 30 countries and added practical migration, surname, OCR, and alternative-record research strategies; credited Genealogy Agent Skills as complementary inspiration."
+        "release_notes": "Added creator attribution and the project origin, clarifying its expanded scope for families of any heritage."
       }
     }
   }

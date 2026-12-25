@@ -1,8 +1,12 @@
 # Genealogy Research
 
+**Created by Heshie Brody ([@heshie](https://x.com/heshie)).**
+
 Trace your family history using ChatGPT, with a method designed to find original documents, distinguish similarly named people, identify missing relatives, and show what evidence proves each link.
 
 **No programming required.** You can use it with uploaded documents, family stories, old photographs, or a few names and places.
+
+I originally built this to research my own family history, where all the relatives I was tracing were Jewish. As the project grew, I expanded the research methods and archival resources to support families of any heritage. The resulting workflow is designed to help anyone build an evidence-backed family history, while retaining the specialized resources that made the original project possible.
 
 ## Start here
 
@@ -40,7 +44,7 @@ Open the repository in Codex and say: "Use the genealogy-research skill in this 
 
 ## Geographic and record coverage
 
-The workflow works with any historical family, not only Jewish or Holocaust-era genealogy. Its curated [research website directory](genealogy-research/references/resource-catalog.md) and [international archive directory](genealogy-research/references/international-archives.md) provide country-specific starting points for more than 30 countries, plus cross-border databases.
+The workflow is not limited to any religion, ancestry, or historical period. Its curated [research website directory](genealogy-research/references/resource-catalog.md) and [international archive directory](genealogy-research/references/international-archives.md) provide country-specific starting points for more than 30 countries, plus cross-border databases.
 
 | Region | Included research routes |
 |---|---|

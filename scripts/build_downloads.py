@@ -38,6 +38,8 @@ Upload this file into an ordinary ChatGPT conversation and ask it to follow the 
 
 This file consolidates the skill and its reference guides for use without a plugin. Section links in the original skill refer to the corresponding headings below. The optional validator and sample JSON are in the GitHub repository; they are not required for ordinary research.
 
+Created by Heshie Brody ([@heshie](https://x.com/heshie)). The project originated in research into his own Jewish family history and has been expanded to support families of any heritage.
+
 Source: https://github.com/anihakutin/genealogy-research-skill
 
 """
