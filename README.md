@@ -61,7 +61,7 @@ The workflow is not limited to any religion, ancestry, or historical period. Its
 
 ### When a search hits a dead end
 
-The [advanced discovery guide](genealogy-research/references/advanced-discovery.md) covers tracing emigrant siblings to discover their home village, reconstructing spelling variants, searching alternate record classes and unindexed documents, and investigating historical town boundaries, witnesses and neighbors. These strategies never override the requirement to document each relationship.
+The [advanced discovery guide](genealogy-research/references/advanced-discovery.md) covers tracing emigrant siblings to discover their home village, reconstructing spelling variants, searching alternate record classes and unindexed documents, and investigating historical town boundaries, witnesses and neighbors. It also covers property compensation claims, cadastral and historical house-number crosswalks, land/notarial files, and surname indexes hidden inside archival PDF inventories. Multiple catalogs derived from the same original do not count as independent evidence. These strategies never override the requirement to document each relationship.
 
 For further specialized tools, see [Genealogy Agent Skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) by Jacob Cuthbertson ([@ItsCuthulhu](https://x.com/ItsCuthulhu)), which inspired additional US census, Southern Italian, Ulster-Scots, archive-search and surname research pathways. Its independent CLI tools are optional; this package does not bundle them, and the no-code ChatGPT workflow still works without installing anything.
 
