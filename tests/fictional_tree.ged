@@ -1,0 +1,38 @@
+0 HEAD
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Dana /Placeholder/
+1 BIRT
+2 DATE 1910
+2 SOUR @S1@
+3 PAGE act 19
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Eli /Placeholder/
+1 BIRT
+2 DATE 1880
+2 SOUR @S1@
+3 PAGE act 19
+1 FAMC @F2@
+0 @I3@ INDI
+1 NAME Flo /Invented/
+1 BIRT
+2 DATE ABT 1884
+2 SOUR @S1@
+3 PAGE act 41
+0 @I4@ INDI
+1 NAME Gil /Placeholder/
+1 BIRT
+2 DATE 1848
+1 DEAT
+2 DATE 1876
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 CHIL @I1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 CHIL @I2@
+0 @S1@ SOUR
+1 TITL Fictional local register
+0 TRLR

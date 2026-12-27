@@ -38,6 +38,8 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 
 | Website | What to search / how to use |
 |---|---|
+| [FamilySearch Full-Text Search](https://www.familysearch.org/en/search/full-text) / [Historical Records](https://www.familysearch.org/en/search/) | Distinct transcript-based and indexed searches. Use names and keywords, DGS, locality and year filters; check the original and scope. See [FamilySearch discovery guide](familysearch.md) for access constraints and catalog/image routes. |
+| [FamilySearch Catalog Learning Center](https://www.familysearch.org/en/help/helpcenter/familysearch-catalog-learning-center) / [Center finder](https://locations.familysearch.org/) | Locate film and item, identify viewing restrictions and legitimate on-site options when records cannot be viewed remotely. |
 | [Polish national archives: Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/) | Civil/religious registers, municipal records, identity cards, residence registrations, city files, maps, property records. Search Polish collection titles, historic place spelling, archival signature and scan number. |
 | [National Archives in Kraków](https://ank.gov.pl/) / [Archiwalne Opowieści exhibits](https://archiwalneopowiesci.ank.gov.pl/) | Direct archive collection guides and digitized research exhibitions that often demonstrate what an original file contains. Comparative examples establish procedures, not facts about another person. |
 | [JRI-Poland](https://jri-poland.org/) / [legacy interface](https://legacy.jri-poland.org/) | Jewish birth, marriage, death and census indexes by historic town; locate act, book and original. Check login and access requirements; use archival image locator where present. |

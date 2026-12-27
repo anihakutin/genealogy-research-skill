@@ -40,6 +40,7 @@ Open the repository in Codex and say: "Use the genealogy-research skill in this 
 - Searches multiple independent record systems, including neighboring areas, family members and postwar tracing records.
 - Builds a chronology and a documented source list with exact act/page/file identifiers; explains which archives have been searched and which still need attention.
 - Provides a framework for collaborative contributions, review, duplicate detection, privacy and public release.
+- Includes a guided family interview, positive-control search checks, an actual-page reading log (with optional local validation helper), independent document review, single-researcher archive coordination and a read-only GEDCOM audit to prioritize unsupported parent links.
 
 
 ## Geographic and record coverage
@@ -64,6 +65,10 @@ The workflow is not limited to any religion, ancestry, or historical period. Its
 The [advanced discovery guide](genealogy-research/references/advanced-discovery.md) covers tracing emigrant siblings to discover their home village, reconstructing spelling variants, searching alternate record classes and unindexed documents, and investigating historical town boundaries, witnesses and neighbors. It also covers property compensation claims, cadastral and historical house-number crosswalks, land/notarial files, and surname indexes hidden inside archival PDF inventories. Multiple catalogs derived from the same original do not count as independent evidence. These strategies never override the requirement to document each relationship.
 
 For further specialized tools, see [Genealogy Agent Skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills) by Jacob Cuthbertson ([@ItsCuthulhu](https://x.com/ItsCuthulhu)), which inspired additional US census, Southern Italian, Ulster-Scots, archive-search and surname research pathways. Its independent CLI tools are optional; this package does not bundle them, and the no-code ChatGPT workflow still works without installing anything.
+
+### Research integrity and FamilySearch
+
+Inspired by [Paper Trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) by **Nacho Iacovino** (MIT; reviewed [source revision](https://github.com/nachoiacovino/skills/tree/9a9be07684e10a620a16ce75a9b9b12787850ffe/skills/paper-trail)), v1.5 adds [research integrity](genealogy-research/references/research-integrity.md): a non-leading interview, known-positive controls for negative results, verification of actually read pages, independent transcription without suggested readings, skeptical reviewers, and coordinated archive access. The [FamilySearch guide](genealogy-research/references/familysearch.md) covers indexed records, full-text search, catalog and image browsing, exact film/DGS locators and on-site access alternatives. The optional read-only GEDCOM audit flags unsupported parent links and chronology issues for review. Our stricter two-detail identity requirement, first-block stopping rule and private-by-default workflow remain intact. Thanks to Nacho for gathering and documenting these practical methods; Paper Trail also links to this project and credits other genealogy researchers.
 
 ### Jewish family-history specialization
 
@@ -116,5 +121,6 @@ Build the two downloads from the canonical files, or validate the example:
 ```bash
 python scripts/build_downloads.py
 python genealogy-research/scripts/validate_bundle.py tests/fictional_bundle.json
+python genealogy-research/scripts/audit_gedcom.py tests/fictional_tree.ged --root "@I1@"
 python -m unittest discover -s tests
 ```

@@ -42,14 +42,14 @@ If parents' event year is absent, search a sibling or cousin with a surviving ye
 
 For each pass create a matrix with questions as rows; windows/collections/variants or jurisdictions as columns; mark `not searched`, `searched-match`, `searched-no-match`, `partially searched`, `access blocked`, `not applicable`. Capture:
 - stable search ID, target ID or claim, investigator/date, repository/collection and link;
-- exact query and variant(s), filters, period, place, index vs original, pages/rolls/files inspected, control query if applicable, results with exact locators;
+- exact query and variant(s), filters, period, place, index vs original, pages/rolls/files inspected, known-positive control query and actual result for negative searches (or why not verifiable), results with exact locators;
 - scope/coverage gaps, blocked reason (login, fee, missing year, network error, no scans, item restricted, unindexed), and next action or condition;
 - candidate exclusions with reasons. A failed search is not a zero result. An empty search on an unindexed or incomplete collection is not absence.
 - corroboration dependencies and date checked. Don't repeat unchanged negatives unless new index releases, new aliases, new location or a source correction justify it.
 
 Record collection range versus actual range inspected. For a huge unindexed ledger, narrow via alphabetical index, act number, date range, or film; report partial coverage. If a site fails, verify ordinary access, try an authorized alternative repository/catalog or request route, and record the limitation. Follow actual tool and service authorization rules. Do not circumvent restrictions or guess hidden endpoints.
 
-When multiple researchers work independently, share the baseline IDs and ledger; assign nonoverlapping question/collection slices; require returned sources, negative results and conflicts; aggregate after verifying each result. Do not combine confidence by counting agents, especially when they accessed the same underlying index. Reconcile recurring researchers' work by search ID/coverage.
+Apply the [controlled-negative and page-read workflow](research-integrity.md); record pages actually inspected separately from files downloaded. When multiple researchers work independently, share the baseline IDs and ledger; assign nonoverlapping question/collection slices and one researcher per provider; stop that provider for all researchers at the first access block; require returned sources, negative results and conflicts; aggregate after verifying each result. Do not combine confidence by counting agents, especially when they accessed the same underlying index. Reconcile recurring researchers' work by search ID/coverage.
 
 ### Closure and follow-ups
 

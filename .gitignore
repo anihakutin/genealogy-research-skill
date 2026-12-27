@@ -2,3 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+
+# Private family research working files
+research-log/
+family-history/
+*.ged
+!tests/fictional_tree.ged

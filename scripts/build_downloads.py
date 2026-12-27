@@ -36,7 +36,7 @@ intro = """# Genealogy Research — one-file ChatGPT guide
 
 Upload this file into an ordinary ChatGPT conversation and ask it to follow the research workflow. You do not need to run code. Start with a person, question, or documents you are comfortable sharing. Ask for a cited family history, coverage ledger, and unresolved questions. Do not publish sensitive family records in public repos or chats.
 
-This file consolidates the skill and its reference guides for use without a plugin. Section links in the original skill refer to the corresponding headings below. The optional validator and sample JSON are in the GitHub repository; they are not required for ordinary research.
+This file consolidates the skill and its reference guides for use without a plugin. Section links in the original skill refer to the corresponding headings below. The optional validator, controlled-search ledger and GEDCOM audit helpers, and fictional fixtures are in the GitHub repository; they are not required for ordinary research.
 
 Created by Heshie Brody ([@heshie](https://x.com/heshie)). The project originated in research into his own Jewish family history and has been expanded to support families of any heritage.
 
