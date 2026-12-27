@@ -84,7 +84,7 @@ The [Jewish research guide](genealogy-research/references/jewish-genealogy.md) e
 
 **[Explore the live Family Folio site](https://family-folio-83e74.heshiebee.chatgpt.site).** It is the real design inspiration. The screenshots below are from the included fictional design demo, not copied family records.
 
-After your research is ready, [open the design blueprint](design/README.md), copy the prompt at the top and send it to ChatGPT or Codex with your own approved data. It describes the fan chart, sibling colors, profile sheets, document gallery, mobile navigation, map, chronological narrative and URL sharing. Design tokens and a standalone illustrative HTML demo are provided.
+After your research is ready, [open the design blueprint](design/README.md), copy the prompt at the top and send it to ChatGPT or Codex with your own approved data. It describes the fan chart, sibling colors, profile sheets, document gallery, mobile navigation, combined map and timeline, chronological narrative and URL sharing. Design tokens and a standalone illustrative HTML demo are provided.
 
 ### Example screens
 
@@ -96,9 +96,13 @@ After your research is ready, [open the design blueprint](design/README.md), cop
 
 ![Person detail sheet](design/screenshots/person-detail.jpg)
 
-**Chronological timeline and archive:** Distinct events, source citations, and document previews.
+**Map & timeline** lets you follow the family through recorded years. Choose a place or region, drag the slider, or play the journey. The example follows a fictional travel diary from Berlin through Paris to London.
 
-![Timeline view](design/screenshots/timeline.jpg)
+![Desktop map with a dated route and two linked records](design/screenshots/timeline.jpg)
+
+<img src="design/screenshots/map-mobile.jpg" width="340" alt="Mobile map with collapsible records and a year slider"/>
+
+**Artifacts** can be searched by name or text, filtered by type and place, and sorted by date. Open a card to read its full fictional sample.
 
 ![Source gallery with fictional placeholders](design/screenshots/artifacts.jpg)
 

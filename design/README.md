@@ -6,7 +6,7 @@
 
 After you have researched and reviewed your family records with the genealogy-research skill, attach or point ChatGPT/Codex to this design blueprint and say:
 
-> Build a mobile-first family-history web app inspired by the Family Folio example at https://family-folio-83e74.heshiebee.chatgpt.site and the accompanying design screenshots. Use my own reviewed genealogy data and only my authorized documents. Reproduce the fan-chart layout with sibling wedges in a separate color, chronological timeline, source gallery with previews, interactive map, chronological narrative, and an unresolved research view. Give every person, source, event, and view a stable shareable URL. Make it accessible and work equally well on mobile and desktop. Do not copy the example family's data or treat research hypotheses as facts. Use the design tokens and page specifications in this folder. Keep the site private until I explicitly choose what to share. Test it on desktop and mobile and give me a link.
+> Build a mobile-first family-history web app inspired by the Family Folio example at https://family-folio-83e74.heshiebee.chatgpt.site and the accompanying design screenshots. Use my own reviewed genealogy data and only my authorized documents. Reproduce the fan-chart layout with sibling wedges in a separate color, one full-screen map with a playable year slider and collapsible records, a searchable archive with date sorting, place and type filters and local copies of authorized clippings, chronological narrative, and an unresolved research view. Give every person, source, event, and view a stable shareable URL. Make it accessible and work equally well on mobile and desktop. Do not copy the example family's data or treat research hypotheses as facts. Use the design tokens and page specifications in this folder. Keep the site private until I explicitly choose what to share. Test it on desktop and mobile and give me a link.
 
 The research skill is the evidence discipline; this blueprint is the presentation system. The two should work independently. A static prototype can use browser-local data for a single editor. A real collaborative product requires authenticated workspaces, private originals, review queues and an explicit public projection.
 
@@ -42,7 +42,16 @@ Named values are in [tokens.json](tokens.json).
 - Tabs: overview, sources, relations. Source cards show an actual authorized image preview or clearly labeled index preview; fallback to a text card with exact catalog/collection/folio/page. Separate original record from later interpretation and family recollection. Clicking an image opens a dark full-screen pan/zoom viewer; provide original link and exact source locator. Each unique preview is displayed once.
 - Never fabricate a photo or scanned historical document. The design demo uses visibly labeled synthetic placeholders instead of false archival material.
 
-### 3. Timeline
+### 3. Map & timeline
+
+Use one full-screen view. The [desktop example](screenshots/timeline.jpg) and [mobile example](screenshots/map-mobile.jpg) show the same fictional year. Keep the active year when selecting a place, and provide a way back to all its events.
+
+- Give the place and region menus their own grid. Keep the pin at 18px and each menu 44px tall. Allow both columns to shrink. Keep the records panel 12px below the picker on desktop. On phones, dock it above the timeline with a 10px gap. Scroll only the contents of long records and let readers collapse the panel.
+- Set one slider stop per recorded year, plus an overview. Align labels to their actual stops and count records at each stop. Offer a year menu, previous, play, pause and next controls. Pause on manual navigation. Provide a chronological list for keyboard use and dates that lack coordinates.
+- Mark a route only when the sources link the stops. Distinguish approximate journeys from documented locations. A reported historical spelling can be recorded while its modern location remains unresolved.
+- Keep tap targets clear of system safe areas. The demo uses a single 86px bar on desktop, a 122px two-row control on phones and a compact 72px landscape bar.
+
+#### All events
 
 - One canonical event per row, not a row per source. Group rows by era and date, show actual date once if several distinct events occur on that day. Do not merge an appointment, approval, issue or actual event just because dates match.
 - Wide screens use a 120px right-aligned date column, left-aligned serif event headings and a fine vertical rule in the content column. Narrow screens use roughly 68px for date and the remainder for content. Max width 800px, no fixed row heights. Inline person and source links plus a labeled dated preview where authorized.
@@ -53,9 +62,11 @@ Named values are in [tokens.json](tokens.json).
 - Responsive document gallery and source-tab views. Desktop grid auto-fill minimum 185–210px, phone two columns when readable; allow a single column for very narrow devices.
 - Thumbnails are document-first, not decorative cards. Label title, date, provenance, image type (original, index, translation), permissions and source note. Preview size around 180px high desktop, 125px phone, object-fit: contain; never crop away important text. Exact-duplicate hashes alias one gallery entity, preserve multiple citations.
 
-### 5. Places
+- Search people, titles, places and text. Combine date ordering with place and record-type filters. Provide a useful empty state. For each newspaper item, store the permitted clipping with its issue date, page and column. Check each linked file offline. Identify index-only references explicitly when copies are unavailable.
 
-- Interactive OpenStreetMap-based map showing all relevant historical locations in one zoomed-out initial fit; no redundant location-filter strip over the map. Use zoom/pan and POI layer with clickable pins and related people/events. Cluster or list pins when dense. Keep map attribution visible and obey the tile provider's usage constraints. Historical names, modern name, jurisdiction at the event date and locality precision remain separate.
+### 5. Place selection within the map
+
+- The standalone demo embeds [Natural Earth](https://www.naturalearthdata.com/) public-domain geography. Show modern boundaries and identify the geographic precision of each marker. Users can pan, zoom, fit a region, or choose a place from the menu when markers are dense. Keep historical spellings, modern names and the jurisdiction at the date of the event separate.
 - Display documented points; do not invent actual travel routes. Exact private residential locations of living people are excluded from public view. A city-center coordinate should not be described as the person's home.
 
 ### 6. Summary / story
@@ -72,9 +83,9 @@ Named values are in [tokens.json](tokens.json).
 Canonical public view URLs support query params and normal reload/back-forward behavior. Suggested routes:
 
 - `?view=tree&root=p1&style=fan&levels=4`
-- `?view=timeline#early` or `?view=timeline&person=p1`
+- `?view=map&year=1913`
 - `?view=artifacts&tab=sources&source=s1`, `?view=artifacts&tab=gallery&document=d1`
-- `?view=places&place=pl1`
+- `?view=map&year=1913&place=London`
 - `?view=summary`, `?view=research`
 - `?view=tree&person=p1&profileTab=sources`
 
@@ -86,3 +97,10 @@ Only use stable opaque IDs, not names as keys. A share link must not grant acces
 - Build your own evidence-backed data model using the [skill contract](../genealogy-research/references/data-contract.md). Validate duplicate keys, reference integrity, parent cycles, conflicting identities, living-person visibility, media rights, and source/event deduplication.
 - On desktop verify chart fits, side sheet and gallery scroll independently, and deep links work. On mobile verify 44px tap targets, safe area, menu visibility, chart pan/zoom, no horizontal overflow, and text contrast on all active/hover/focus states. Test keyboard navigation and reduced motion.
 - Authenticate and review public visibility separately from research. Test logged-out public URLs for approved content and confirm no user private data is serialized to public assets. Include attribution for maps/source images and respect archive conditions.
+
+
+## Running the standalone demo
+
+Download [demo.html](demo.html) and open it locally. Choose **Map & timeline** to follow the fictional family or **Artifacts** to filter the sample records. Legacy timeline and places links open the combined map. All data and graphics are embedded.
+
+To regenerate the seven example images, install the Python Playwright package and Chromium, then run `python scripts/capture_demo.py` from the repository root. Set `CHROMIUM_PATH` to use an existing Chromium executable. The script tests the desktop, portrait and landscape layouts, keyboard profile opening, playback, archive filters and the sample newspaper reader. It uses only the fictional demo.
