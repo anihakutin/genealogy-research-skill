@@ -116,6 +116,8 @@ Israel and Jewish diaspora research also rely on the [original Jewish and wartim
 
 ## Worldwide discovery
 
+For additional national, regional and community-specific collection routes, see the [expanded country directory](expanded-country-directory.md), with 56 selected entries from 32 countries and a link to Dan Munz’s broader directory covering 110 countries and territories. These are starting points, not confirmed record-level coverage.
+
 - [FamilySearch Catalog](https://www.familysearch.org/en/search/catalog): place-based discovery for civil, church, court, census and other records in many countries; collection or film coverage is not a guarantee of remote access.
 - For countries not specifically listed, retrieve the official national/regional archive and civil-registration directory, then use local-language archive titles and historical geography. Search original institutions and available digitized catalogs; disclose gaps rather than promising worldwide completeness.
 - For colonial-era and enslaved, displaced or Indigenous families, search jurisdiction-specific archives, estate/probate and community sources with care. Records created by authorities may contain inaccurate or imposed names and categories. Treat community identity as distinct from archival classification and respect access rules.

@@ -45,7 +45,7 @@ Open the repository in Codex and say: "Use the genealogy-research skill in this 
 
 ## Geographic and record coverage
 
-The workflow is not limited to any religion, ancestry, or historical period. Its curated [research website directory](genealogy-research/references/resource-catalog.md) and [international archive directory](genealogy-research/references/international-archives.md) provide country-specific starting points for more than 30 countries, plus cross-border databases.
+The workflow is not limited to any religion, ancestry, or historical period. Its curated [research website directory](genealogy-research/references/resource-catalog.md) and [international archive directory](genealogy-research/references/international-archives.md) provide country-specific starting points for more than 30 countries, plus cross-border databases. The [expanded country directory](genealogy-research/references/expanded-country-directory.md) adds 56 selected collection and archive entry points across 32 countries, including additional European, Asian, African and South American pathways. For even wider discovery, it links to [Dan Munz’s resource directory](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2), which lists 1,089 entries across 110 countries and territories and 15 regional/community groups. Thanks to Dan for aggregating resources, including those from this project and four other genealogy repositories. The skill preserves the contributing repository links on each selected entry. External entries are discovery leads, not verified access to every individual record.
 
 | Region | Included research routes |
 |---|---|
