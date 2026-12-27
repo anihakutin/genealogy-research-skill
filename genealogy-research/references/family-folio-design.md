@@ -44,16 +44,22 @@ Named values are in [tokens.json](https://github.com/anihakutin/genealogy-resear
 
 ### 3. Timeline
 
+Offer a keyboard-accessible year slider with an explicit date and previous/next event controls. Synchronize the map and dated entries. Keep undated items accessible separately. A past observation does not establish continuous residence. Keep place precision and uncertainty visible. Stop playback on navigation and honor reduced motion.
+
 - One canonical event per row, not a row per source. Group rows by era and date, show actual date once if several distinct events occur on that day. Do not merge an appointment, approval, issue or actual event just because dates match.
 - Wide screens use a 120px right-aligned date column, left-aligned serif event headings and a fine vertical rule in the content column. Narrow screens use roughly 68px for date and the remainder for content. Max width 800px, no fixed row heights. Inline person and source links plus a labeled dated preview where authorized.
 - Era navigation anchors; start at earliest reliably supported generation. Distinguish approximate years, conflicting dates, planned vs occurred actions, and unresolved fate.
 
 ### 4. Artifacts / Sources
 
+Sort by the date visible on the artifact, break ties predictably and group unknown dates explicitly. Offer search, filters for people, type and time, the result count and a reset. Keep the same results after closing an enlarged scan. Separate unlinked press leads from family records.
+
 - Responsive document gallery and source-tab views. Desktop grid auto-fill minimum 185–210px, phone two columns when readable; allow a single column for very narrow devices.
 - Thumbnails are document-first, not decorative cards. Label title, date, provenance, image type (original, index, translation), permissions and source note. Preview size around 180px high desktop, 125px phone, object-fit: contain; never crop away important text. Exact-duplicate hashes alias one gallery entity, preserve multiple citations.
 
 ### 5. Places
+
+Give overlapping points a selectable list alternative. On small screens avoid trapping page scroll and keep key controls within thumb reach. Use different marks for broad regions and known towns. Only show travel lines supported by the records, with inferred connections clearly labeled. Test narrow and wide layouts, empty periods and missing tiles.
 
 - Interactive OpenStreetMap-based map showing all relevant historical locations in one zoomed-out initial fit; no redundant location-filter strip over the map. Use zoom/pan and POI layer with clickable pins and related people/events. Cluster or list pins when dense. Keep map attribution visible and obey the tile provider's usage constraints. Historical names, modern name, jurisdiction at the event date and locality precision remain separate.
 - Display documented points; do not invent actual travel routes. Exact private residential locations of living people are excluded from public view. A city-center coordinate should not be described as the person's home.

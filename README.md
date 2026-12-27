@@ -72,6 +72,8 @@ Inspired by [Paper Trail](https://github.com/nachoiacovino/skills/tree/main/skil
 
 ### Local newspapers, directories and occupations
 
+Version 1.6 adds [a practical newspaper search](genealogy-research/references/newspapers-and-directories.md#from-a-name-hit-to-a-verified-clipping). Learn to read across columns, recognize inflected surnames and compare notices across several issues. The optional [press search script](genealogy-research/scripts/press_search.py) checks local OCR files and keeps missing or unreadable text separate from searches that returned no matches.
+
 The [newspaper and directory research guide](genealogy-research/references/newspapers-and-directories.md) expands the US and Jewish resource coverage with local newspaper notices, historic telephone and reverse-address directories, immigration neighborhoods, Soundex marriage indexes, street-based 1950 census searches, union records and community societies. Search early and late editions, confirm names and addresses against original scans, and keep modern relatives and restricted materials out of public outputs.
 
 ### Jewish family-history specialization
