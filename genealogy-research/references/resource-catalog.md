@@ -4,6 +4,8 @@ A practical directory based on the repositories, catalogs, indexes and source le
 
 For broader country-by-country coverage, including US federal/state archives, the Russian Empire, Europe, Canada, Latin America, Oceania and selected Asian and African sources, consult [international archival coverage](international-archives.md). For difficult searches and migration bridges, consult [advanced discovery](advanced-discovery.md).
 
+For Jewish and other community newspapers, telephone/address directories, marriage-index scans, street-based census searches and union records, see the [newspapers and directories guide](newspapers-and-directories.md).
+
 For Jewish-specific name patterns, gravestone interpretation, calendar and religious-marriage discrepancies, see [Jewish family-history research](jewish-genealogy.md).
 
 ## 1. Holocaust, wartime and displaced-person records
@@ -48,7 +50,7 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [Dan Hirschberg's Kraków genealogy collection (UCI)](https://www.ics.uci.edu/~dhirschb/genealogy/Krakow/) / [original scans](https://www.ics.uci.edu/~dhirschb/extra_html/) | Compiled Kraków Jewish family data and original civil-book scans. Read the exact act, amendment, column and page; don't treat compiled families as independently proven. |
 | [GenBaza](https://genbaza.pl/) | Polish archival vital-record image collections, particularly when catalogs lack searchable individual data. Access varies. |
 | [Romanian National Archives: Descoperă](https://descopera.arhivelenationale.ro/) | Romanian civil registers from former Hungarian jurisdictions; find archival book indexes then actual folio, page and act in multipart scans. A partial PDF is not a searched register. |
-| [Romania archival name guide](https://archival.name/) | Discover historic Jewish community registers and digitization locations; verify original repository and coverage. |
+| [archival.name](https://archival.name/) / [Kraków/Podgórze censuses](https://archival.name/krakow/censuses/) / [Galicia directories](https://archival.name/galicia/directories/) | Historic registers, household censuses and address/trade directories across Central and Eastern Europe, including original archival scan locators. Verify automated transcriptions and coverage; do not merge by suggested relationships. |
 | [HungarianRecords](https://hungarianrecords.com/) | Gazetteer and local register pointers for historical Hungary/modern Romania, Slovakia or Ukraine. Verify historical district rather than present border. |
 | [Hungaricana](https://library.hungaricana.hu/) | Historic maps, censuses, archives and localities; useful where a historic town was divided by new borders. |
 | [Slovakia Ministry of Interior / State Archives](https://www.minv.sk/) | State archive inventories, birth/marriage registers, national census holdings, archival access and current fee schedules. Obtain file/film reference before requesting an original. |

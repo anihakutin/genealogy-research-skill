@@ -19,7 +19,7 @@ Build a reproducible, evidence-first historical record, not a plausible-looking 
 
 ## Operating modes
 - **New family or contribution:** capture the intake and process each provided artifact with [document intake](references/document-intake.md). Treat family testimony as evidence with attribution; never promote it to a verified archival fact. For a blank tree, use the short, non-leading interview in [research integrity](references/research-integrity.md).
-- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](references/research-coverage.md) and consult the [source website directory](references/resource-catalog.md) and [international archival coverage](references/international-archives.md) for actual archival paths. For FamilySearch, distinguish indexed records, full-text, catalog and image routes with [FamilySearch discovery](references/familysearch.md). When ordinary searches stall or a migration link is missing, use [advanced discovery](references/advanced-discovery.md). Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
+- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](references/research-coverage.md) and consult the [source website directory](references/resource-catalog.md) and [international archival coverage](references/international-archives.md) for actual archival paths. For FamilySearch, distinguish indexed records, full-text, catalog and image routes with [FamilySearch discovery](references/familysearch.md). For historical press, local directories, street-based census searches and occupations, use [newspapers and directories](references/newspapers-and-directories.md). When ordinary searches stall or a migration link is missing, use [advanced discovery](references/advanced-discovery.md). Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
 - **Jewish family history and Holocaust-era records:** apply [Jewish family-history research](references/jewish-genealogy.md) for Hebrew gravestones, patronymics, maternal surnames, regional naming, calendar discrepancies, submitter searches and handling perpetrator records.
 - **Is this the same person?** apply [identity resolution](references/identity-resolution.md) before linking, merging or asserting kinship. Distinguish naming variants from identity claims and a shared surname from a shared ancestor.
 - **Review a tree or integrate collaborative submissions:** follow [collaboration and release](references/collaboration-and-release.md) and [data contract](references/data-contract.md). Read the latter before writing a machine-readable bundle. Use [historical narrative](references/historical-narrative.md) for timelines, maps and summaries.
@@ -468,7 +468,7 @@ Choose the historical jurisdiction **at the date of the event**, not merely mode
 
 ## United States: federal, state, local and community records
 
-The [original US resource directory](resource-catalog.md#3-immigration-citizenship-and-united-states-records) includes NARA, USCIS, NYC certificates, congressional records and immigration indexes. Extend it with these sources. State laws, record start years, public-access windows and custodians differ; federal archives generally do not hold state civil birth/marriage/death certificates.
+The [newspapers and directories guide](newspapers-and-directories.md) expands community newspapers, street-to-ED census research, historic phone and address directories, state/city marriage indexes, and occupations/union archives. The [original US resource directory](resource-catalog.md#3-immigration-citizenship-and-united-states-records) includes NARA, USCIS, NYC certificates, congressional records and immigration indexes. Extend it with these sources. State laws, record start years, public-access windows and custodians differ; federal archives generally do not hold state civil birth/marriage/death certificates.
 
 | Resource | Record classes and use |
 |---|---|
@@ -630,6 +630,62 @@ If a useful record remains inaccessible, draft a concise inquiry in the archive'
 
 ---
 
+# Newspapers, directories, address-based census and occupational research
+
+When a birth or marriage record is blocked, look for independently created local records. A person's name, a neighborhood, a relative's married name, an occupation, and a recurring directory identifier can unlock a family branch. This works for any heritage, not just Jewish communities.
+
+## Community newspapers and notices
+
+- Search general local press as well as religious, immigrant-language, community, trade and neighborhood publications. Use the country's historical spelling, original script, maiden and married surnames, initials, patronymics, relatives, businesses and street names. Test both full-name ordering and individual words near a known place.
+- Search separately for death and funeral notices, memorial notices, condolence announcements, marriage announcements, community society reports, shop advertisements, court notices, school lists and trade news. Jewish shiva notices may list siblings and their married surnames even when an obituary does not. A later obituary may independently anchor a parent's name, hometown, spouse, displacement route and occupation. Clearly attribute what the notice itself says; verify with another record and check whether two publications copied the same family notice.
+- Search each discoverable relevant issue and its attached PDF or scanned page, not just the publisher's website. When OCR is poor, browse the issue around the date and section, inspect column headings and nearby pages, and try spelling/character variants. A text extraction is not visual inspection. Record issue date, volume/number, printed page, image/PDF frame, column or table row, exact URL and extraction/inspection type.
+- Context matters: a surname in the place name, congregation, hometown association or business sign is not proof of kinship. A storefront photograph establishes a business at an address and time, not the identities of its proprietors. Find contemporaneous advertisements, legal registration, trade notices or a directory that names the owners. Deeds show property ownership, not necessarily business ownership or occupancy; search the local business-certificate or assumed-name files as well as corporate registries and property records. For a historical synagogue or congregation, look at its dated bulletins and memorial-donation lists; determine who is speaking and whose relationship is described before assigning any kinship.
+- Save originals or page crops only within access and reproduction terms. Keep restrictions, attribution and original locator; use link-only citation if reproduction is barred. Obituaries and shiva listings can identify living relatives and current addresses; do not publish them or use them for locating living people.
+
+## Historical directories and civil indexes
+
+Phone books and address directories have different coverage. A phone book may omit unlisted households, people without a phone, or a business listed under a different name. A reverse-address book may locate tenants even when the name is misspelled. Inspect the heading and edition's abbreviation key for street-number shorthand, directional streets and listings spanning columns. Record printed page and viewer frame separately. Compare adjacent years: exact name plus a recurring historical telephone listing, address, occupation, or spouse may connect two listed records. An address change alone does not establish the date of a move; it may be a business, shared line or stale listing. Never call a historical number or use it for locating living people.
+
+Alphabetical index images are often organized by initial surname letters, half-year, borough, bride/groom, or phonetic codes. Determine which sorting scheme applies before searching. For US Soundex-style indexes, calculate the code for every variant with the repository's rules; visually locate the entire code group and name range, including adjacent frames, supplements and crossed-out or handwritten entries. Different spellings may have the same code, and coding errors are possible. Verify a known entry in the same group or explicit beginning/end boundaries; distinguish sampled and complete group inspection. OCR failure is not a negative search. If a surname is absent, also try its alternate code and the other spouse's index. Particular localities may maintain separate city, county and state indexes, so verify legal coverage rather than assuming the statewide index includes the city.
+
+## Address-first census
+
+When the name index fails, use the oldest reliably remembered street or house number, historic ward/district map, and neighboring intersections to locate the enumeration district(s). A street boundary can occur in several districts; check both sides, names/number changes and relevant year. For the 1950 U.S. census, NARA publishes state-level JSON enumeration descriptions, official maps and population schedule image locators in its public [open data guide](https://www.archives.gov/developer/1950-census). Select the relevant county/district from the catalog or metadata, then inspect the original pages and address/household columns (including continuations and out-of-order supplements) via allowed access. Its JSON is a finding aid, not a people index. Use an official download route and avoid unnecessary bulk downloads; stop on access failures and log unread images. A neighboring address or name is only a lead. Corroborate age, family composition, birthplace and occupation.
+
+A street-specific search can be performed by the user or agent without requiring a paid genealogy subscription:
+1. Identify the historical address and approximate residence year from records or attributed family testimony.
+2. Find the relevant ED description and map, recording all candidate districts.
+3. Identify the page/frame and address columns, review all relevant household rows, and compare occupation and birthplace with the candidate.
+4. Log precisely which pages and house ranges were actually read, which were blocked, and why. Do not represent a list of EDs as an exhaustive census read.
+
+## Occupational and community association records
+
+Start with the trade and time/place rather than the name alone. Trade directories, city/business licenses, factory inspection reports, labor union locals, membership and benefit records, employment ads, apprenticeship records, trade magazines and corporate filings may provide employer names, work addresses and links to migration or relatives. Use city directories and census occupation terms (e.g. cutter, tailor, garment worker, neckwear) to find alternative vocabulary. Unions and factories are distinct organizations; a collection about a trade is not proof of individual employment or membership. Find the responsible organization, exact archival collection and applicable access conditions. Do not contact unions, employers, archives, or living relatives or pay without specific authorization.
+
+Hometown societies (landsmanshaftn), religious congregations, burial societies and community yearbooks can connect immigrant neighborhoods to European or other towns. Find the original membership/plot or society record, verify the individual and distinguish affiliation from ancestry.
+
+## Practical discovery resources
+
+| Source | Use and limits |
+|---|---|
+| [NYPL Jewish newspapers online guide](https://libguides.nypl.org/jewishnewspapers/onlinenewspapers) / [non-English NYC press](https://libguides.nypl.org/nycnewspapers/nonenglishlanguage) | Find press in English, Yiddish, Hebrew and other languages, local titles, microfilm and licensed holdings. Access and publication dates vary. |
+| [National Library of Israel historical Jewish press](https://www.nli.org.il/en/discover/newspapers/jpress) / [Forward](https://www.nli.org.il/en/newspapers/?a=cl&cl=CL1&l=en&sp=frw) / [Der Tog](https://www.nli.org.il/en/newspapers/dertog) | Search or browse digitized periodicals and variant spellings; consult issue and page, not only OCR. |
+| [Flatbush Jewish Journal](https://www.flatbushjewishjournal.com/) / [Boro Park 24](https://www.boropark24.com/) | Local community announcements and obituaries, potential historical family relationships; respect publisher rights, privacy and access. |
+| [NYPL Brooklyn telephone/address directory holdings](https://libguides.nypl.org/telephone/brooklyn) / [Manhattan holdings](https://libguides.nypl.org/c.php?g=1068095&p=7777035) / [historical business research](https://libguides.nypl.org/familybusinessresearch/citydirectories) | Locate annual name/address and business listings, including microform or on-site volumes. |
+| [Brooklyn Public Library family history guide](https://www.bklynlibrary.org/cbh/collections/research-guides/family-history-genealogy) | Discover digitized and physical city and telephone directories, neighborhood newspapers and other research collections. |
+| [Internet Archive Brooklyn telephone directory collection discovery](https://archive.org/search?query=title%3A%28Brooklyn+Telephone+Directory%29) | Search public original scans by title, edition and year; use the viewer frame and printed page. Read pages visibly; text extraction may have column-order mistakes. |
+| [Reclaim the Records NYC marriage license index](https://www.reclaimtherecords.org/records-request/2/) / [NYC marriage index 1950 onward](https://www.nycmarriageindex.com/) / [NY State outside NYC](https://www.reclaimtherecords.org/records-request/9/) / [New Jersey index](https://www.reclaimtherecords.org/records-request/16/) | Public marriage index scans and selected structured data, not full certificates. Browse chronological/name or Soundex group where applicable; NYC and NY State are different series. |
+| [1950 US Census open data](https://www.archives.gov/developer/1950-census) / [official search](https://1950census.archives.gov/search/) / [Unified ED Finder](https://www.stevemorse.org/census/unified.html) | District descriptions, original schedule images and historical street-based search, with source-specific access and coverage. |
+| [NYC ACRIS public property records](https://www.nyc.gov/site/finance/property/acris.page) / [NYC Open Data real-property legals](https://data.cityofnewyork.us/d/8h5j-fqxa) / [Manhattan County Clerk business certificates](https://www.nycourts.gov/courts/1st-judicial-district/new-york-county-clerks-office/business-department) | Trace legal parcels and property owners separately from sole proprietors or general partnerships using local business certificates. Availability, historical coverage and fees vary; no request without consent. |
+| [Cornell Kheel ACWA records](https://rmc.library.cornell.edu/EAD/htmldocs/KCL05619.html) / [textile and garment guide](https://guides.library.cornell.edu/francesperkins/textileunions) / [NYU Tamiment union ephemera finding aid](https://findingaids.library.nyu.edu/tamwag/pe_019/) | Occupational sources, including historical labor/garment records and manufacturer directories. Check access and whether named worker records survive. |
+| [Center for Jewish History landsmanshaft records guide](https://libguides.cjh.org/genealogyguides/landsmanshaftn/locating_records) / [Jewish Genealogical Society of New York](https://jgsny.org/) | Hometown associations, burial and local genealogy pathways. |
+| [archival.name Kraków/Podgórze censuses](https://archival.name/krakow/censuses/) / [Galicia directories](https://archival.name/galicia/directories/) / [regional collection guide](https://archival.name/galicia/) | Search digitized census, address/trade/directories, house lists and conscript finding aids, including links to originals. Automated transcriptions and linked family suggestions are leads, not independent proof. |
+
+These sources are starting points and do not imply complete coverage, free access to every record, or authorization to reproduce material.
+
+
+---
+
 # Research coverage and durable search ledger
 
 "No stones left unturned" is an auditable coverage goal, not a promise that records exist. For each open question, state search space, what was actually inspected, unresolved barriers, and the next highest-yield route.
@@ -769,6 +825,8 @@ A practical directory based on the repositories, catalogs, indexes and source le
 
 For broader country-by-country coverage, including US federal/state archives, the Russian Empire, Europe, Canada, Latin America, Oceania and selected Asian and African sources, consult [international archival coverage](international-archives.md). For difficult searches and migration bridges, consult [advanced discovery](advanced-discovery.md).
 
+For Jewish and other community newspapers, telephone/address directories, marriage-index scans, street-based census searches and union records, see the [newspapers and directories guide](newspapers-and-directories.md).
+
 For Jewish-specific name patterns, gravestone interpretation, calendar and religious-marriage discrepancies, see [Jewish family-history research](jewish-genealogy.md).
 
 ## 1. Holocaust, wartime and displaced-person records
@@ -813,7 +871,7 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [Dan Hirschberg's Kraków genealogy collection (UCI)](https://www.ics.uci.edu/~dhirschb/genealogy/Krakow/) / [original scans](https://www.ics.uci.edu/~dhirschb/extra_html/) | Compiled Kraków Jewish family data and original civil-book scans. Read the exact act, amendment, column and page; don't treat compiled families as independently proven. |
 | [GenBaza](https://genbaza.pl/) | Polish archival vital-record image collections, particularly when catalogs lack searchable individual data. Access varies. |
 | [Romanian National Archives: Descoperă](https://descopera.arhivelenationale.ro/) | Romanian civil registers from former Hungarian jurisdictions; find archival book indexes then actual folio, page and act in multipart scans. A partial PDF is not a searched register. |
-| [Romania archival name guide](https://archival.name/) | Discover historic Jewish community registers and digitization locations; verify original repository and coverage. |
+| [archival.name](https://archival.name/) / [Kraków/Podgórze censuses](https://archival.name/krakow/censuses/) / [Galicia directories](https://archival.name/galicia/directories/) | Historic registers, household censuses and address/trade directories across Central and Eastern Europe, including original archival scan locators. Verify automated transcriptions and coverage; do not merge by suggested relationships. |
 | [HungarianRecords](https://hungarianrecords.com/) | Gazetteer and local register pointers for historical Hungary/modern Romania, Slovakia or Ukraine. Verify historical district rather than present border. |
 | [Hungaricana](https://library.hungaricana.hu/) | Historic maps, censuses, archives and localities; useful where a historic town was divided by new borders. |
 | [Slovakia Ministry of Interior / State Archives](https://www.minv.sk/) | State archive inventories, birth/marriage registers, national census holdings, archival access and current fee schedules. Obtain file/film reference before requesting an original. |

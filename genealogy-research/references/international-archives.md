@@ -6,7 +6,7 @@ Choose the historical jurisdiction **at the date of the event**, not merely mode
 
 ## United States: federal, state, local and community records
 
-The [original US resource directory](resource-catalog.md#3-immigration-citizenship-and-united-states-records) includes NARA, USCIS, NYC certificates, congressional records and immigration indexes. Extend it with these sources. State laws, record start years, public-access windows and custodians differ; federal archives generally do not hold state civil birth/marriage/death certificates.
+The [newspapers and directories guide](newspapers-and-directories.md) expands community newspapers, street-to-ED census research, historic phone and address directories, state/city marriage indexes, and occupations/union archives. The [original US resource directory](resource-catalog.md#3-immigration-citizenship-and-united-states-records) includes NARA, USCIS, NYC certificates, congressional records and immigration indexes. Extend it with these sources. State laws, record start years, public-access windows and custodians differ; federal archives generally do not hold state civil birth/marriage/death certificates.
 
 | Resource | Record classes and use |
 |---|---|
