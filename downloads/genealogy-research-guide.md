@@ -2,40 +2,72 @@
 
 Upload this file into an ordinary ChatGPT conversation and ask it to follow the research workflow. You do not need to run code. Start with a person, question, or documents you are comfortable sharing. Ask for a cited family history, coverage ledger, and unresolved questions. Do not publish sensitive family records in public repos or chats.
 
-This file consolidates the skill and its reference guides for use without a plugin. Section links in the original skill refer to the corresponding headings below. The optional validator, controlled-search ledger and GEDCOM audit helpers, and fictional fixtures are in the GitHub repository; they are not required for ordinary research.
+This file consolidates the skill and its reference guides for use without a plugin. Use the linked reference contents below to navigate the complete guide. Links to optional repository files open GitHub. The optional validator, controlled-search ledger and GEDCOM audit helpers, and fictional fixtures are in the GitHub repository; they are not required for ordinary research.
 
 Created by Heshie Brody ([@heshie](https://x.com/heshie)). The project originated in research into his own Jewish family history and has been expanded to support families of any heritage.
 
 Source: https://github.com/anihakutin/genealogy-research-skill
+
+## Contents
+
+- [Research workflow](#skill-workflow)
+- [Advanced discovery when a direct search stalls](#ref-advanced-discovery)
+- [Collaborative product guidelines](#ref-collaboration-and-release)
+- [Portable genealogy evidence bundle (v1)](#ref-data-contract)
+- [Synthetic decision examples](#ref-decision-examples)
+- [Evidence intake and document handling](#ref-document-intake)
+- [Expanded country and collection directory](#ref-expanded-country-directory)
+- [Family Folio design blueprint](#ref-family-folio-design)
+- [FamilySearch: four different discovery routes](#ref-familysearch)
+- [Chronology, maps, summaries and source presentation](#ref-historical-narrative)
+- [Linking people and deciding claims](#ref-identity-resolution)
+- [International archival coverage](#ref-international-archives)
+- [Jewish family-history research: names, graves, migration and missing relatives](#ref-jewish-genealogy)
+- [Newspapers, directories, address-based census and occupational research](#ref-newspapers-and-directories)
+- [Research coverage and durable search ledger](#ref-research-coverage)
+- [Research integrity: interviews, controls and independent review](#ref-research-integrity)
+- [Research website directory](#ref-resource-catalog)
+
+---
+
+<a id="skill-workflow"></a>
 
 ---
 name: genealogy-research
 description: Research and maintain an evidence-backed family tree, identify people across historical records and spelling variants, verify relationships, reconcile conflicting dates, investigate missing relatives, or review contributor-submitted genealogy documents. Use for lineage research, archive searches, source audits, and expanding an existing documented family history; not for locating living people without their consent.
 ---
 
+<a id="skill-workflow--genealogy-research"></a>
+
 # Genealogy Research
 
 Build a reproducible, evidence-first historical record, not a plausible-looking tree. Preserve the user's existing project, its identifiers, and documented uncertainty. Progress with available evidence; ask for the smallest discriminating missing fact only when necessary. Do not promise that every record survives or that a search can reconstruct all ancestors.
 
+<a id="skill-workflow--operating-modes"></a>
+
 ## Operating modes
-- **New family or contribution:** capture the intake and process each provided artifact with [document intake](references/document-intake.md). Treat family testimony as evidence with attribution; never promote it to a verified archival fact. For a blank tree, use the short, non-leading interview in [research integrity](references/research-integrity.md).
-- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](references/research-coverage.md) and consult the [source website directory](references/resource-catalog.md) and [international archival coverage](references/international-archives.md) for actual archival paths. Use the [expanded country directory](references/expanded-country-directory.md) for 56 selected additional entry points and a linked 110-country/territory discovery catalog. Verify primary providers and credit the resource-discovery provenance separately from archival evidence. For FamilySearch, distinguish indexed records, full-text, catalog and image routes with [FamilySearch discovery](references/familysearch.md). For historical press, local directories, street-based census searches and occupations, use [newspapers and directories](references/newspapers-and-directories.md). When ordinary searches stall or a migration link is missing, use [advanced discovery](references/advanced-discovery.md). Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
-- **Jewish family history and Holocaust-era records:** apply [Jewish family-history research](references/jewish-genealogy.md) for Hebrew gravestones, patronymics, maternal surnames, regional naming, calendar discrepancies, submitter searches and handling perpetrator records.
-- **Is this the same person?** apply [identity resolution](references/identity-resolution.md) before linking, merging or asserting kinship. Distinguish naming variants from identity claims and a shared surname from a shared ancestor.
-- **Review a tree or integrate collaborative submissions:** follow [collaboration and release](references/collaboration-and-release.md) and [data contract](references/data-contract.md). Read the latter before writing a machine-readable bundle. Use [historical narrative](references/historical-narrative.md) for timelines, maps and summaries.
-- **Build a family history website:** apply [Family Folio design blueprint](references/family-folio-design.md) for the optional mobile-ready fan-chart and chronological archive presentation. Use only the new family’s authorized evidence, not the example records.
-- **Test a research decision:** use the fictional cases in [decision examples](references/decision-examples.md); for structured data, run the supplied validator.
+- **New family or contribution:** capture the intake and process each provided artifact with [document intake](#ref-document-intake). Treat family testimony as evidence with attribution; never promote it to a verified archival fact. For a blank tree, use the short, non-leading interview in [research integrity](#ref-research-integrity).
+- **Find ancestors, missing relatives or collateral branches:** follow [research coverage](#ref-research-coverage) and consult the [source website directory](#ref-resource-catalog) and [international archival coverage](#ref-international-archives) for actual archival paths. Use the [expanded country directory](#ref-expanded-country-directory) for 56 selected additional entry points and a linked 110-country/territory discovery catalog. Verify primary providers and credit the resource-discovery provenance separately from archival evidence. For FamilySearch, distinguish indexed records, full-text, catalog and image routes with [FamilySearch discovery](#ref-familysearch). For historical press, local directories, street-based census searches and occupations, use [newspapers and directories](#ref-newspapers-and-directories). When ordinary searches stall or a migration link is missing, use [advanced discovery](#ref-advanced-discovery). Use names, dates, places, relationships and record numbers together; plan and log independent searches; preserve a useful next step when blocked.
+- **Jewish family history and Holocaust-era records:** apply [Jewish family-history research](#ref-jewish-genealogy) for Hebrew gravestones, patronymics, maternal surnames, regional naming, calendar discrepancies, submitter searches and handling perpetrator records.
+- **Is this the same person?** apply [identity resolution](#ref-identity-resolution) before linking, merging or asserting kinship. Distinguish naming variants from identity claims and a shared surname from a shared ancestor.
+- **Review a tree or integrate collaborative submissions:** follow [collaboration and release](#ref-collaboration-and-release) and [data contract](#ref-data-contract). Read the latter before writing a machine-readable bundle. Use [historical narrative](#ref-historical-narrative) for timelines, maps and summaries.
+- **Build a family history website:** apply [Family Folio design blueprint](#ref-family-folio-design) for the optional mobile-ready fan-chart and chronological archive presentation. Use only the new family’s authorized evidence, not the example records.
+- **Test a research decision:** use the fictional cases in [decision examples](#ref-decision-examples); for structured data, run the supplied validator.
+
+<a id="skill-workflow--research-loop"></a>
 
 ## Research loop
 
 1. **Understand the question and baseline.** Read the existing lineage, source inventory, verified facts, unresolved claims, previous negative searches, user corrections, consent and cost constraints. Establish the target person with stable ID, known relationships, approximate date range and locations. Keep each independent claim separate (identity, parentage, marriage, event, fate).
 2. **Intake and preserve evidence.** Save the original as received where authorized, hash it, record actual provenance, repository and exact locator. Assign stable source and artifact IDs. Keep raw image, literal transcription, translation, and interpretation separate. Cite scans by page/frame/row as well as link. Index previews are not originals; inherited trees and family stories are not independent corroboration.
 3. **Create a search plan.** Generate plausible alternate names, transliterations, scripts, maiden names, historical place names and border changes. Search names and contextual identifiers, not just transliterations. Start with known repositories and original records, then neighboring jurisdictions, relatives, institutions, and post-event records. Separate tasks may be delegated when appropriate; prevent duplicate searches by assigning distinct targets and requiring citations.
-4. **Execute and log.** Record exact queries, variants, filters, date ranges, collections/pages searched, access status, results and evidence acquired. Inspect original pages whenever available; search the surrounding pages and record family, witnesses, addresses and identifiers. Negative results must state coverage and limits; check a known-positive control in the same collection before drawing a scoped search-negative conclusion. Log actual pages read, not downloads or catalog counts. Coordinate one researcher per provider and stop all researchers at the first block. See [research integrity](references/research-integrity.md). Search independent record-creation processes, not just copies of the same index. Use authorized existing accounts or free registrations when the user has approved them; no payment method, paid subscription or trial with charges. A normal human-verification challenge may be attempted once only if explicitly authorized and permitted by the site and current tools. Stop at the first rejection or access block; no retries, evasion or bypass. If login, fees, verification or an outage prevents access, give the user the exact page, requirement and action needed; record not searched (blocked), or partially searched if some records were inspected. Continue other authorized searches.
+4. **Execute and log.** Record exact queries, variants, filters, date ranges, collections/pages searched, access status, results and evidence acquired. Inspect original pages whenever available; search the surrounding pages and record family, witnesses, addresses and identifiers. Negative results must state coverage and limits; check a known-positive control in the same collection before drawing a scoped search-negative conclusion. Log actual pages read, not downloads or catalog counts. Coordinate one researcher per provider and stop all researchers at the first block. See [research integrity](#ref-research-integrity). Search independent record-creation processes, not just copies of the same index. Use authorized existing accounts or free registrations when the user has approved them; no payment method, paid subscription or trial with charges. A normal human-verification challenge may be attempted once only if explicitly authorized and permitted by the site and current tools. Stop at the first rejection or access block; no retries, evasion or bypass. If login, fees, verification or an outage prevents access, give the user the exact page, requirement and action needed; record not searched (blocked), or partially searched if some records were inspected. Continue other authorized searches.
 5. **Resolve identities and relationships.** Use high-specificity matches (full date/place, parents/spouse, stable reference number, address, signature/photo when appropriately documented). Record conflicts, alternate candidates and why they were rejected. Before establishing a match between names, require at least two meaningful corroborating details beyond the name (e.g. exact birth date/place, parents, spouse, address, stable identifier), independently supported where possible. Consider conflicts and what evidence would disprove the link; do not count duplicated records or vague matches. A shared birth year/name alone is not enough. A confirmed identity does not establish every event or relationship. Do not merge ambiguous records; link as candidate with a reason and next test.
 6. **Evaluate assertions.** Each claim has its own evidence, status, provenance and reviewer decision. Prefer a contemporary original when authentic and relevant, but assess informant knowledge, purpose, transcription errors and independence. A later testimony may be authoritative about a firsthand experience but weak about an exact date. Preserve conflicting values instead of silently overwriting. For decisive ambiguous handwriting or a single-document parent link, seek an independent, hypothesis-blind reading with appropriate privacy permissions; reconcile against the image, not by voting. Distinguish date of document, event, appointment, approval, issue and physical occurrence; formal orders do not prove compliance, transfers or death.
-7. **Verify and integrate.** For GEDCOM exports, use the optional read-only ancestor audit and prioritize weak edges closest to the focal person (see [research integrity](references/research-integrity.md)). Run graph/data checks; examine uncertain sibling groups and dates, relationship directions, source links, duplicate people/documents/events, chronological consistency and place boundaries. Use reviewer approval and reversible merge history for material changes. Never invent missing ancestors or convert a lead to fact. Preserve literal details on appropriate profile, and update chronology and map only at the supported precision.
+7. **Verify and integrate.** For GEDCOM exports, use the optional read-only ancestor audit and prioritize weak edges closest to the focal person (see [research integrity](#ref-research-integrity)). Run graph/data checks; examine uncertain sibling groups and dates, relationship directions, source links, duplicate people/documents/events, chronological consistency and place boundaries. Use reviewer approval and reversible merge history for material changes. Never invent missing ancestors or convert a lead to fact. Preserve literal details on appropriate profile, and update chronology and map only at the supported precision.
 8. **Finish the pass and keep a research ledger.** Deliver concise findings ranked by evidentiary strength, exact source locators, saved originals if authorized, conflicts, excluded candidates, blocked collections and specific next research targets. Before concluding a dead end, try at least five materially different relevant avenues where accessible, such as different record creators, sibling, address, historic jurisdiction and later records. If access/availability prevents five attempts, identify unsearched routes and why; preserve unknown status. Draft a precise inquiry in the archive’s own working language plus the user’s language; do not send without approval. Keep searching where new productive evidence exists, not endlessly repeating the same failed query. If ongoing work is requested, set a follow-up cadence/stop condition and avoid repeated alerts for unchanged findings.
+
+<a id="skill-workflow--evidence-statuses-per-assertion"></a>
 
 ## Evidence statuses (per assertion)
 - **Documented:** a directly examined record or authoritative index explicitly states this value. Specify the observation type; this alone does not prove identity, accuracy or historical occurrence.
@@ -48,6 +80,8 @@ Build a reproducible, evidence-first historical record, not a plausible-looking 
 - **Unknown:** no defensible conclusion. Absence from an incomplete source is not proof of death, migration or nonexistence.
 
 An assertion status describes the **specific proposition**, not the person or an entire source. Never describe a record index as a verified original image or use a numeric confidence score as a substitute for reasoning. Use a short written rationale.
+
+<a id="skill-workflow--publication-and-permissions"></a>
 
 ## Publication and permissions
 
@@ -62,15 +96,23 @@ Run from the skill folder or use an absolute script path. Structural validation 
 
 ---
 
+<a id="ref-advanced-discovery"></a>
+
+<a id="ref-advanced-discovery--advanced-discovery-when-a-direct-search-stalls"></a>
+
 # Advanced discovery when a direct search stalls
 
-Read with [identity resolution](identity-resolution.md), [research coverage](research-coverage.md), and [international archives](international-archives.md). Apply only relevant steps, retaining a log of actual coverage. Inspiration and additional technical paths: [Genealogy Agent Skills by Jacob Cuthbertson (ItIsCuthNotCup)](https://github.com/ItIsCuthNotCup/genealogy-agent-skills), especially its US census/vital, Italy, Ulster, surname and open-archive modules. This guide independently describes and adapts useful research strategies; it does not bundle or execute that project's code. Its optional tools are external, independently maintained and subject to the upstream license and service terms.
+Read with [identity resolution](#ref-identity-resolution), [research coverage](#ref-research-coverage), and [international archives](#ref-international-archives). Apply only relevant steps, retaining a log of actual coverage. Inspiration and additional technical paths: [Genealogy Agent Skills by Jacob Cuthbertson (ItIsCuthNotCup)](https://github.com/ItIsCuthNotCup/genealogy-agent-skills), especially its US census/vital, Italy, Ulster, surname and open-archive modules. This guide independently describes and adapts useful research strategies; it does not bundle or execute that project's code. Its optional tools are external, independently maintained and subject to the upstream license and service terms.
+
+<a id="ref-advanced-discovery--reconstruct-a-spelling-history-not-a-single-preferred-spelling"></a>
 
 ## Reconstruct a spelling history, not a single preferred spelling
 
 Start with spellings actually recorded, including literal handwriting, signed names, clerk spellings, maiden names, married names, aliases, religious names and search-index errors. Generate bounded candidates by era, language, likely transcription error and record creator. For example, diacritics lost in English, phonetic matching, joined patronymic particles, transliteration from Cyrillic or Hebrew, regional spelling and OCR confusions. Preserve the evidence spelling unchanged; attach each generated variant as a query hypothesis. Search surname and locality separately where the interface supports it. Search a rare spouse or sibling without the target surname when needed.
 
 Do not assert an intentional name change just because two names differ. For immigration, compare original departure/arrival documents, later naturalization or name-change records, and the [NARA explanation of immigration name changes](https://narations.blogs.archives.gov/2009/12/18/family-history-friday-the-real-scoop-about-name-changes-in-immigration-records/); a common story about Ellis Island is not evidence of what occurred to a specific person. Surname etymology and regional clustering guide searches but cannot prove an ancestor. Prefer names written by the person where authenticity and context are clear; a signature still does not establish a motive.
+
+<a id="ref-advanced-discovery--use-records-in-a-destination-country-to-identify-origins"></a>
 
 ## Use records in a destination country to identify origins
 
@@ -80,6 +122,8 @@ Do not assert an intentional name change just because two names differ. For immi
 4. Verify the bridge ancestor by ancestor. Do not extend a sibling's parents to someone with disputed sibling or half-sibling status. If the alleged emigrant sibling is unverified, treat this as a parallel hypothesis.
 
 Additional US paths: [NARA 1950 Census](https://1950census.archives.gov/search/) and [developer dataset](https://www.archives.gov/developer/1950-census) for original enumeration sheets; [SSA deceased-person SS-5 guidance](https://www.ssa.gov/faqs/en/questions/KA-02585.html) for requests where authorized, subject to redactions and fees; [NARA manifest annotation guide](https://www.archives.gov/research/immigration/passenger-manifest-annotations) for later file references. Use exact district, page, line, file number, certificate number and date. Do not equate a petition, draft registration or manifest annotation with an event whose completion requires a later record.
+
+<a id="ref-advanced-discovery--replace-a-missing-record-class"></a>
 
 ## Replace a missing record class
 
@@ -91,6 +135,8 @@ Additional US paths: [NARA 1950 Census](https://1950census.archives.gov/search/)
 | Original surname not indexed | Use exact dates, addresses, occupation/employer, spouse, witnesses, household neighbors, enumeration district, original alphabetic register and textual searches in local books. |
 | Death not documented | Cemetery interment and lot registers; funeral notices, probate/guardianship and succession, hospital or institutional files, later family reports, migration and missing-person records. A plot owner/occupant may not be related. |
 | Alleged prominent/royal ancestor | Require every parent-child bridge; locate actual primary deeds, court papers or correspondence before attaching notable biographies. A title or a similar name in a published pedigree is not proof. |
+
+<a id="ref-advanced-discovery--trace-property-compensation-and-historical-addresses"></a>
 
 ## Trace property, compensation and historical addresses
 
@@ -104,9 +150,13 @@ Property claims and compensation decisions can survive when civil records do not
 
 For Poland, the [official Geoportal cadastral data guide](https://www.geoportal.gov.pl/pl/dane/ewidencja-gruntow-i-budynkow-egib/) describes present-day parcel identifiers and source coverage. Use current parcel geometry for location orientation, then confirm historical numbering and ownership from period records. Other countries have different land-record systems and access rules.
 
+<a id="ref-advanced-discovery--search-archival-inventories-even-when-a-names-database-is-missing"></a>
+
 ## Search archival inventories even when a names database is missing
 
 A collection catalog may index only fonds or series titles, while downloaded PDF finding aids contain separate surname, geographic, or institutional indexes. Find the relevant record-creating institution, municipality and date range first; then search or read the actual attached inventory, noting spelling variants and alphabetical bands. A name in an index is a locator, not a document read. Capture the collection and unit numbers, former signature where listed, record type, dates and index page. Request the underlying file only after approval. For example, the [Jewish Historical Institute inventories](https://www.jhi.pl/en/collections/inventories) explicitly distinguish their collection catalog from personal-name searching and explain that some attached inventories contain name and geographic indexes. Look for aid applications, household registrations, emigrant correspondence and postwar missing-person court files as separate record classes.
+
+<a id="ref-advanced-discovery--efficient-document-search"></a>
 
 ## Efficient document search
 
@@ -115,6 +165,8 @@ For a long scanned alphabetical index, establish the actual sort key and alphabe
 Search inside digitized books and city directories when a provider supports full-text OCR; metadata search alone will miss names inside pages. Try a rare name with a place, business, spouse, or known address; search business name and street address independently. Cite the page and edition after viewing the scan. An OCR snippet is only a lead. In an unindexed household census, narrow using enumeration district maps, street directories, employer or nearby relatives rather than the full population.
 
 Check the providers' current public APIs and documented usage before programmatic access. For example, [Open Archives API](https://www.openarchieven.nl/api/docs/?lang=en) documents structured search, and [NARA catalog API](https://www.archives.gov/research/catalog/help/api) has its own access requirements. The linked external repository provides optional specialists and CLIs; review their implementation, permissions, network behavior and license before separate authorized use. Do not assume any endpoint remains stable or that bulk downloading is permitted. Respect rate limits, back off when throttled and use approved UI or catalog alternatives when blocked.
+
+<a id="ref-advanced-discovery--family-and-community-reconstruction"></a>
 
 ## Family-and-community reconstruction
 
@@ -125,9 +177,15 @@ The existing individual-assertion evidence statuses are the authority in this sk
 
 ---
 
+<a id="ref-collaboration-and-release"></a>
+
+<a id="ref-collaboration-and-release--collaborative-product-guidelines"></a>
+
 # Collaborative product guidelines
 
 This is an implementation-neutral architecture for a larger family-history system. It supports private workspaces plus optional shareable historical views. It does not grant permissions to deploy, contact people, incur charges, or publish private information.
+
+<a id="ref-collaboration-and-release--contributor-flow"></a>
 
 ## Contributor flow
 
@@ -139,6 +197,8 @@ This is an implementation-neutral architecture for a larger family-history syste
 6. **Commit transaction:** write new assertions and provenance, not a blind replacement; preserve prior versions. Merge by canonical ID with explicit decision, redirect stale references and keep rollback/split. Report exactly what changed. Duplicate uploads add provenance, not duplicate events.
 7. **Publish explicitly approved projection** only after rights, privacy and validation gates; cache invalidation/version checks; direct links to profile, source, timeline event, map and research queue as authorized. Do not leak hidden rows via full-text search, API, CSV, JSON payloads, previews, cache, sitemap, social sharing, logs or downloadable bundles. A public URL is not private even if unlisted. Omit living and possibly living people’s identifying details from public outputs and external archival communications. Keep only names and relationships in private family-tree display, not their personal dates, addresses, contacts or sensitive details.
 8. **Corrections and disputes:** offer a simple correction/report route, show evidence and previous interpretation, acknowledge receipt, preserve alternatives, notify relevant authorized reviewers, correct downstream data. Support withdrawal/redaction and source-rights revocation; don't erase the fact of an edit from authorized audit logs. Provide privacy-preserving export and delete/retention workflows.
+
+<a id="ref-collaboration-and-release--data-and-quality-gates"></a>
 
 ## Data and quality gates
 
@@ -155,6 +215,8 @@ Suggested components and permissions:
 - Public projection with only explicitly approved, minimized facts and allowed previews. Separate private raw storage; never deploy raw source bundle to a client-side public website.
 - Read-only research workers scoped by workspace and assigned question; rate limits, cost budget, permissions, duplicate-search locks, idempotent commit keys.
 
+<a id="ref-collaboration-and-release--product-experience"></a>
+
 ## Product experience
 
 - Show an ancestral graph with explicit family branches, configurable generations and clearly distinguished collateral/sibling nodes. Unknown ancestor slots remain unknown. Do not confuse color with evidence status; use labels and accessible contrast.
@@ -164,6 +226,8 @@ Suggested components and permissions:
 - Source cards with previews, zoom, original link and exact record locator; annotate and translate; show when preview unavailable or restricted. Avoid duplicates by hashes/source lineage.
 - Research dashboard: outstanding questions, last search, coverage matrix, blocked archives, candidate matches, request status and next action. Personalize cost/permission and ongoing check preferences. Surface meaningful deltas, not repetitive "still researching" messages.
 - Desktop/mobile parity, touch targets, zoom, keyboard/focus navigation and contrast, URL/deep-link sharing (profile, source, timeline, map) only for authorized routes. Test copied links logged-out on public view and ensure private routes reject access. Do not publish more data just to make a share link work.
+
+<a id="ref-collaboration-and-release--release-checklist"></a>
 
 ## Release checklist
 
@@ -176,9 +240,15 @@ Suggested components and permissions:
 
 ---
 
+<a id="ref-data-contract"></a>
+
+<a id="ref-data-contract--portable-genealogy-evidence-bundle-v1"></a>
+
 # Portable genealogy evidence bundle (v1)
 
 Use this model for new research exchanges, or map to the existing project's equivalent fields. It deliberately separates evidence, assertions, identities, relationships, events and reviews. The validator tests structural and visibility invariants, not historical truth. Every ID is a stable workspace-local opaque string. A name is never an identifier.
+
+<a id="ref-data-contract--required-top-level-arrays-and-fields"></a>
 
 ## Required top-level arrays, and fields
 
@@ -206,6 +276,8 @@ Visibility = private/shared/public. Public publication must use a dedicated proj
 
 Source lineage: use `underlying_source_id` to designate the parent original/copy lineage; do not treat duplicate indexes as independent. Artifact exact duplicates share a canonical hash; provenance can point to the same ID. Record derivative art separately (each byte sequence differs), and preserve original unmodified. Search ledger can cite source IDs that were actually found. Record negative and failed queries separately. Review decision does not automatically change publication rights.
 
+<a id="ref-data-contract--example-and-validation"></a>
+
 ## Example and validation
 
 The synthetic fixture in repository `tests/fictional_bundle.json` demonstrates different name forms, uncertain event, and a rejected match. No real family data. Run:
@@ -217,6 +289,10 @@ Validation catches duplicates, missing references, impossible or malformed date 
 
 
 ---
+
+<a id="ref-decision-examples"></a>
+
+<a id="ref-decision-examples--synthetic-decision-examples"></a>
 
 # Synthetic decision examples
 
@@ -235,13 +311,21 @@ All names, IDs, dates and documents below are invented for testing. Do not searc
 
 ---
 
+<a id="ref-document-intake"></a>
+
+<a id="ref-document-intake--evidence-intake-and-document-handling"></a>
+
 # Evidence intake and document handling
+
+<a id="ref-document-intake--minimal-intake"></a>
 
 ## Minimal intake
 
 Ask the contributor for **what they have**, not a completed pedigree. For living or possibly living relatives, ask only for name and relationship; do not solicit personal details, disclose them in archival letters, or include them in public output. Accept a name, photographed note, scanned document, family account, link, photo album, cemetery inscription or oral-history audio/transcript. Ask the submission owner what relationship, person, source, or event it may concern; approximate era and location; how they acquired it; whether they consent to private research storage and separately public display. Optional alternate names, known relatives, language, places of residence, occupation, migration and burial details are powerful disambiguators. Unknown is valid; never require people to guess.
 
 Store the original submission untouched, with submitter scope/owner, receipt date, attribution, rights and consent, original filename, MIME type, SHA-256, byte size, and acquisition URL/date when external. Uploads can contain private or restricted information; do not assume that an upload permits external disclosure or publication. Preserve multiple pages, back sides, envelopes, attached notes, stamps, seals and marginalia. Connect them into one document logically; keep page identifiers and sequence.
+
+<a id="ref-document-intake--source-record"></a>
 
 ## Source record
 
@@ -253,14 +337,18 @@ Capture:
 - Source lineage: original, official certified copy, image of an original, transcription, index, derivative tree, abstract, secondary history, or family recollection. Link copies to their underlying source process.
 - Rights metadata: public-domain or permission evidence, attribution requirements, link-only, restricted, or unknown. No assumption based on the age of the event.
 
+<a id="ref-document-intake--reading-difficult-records"></a>
+
 ## Reading difficult records
 
 1. Verify the page/card and whether there are other pages. Read nearby table headings, abbreviations and continuation pages. Crop for inspection without altering the original. Rotate for legibility if needed; preserve original and label edited working copy.
 2. Transcribe **literally**, including diacritics, original dates, scripts, overwritten/crossed-out text, stamps, blank fields and uncertain letters. Use brackets for uncertain readings, e.g. `[W?lber]`; distinguish true blank from illegible/missing. Record line/page. Do not silently correct or make up words from an expected family story.
-3. Translate separately; retain specific administrative terms and explain their historical meaning. Have a second reader check ambiguous names/date or a material claim without supplying your inferred reading where feasible; see the [independent transcription workflow](research-integrity.md). Prefer a native-language reference for obscure terms.
+3. Translate separately; retain specific administrative terms and explain their historical meaning. Have a second reader check ambiguous names/date or a material claim without supplying your inferred reading where feasible; see the [independent transcription workflow](#ref-research-integrity). Prefer a native-language reference for obscure terms.
 4. Extract individual assertions. Separate printed boilerplate, handwritten variable content, administrative stamps, application approvals, scheduled dates, and later annotations. A crossed-out notice is not proof of its cancellation unless the administrative meaning is established. A blank reporting date is not a receipt.
 5. Compare extracted details to known records: signatures, exact dates, household members, witness addresses, occupation, document numbers. Use original spelling in evidence and normalized text for lookup. Do not make face identification definitive from visual similarity alone.
 6. Save the verified original privately where authorized, and cite public index facts appropriately. A catalog listing of a 100-page collection is not inspection of all pages. If a scan cannot be retrieved, say why and store precise request details.
+
+<a id="ref-document-intake--source-and-media-duplication"></a>
 
 ## Source and media duplication
 
@@ -271,9 +359,15 @@ Generate public thumbnails from authorized materials only. Redact on derivatives
 
 ---
 
+<a id="ref-expanded-country-directory"></a>
+
+<a id="ref-expanded-country-directory--expanded-country-and-collection-directory"></a>
+
 # Expanded country and collection directory
 
-For countries or record classes outside the curated [international archives guide](international-archives.md), consult [Dan Munz’s genealogy sources by country](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2) ([JSON](https://gist.githubusercontent.com/danmunz/85b7725536aed8730d5b7f25018d78c2/raw/genealogy-sources-by-country.json)). The December 27, 2026 snapshot lists **1,089 entries, 1,062 unique URLs, 110 countries and territories, and 15 regional/community groups**. A normalized URL comparison against this skill’s v1.5.1 Markdown references identified **874 external URLs not already listed**. This is a candidate pool, not 874 proven additional archives: several point to alternate entry pages, tools, collections or existing institutions. We link to the full living directory rather than republishing its text.
+For countries or record classes outside the curated [international archives guide](#ref-international-archives), consult [Dan Munz’s genealogy sources by country](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2) ([JSON](https://gist.githubusercontent.com/danmunz/85b7725536aed8730d5b7f25018d78c2/raw/genealogy-sources-by-country.json)). The December 27, 2026 snapshot lists **1,089 entries, 1,062 unique URLs, 110 countries and territories, and 15 regional/community groups**. A normalized URL comparison against this skill’s v1.5.1 Markdown references identified **874 external URLs not already listed**. This is a candidate pool, not 874 proven additional archives: several point to alternate entry pages, tools, collections or existing institutions. We link to the full living directory rather than republishing its text.
+
+<a id="ref-expanded-country-directory--use-the-external-directory-safely"></a>
 
 ## Use the external directory safely
 
@@ -282,6 +376,8 @@ For countries or record classes outside the curated [international archives guid
 - Use only the relevant few entries, deduplicate against the research ledger by collection and record-creation process, and run positive-control searches where possible. Do not indiscriminately scan every website or upload private records.
 - Source access changes. Some results require a paid subscription, free account, on-site access or eligibility. Stop at the first block or payment prompt; obtain permission when needed. Record blocked or unsearched separately from verified negatives.
 - Cite the archive and actual act/page/file for every genealogical claim. Acknowledge the external directory and the contributing repository when a research resource was located through it; those acknowledgments are not evidence.
+
+<a id="ref-expanded-country-directory--selected-additions"></a>
 
 ## Selected additions
 
@@ -346,6 +442,8 @@ These entries were selected because their entry URL was not in the v1.5.1 refere
 | Iceland | [Manntal — Historical census search](https://manntal.is/) | Historical census search; follow household, place and original census citations. | [Agent Skills](https://github.com/ItIsCuthNotCup/genealogy-agent-skills/blob/6f82faed3a8ec7f943d31afb57d4fc01ab83a5c1/nordic-scandinavian-genealogy/scripts/nordic_archives_cli.py#L753) |
 | Luxembourg | [Archives nationales de Luxembourg — online reading room](https://archives.services-publics.lu/) | National archives online reading room; identify record series and access. | [Sliday](https://github.com/sliday/genealogy-research/blob/d5069dc70021f0468c5f6db81f4984147a77f825/references/france-benelux-switzerland-sources.md#L53) |
 
+<a id="ref-expanded-country-directory--source-acknowledgments"></a>
+
 ## Source acknowledgments
 
 Thanks to **[Dan Munz](https://gist.github.com/danmunz/85b7725536aed8730d5b7f25018d78c2)** for compiling and connecting the resource directories. The aggregation cites the maintainers and contributors of:
@@ -361,9 +459,15 @@ The row-level citations point to the source repository revisions provided by the
 
 ---
 
+<a id="ref-family-folio-design"></a>
+
+<a id="ref-family-folio-design--family-folio-design-blueprint"></a>
+
 # Family Folio design blueprint
 
 **Live inspiration:** [Family Folio](https://family-folio-83e74.heshiebee.chatgpt.site). The owner has made the example publicly accessible. The reusable demo and screenshots in this repository use deliberately fictional family data and illustrative document placeholders; never copy the live family's records, photographs, or personal details into a new project.
+
+<a id="ref-family-folio-design--copy-and-paste-prompt-no-coding-required"></a>
 
 ## Copy-and-paste prompt (no coding required)
 
@@ -372,6 +476,8 @@ After you have researched and reviewed your family records with the genealogy-re
 > Build a mobile-first family-history web app inspired by the Family Folio example at https://family-folio-83e74.heshiebee.chatgpt.site and the accompanying design screenshots. Use my own reviewed genealogy data and only my authorized documents. Reproduce the fan-chart layout with sibling wedges in a separate color, chronological timeline, source gallery with previews, interactive map, chronological narrative, and an unresolved research view. Give every person, source, event, and view a stable shareable URL. Make it accessible and work equally well on mobile and desktop. Do not copy the example family's data or treat research hypotheses as facts. Use the design tokens and page specifications in this folder. Keep the site private until I explicitly choose what to share. Test it on desktop and mobile and give me a link.
 
 The research skill is the evidence discipline; this blueprint is the presentation system. The two should work independently. A static prototype can use browser-local data for a single editor. A real collaborative product requires authenticated workspaces, private originals, review queues and an explicit public projection.
+
+<a id="ref-family-folio-design--visual-direction"></a>
 
 ## Visual direction
 
@@ -390,7 +496,11 @@ Quiet, archival, editorial. The main canvas is an ivory paper surface; soft mult
 
 Named values are in [tokens.json](https://github.com/anihakutin/genealogy-research-skill/blob/main/design/tokens.json).
 
+<a id="ref-family-folio-design--page-schema"></a>
+
 ## Page schema
+
+<a id="ref-family-folio-design--1-family-tree-default"></a>
 
 ### 1. Family Tree (default)
 
@@ -399,11 +509,15 @@ Named values are in [tokens.json](https://github.com/anihakutin/genealogy-resear
 - Keep unknown slots blank or labeled unknown, not placeholder invented people. Don't attach candidate nodes as proven relatives. If two profiles might be the same person, show a clear question mark and alternative source links, not an automatic merge.
 - Legend: direct line, siblings, possible overlap. Pan with mouse/touch, keyboard arrows, zoom/pinch and reset. Controls to change root, depth, chart/tree; no duplicate colored sidebar cards. A selected wedge opens a profile sheet with name, aliases, date/place precision, relationships, evidence, photo and notes.
 
+<a id="ref-family-folio-design--2-person-detail-and-source-detail"></a>
+
 ### 2. Person detail and source detail
 
 - Right-side overlay on wide screens, full-height sheet on mobile. Top actions: copy link, close. Display monogram or specifically authorized portrait; full name with historical aliases, vital facts and source-specific uncertainty.
 - Tabs: overview, sources, relations. Source cards show an actual authorized image preview or clearly labeled index preview; fallback to a text card with exact catalog/collection/folio/page. Separate original record from later interpretation and family recollection. Clicking an image opens a dark full-screen pan/zoom viewer; provide original link and exact source locator. Each unique preview is displayed once.
 - Never fabricate a photo or scanned historical document. The design demo uses visibly labeled synthetic placeholders instead of false archival material.
+
+<a id="ref-family-folio-design--3-timeline"></a>
 
 ### 3. Timeline
 
@@ -413,12 +527,16 @@ Offer a keyboard-accessible year slider with an explicit date and previous/next 
 - Wide screens use a 120px right-aligned date column, left-aligned serif event headings and a fine vertical rule in the content column. Narrow screens use roughly 68px for date and the remainder for content. Max width 800px, no fixed row heights. Inline person and source links plus a labeled dated preview where authorized.
 - Era navigation anchors; start at earliest reliably supported generation. Distinguish approximate years, conflicting dates, planned vs occurred actions, and unresolved fate.
 
+<a id="ref-family-folio-design--4-artifacts--sources"></a>
+
 ### 4. Artifacts / Sources
 
 Sort by the date visible on the artifact, break ties predictably and group unknown dates explicitly. Offer search, filters for people, type and time, the result count and a reset. Keep the same results after closing an enlarged scan. Separate unlinked press leads from family records.
 
 - Responsive document gallery and source-tab views. Desktop grid auto-fill minimum 185–210px, phone two columns when readable; allow a single column for very narrow devices.
 - Thumbnails are document-first, not decorative cards. Label title, date, provenance, image type (original, index, translation), permissions and source note. Preview size around 180px high desktop, 125px phone, object-fit: contain; never crop away important text. Exact-duplicate hashes alias one gallery entity, preserve multiple citations.
+
+<a id="ref-family-folio-design--5-places"></a>
 
 ### 5. Places
 
@@ -427,14 +545,20 @@ Give overlapping points a selectable list alternative. On small screens avoid tr
 - Interactive OpenStreetMap-based map showing all relevant historical locations in one zoomed-out initial fit; no redundant location-filter strip over the map. Use zoom/pan and POI layer with clickable pins and related people/events. Cluster or list pins when dense. Keep map attribution visible and obey the tile provider's usage constraints. Historical names, modern name, jurisdiction at the event date and locality precision remain separate.
 - Display documented points; do not invent actual travel routes. Exact private residential locations of living people are excluded from public view. A city-center coordinate should not be described as the person's home.
 
+<a id="ref-family-folio-design--6-summary--story"></a>
+
 ### 6. Summary / story
 
 - Chronological, factual recount with generous editorial space; no invented thoughts/dialogue. Include historically sourced context and explicitly labeled reasoned inference. Direct quotes only when sourced and permitted. Person names and references are clickable. Inline galleries pair relevant photographs/documents and leave source chips directly beneath the narrative paragraph.
 - Desktop headline in large serif, narrative about 684px wide, small letter-spaced ochre era captions, thin section separators. Phone narrative about 18px, images remain in controlled two columns or stack when required.
 
+<a id="ref-family-folio-design--7-research"></a>
+
 ### 7. Research
 
 - Research dashboard is not an alternate family tree. Show open questions, candidate identities, source gap, coverage ledger, recent checks and next steps. Distinguish no match, access blocked, not searched, partially searched and verified candidate. Preserve provenance and status; don't simply list speculative names as descendants.
+
+<a id="ref-family-folio-design--state-and-url-routing"></a>
 
 ## State and URL routing
 
@@ -449,15 +573,21 @@ Canonical public view URLs support query params and normal reload/back-forward b
 
 Only use stable opaque IDs, not names as keys. A share link must not grant access to a private object. Support keyboard-operated navigation and visible hover/focus contrast. Respect browser back/forward. Deep links resolve after refresh and reject unknown or unauthorized IDs gracefully. In a static single-user app, version migrations must preserve locally edited user fields; export/import users' archives explicitly. In a collaborative system, use the skill's data contract, per-workspace access, transactional edits and auditable merge rollback.
 
+<a id="ref-family-folio-design--implementation-and-acceptance"></a>
+
 ## Implementation and acceptance
 
 - Start with the [self-contained fictional UI demo](https://github.com/anihakutin/genealogy-research-skill/blob/main/design/demo.html) and the design tokens. This is a representative visual mockup, not a production data store or an archival record viewer.
-- Build your own evidence-backed data model using the [skill contract](data-contract.md). Validate duplicate keys, reference integrity, parent cycles, conflicting identities, living-person visibility, media rights, and source/event deduplication.
+- Build your own evidence-backed data model using the [skill contract](#ref-data-contract). Validate duplicate keys, reference integrity, parent cycles, conflicting identities, living-person visibility, media rights, and source/event deduplication.
 - On desktop verify chart fits, side sheet and gallery scroll independently, and deep links work. On mobile verify 44px tap targets, safe area, menu visibility, chart pan/zoom, no horizontal overflow, and text contrast on all active/hover/focus states. Test keyboard navigation and reduced motion.
 - Authenticate and review public visibility separately from research. Test logged-out public URLs for approved content and confirm no user private data is serialized to public assets. Include attribution for maps/source images and respect archive conditions.
 
 
 ---
+
+<a id="ref-familysearch"></a>
+
+<a id="ref-familysearch--familysearch-four-different-discovery-routes"></a>
 
 # FamilySearch: four different discovery routes
 
@@ -472,29 +602,43 @@ This workflow is inspired by Nacho Iacovino's [Paper Trail FamilySearch guide](h
 
 Official [Full-Text Search guide](https://www.familysearch.org/en/blog/what-is-full-text-search), [current full-text help](https://articles.familysearch.org/hc/en-us/articles/41171158944667-How-do-I-use-Fulltext-Search) and [Catalog Learning Center](https://www.familysearch.org/en/help/helpcenter/familysearch-catalog-learning-center) explain the current interfaces. Check actual coverage; failure of one search surface does not exhaust the others.
 
+<a id="ref-familysearch--access-and-record-rights"></a>
+
 ## Access and record rights
 
 Read the current [FamilySearch terms](https://www.familysearch.org/en/legal/terms). Use approved personal research routes. FamilySearch restricts bulk downloads, scraping and harvesting without prior written permission. Do not automate scraping, use hidden or undocumented endpoints, perform bulk downloads, parallelize access, or rehost restricted content. Account access is not permission for those actions. Prefer the user signing in and opening or saving the specific authorized page, then assist with queries, interpretation and citation. Do not ask the user to disclose passwords/passkeys; use the supported sign-in handoff if needed. Use an authorized signed-in browsing session only where the service allows it, one relevant lookup at a time. If the site blocks access or asks for an unavailable user step, stop and preserve the exact collection/film, access issue and instructions. Use the repository's own freely accessible edition where available as an independent access route, not as a way around a restriction on the same service.
 
 Digitization does not imply online access. The official [image restrictions help](https://articles.familysearch.org/hc/en-us/articles/41693898891931-What-are-the-image-restrictions-in-Historical-Records) and [center finder](https://locations.familysearch.org/) explain when an image requires a FamilySearch Center, affiliate library, other repository or in-person film. Record the exact DGS/film, item, act, image/frame and location restriction so a user can open the original. Do not represent an index or catalog listing as inspected images.
 
-For each actual result save the precise page link, record collection ID/title, film/DGS, item, image number, archival act/page and underlying record creator, when available; capture the read scope and restrictions. Verify a no-match using a positive control as described in [research integrity](research-integrity.md). Do not count the same civil record in FamilySearch and the original archive as independent evidence.
+For each actual result save the precise page link, record collection ID/title, film/DGS, item, image number, archival act/page and underlying record creator, when available; capture the read scope and restrictions. Verify a no-match using a positive control as described in [research integrity](#ref-research-integrity). Do not count the same civil record in FamilySearch and the original archive as independent evidence.
 
 
 ---
 
+<a id="ref-historical-narrative"></a>
+
+<a id="ref-historical-narrative--chronology-maps-summaries-and-source-presentation"></a>
+
 # Chronology, maps, summaries and source presentation
+
+<a id="ref-historical-narrative--timeline"></a>
 
 ## Timeline
 Represent an event rather than each citation as a timeline row. Deduplicate based on event ID and supported identity, kind, participants, time precision, place and source context. Keep distinct events on the same day, such as accepted application vs card issuance; group display by date instead of printing date redundantly. A document may be cited by multiple claims or events; an event may have many supporting records.
 
 Keep signed document date, described event date, issue date, appointment date, scheduled date, inferred range and actual date separate. Label an estimate or disputed interval rather than rendering a fabricated precise date. Convert calendars with source notation preserved and explain conversion when uncertain. A record created in 1950 may describe events in 1941; it belongs to the 1941 event story and 1950 testimony context if both are relevant. Sort by supported precision, not an invented birthday. Date conflicts stay visible; don't merge contradictory claims to an arbitrary median.
 
+<a id="ref-historical-narrative--historical-narrative"></a>
+
 ## Historical narrative
-Write a factual chronological recount. Begin with the earliest reliable evidence, then generations, places, work, relationships, migrations, survival or losses, and later descendants if authorized. Cite each meaningful claim, distinguish documented event vs conjecture, quote the person directly when the source permits and supports it (or paraphrase), identify speaker/date/context, and avoid invented dialogue, motivations, emotional states or scenic details. Write about the murdered and persecuted with dignity, facts and without dramatization. Nazi administrative records can include inaccurate or deliberately false death dates and causes; label these as reported by the record and cross-check independent testimony and records before claiming the actual date/cause. See [Jewish genealogy](jewish-genealogy.md) for more. Use careful language for traumatic history and unknown fate; do not assert death because family searches were unsuccessful. Mention discrepancies and explain limits in a compact way.
+Write a factual chronological recount. Begin with the earliest reliable evidence, then generations, places, work, relationships, migrations, survival or losses, and later descendants if authorized. Cite each meaningful claim, distinguish documented event vs conjecture, quote the person directly when the source permits and supports it (or paraphrase), identify speaker/date/context, and avoid invented dialogue, motivations, emotional states or scenic details. Write about the murdered and persecuted with dignity, facts and without dramatization. Nazi administrative records can include inaccurate or deliberately false death dates and causes; label these as reported by the record and cross-check independent testimony and records before claiming the actual date/cause. See [Jewish genealogy](#ref-jewish-genealogy) for more. Use careful language for traumatic history and unknown fate; do not assert death because family searches were unsuccessful. Mention discrepancies and explain limits in a compact way.
+
+<a id="ref-historical-narrative--map"></a>
 
 ## Map
 Resolve historical to present-day places using authoritative gazetteers and historical maps. Store historical name, name validity dates, country/jurisdiction as of event, modern name and coordinate precision. City centroid is not a specific house, and identical street names can occur in different places. Show exact home or burial coordinates only if authorized and needed. When a town is divided or renamed, map the historical location rather than choose modern borders arbitrarily. Separate documented points from inferred movement; display straight lines only as schematic connecting points, not actual traveled paths.
+
+<a id="ref-historical-narrative--source-navigation"></a>
 
 ## Source navigation
 Person page -> assertion -> source -> original locator -> allowed preview. Provide textual descriptions when original isn't shareable. Preserve aliases for renamed IDs so citations and bookmarks remain valid. Link from timeline and map back to the relevant person and source. Include collection, file/record, page/row/date and retrieval URL instead of a generic search homepage. If a source is updated or access changes, keep original retrieval metadata and record the new access condition.
@@ -502,9 +646,15 @@ Person page -> assertion -> source -> original locator -> allowed preview. Provi
 
 ---
 
+<a id="ref-identity-resolution"></a>
+
+<a id="ref-identity-resolution--linking-people-and-deciding-claims"></a>
+
 # Linking people and deciding claims
 
 Identity resolution is separate from event interpretation and relationship proof. Start with stable person IDs and a candidate link; never use a name as a primary key.
+
+<a id="ref-identity-resolution--candidate-generation"></a>
 
 ## Candidate generation
 
@@ -514,6 +664,8 @@ Preserve each observed form exactly with source, script, date and role. Generate
 - Historical place spellings, multilingual street names, administrative boundaries, town split by a river/border, changed house numbers, and named nearby districts. Link by date and historical jurisdiction, not present country alone.
 - Reverse field searches (given name in surname, surname of spouse/child), exact reference number, exact birth date without name, address/household, spouse/parents, profession, witness and school/employer.
 - Broaden gradually: exact -> variants -> fuzzy/soundex -> constrained contextual search -> collateral. Record actual searched variants and exclude false friends.
+
+<a id="ref-identity-resolution--weight-of-matches"></a>
 
 ## Weight of matches
 
@@ -529,6 +681,8 @@ Preserve each observed form exactly with source, script, date and role. Generate
 
 A number is unique only within its record system; different numbers can refer to the same person and reused numbers can refer to different people. Verify corroboration across independent creation processes. Multiple databases indexing the same sheet reinforce discoverability, not independent historical proof.
 
+<a id="ref-identity-resolution--identity-decision"></a>
+
 ## Identity decision
 
 Require at least two meaningful corroborating details beyond a matching name before marking records as the same person, with independent evidence where available. These must discriminate between candidates; do not count duplicate indexes, vague year or nationality alone, or infer parents from a merged tree. For every proposed match record target/candidate IDs, supporting observations, conflicting observations, common-record dependency, missing discriminators, reviewer, decision and rationale. State which concrete evidence would falsify this match or relationship (e.g. a conflicting parent pair in an original birth act or independently demonstrated distinct residents), and the next test. Compare alternative candidates. Mark `same_person` only when identification is adequately supported; otherwise `possible_same_person` or `different_person`, with evidence. Keep standalone candidate nodes out of the established lineage graph until the link is proven. Reversible merge: select target stable ID, retain aliases, move source associations without rewriting their raw content, redirect old IDs, preserve both histories and audit who decided what and why; provide split/undo path.
@@ -541,11 +695,15 @@ Never equate:
 - Administrative classification, nationality or recorded residence with the person's actual identity or later fate.
 - A more locally common name with a deliberate name change, motive, escape or survival. Compare dated signatures, birth record, previous name forms and a later record before assigning motive.
 
+<a id="ref-identity-resolution--relationships"></a>
+
 ## Relationships
 
 Represent distinct biological, adoptive, step, foster, guardian, spouse/partner, sibling, and uncertain relations as explicitly typed claims. Parent/child and sibling direction must be correct; siblings need shared parent evidence or explicit testimony. A household list may document mother, son, sister, etc., only as written. Don't infer a spouse when an unrelated adult shares a house. Don't assign an ancestor to a particular parent line from surname alone. Keep half-siblings, remarriages, overlapping marriages and name changes separate.
 
 Check generation consistency, age plausibility (flag unusual rather than automatically reject), dated co-residence, spouse chronology, parental birth/death windows, twins and repeated names after a child's death, and cycles in established parent links. Family stories about numbers of siblings may count only survivors; use non-leading clarification and retain parallel claims.
+
+<a id="ref-identity-resolution--evaluating-uncertain-or-conflicting-assertions"></a>
 
 ## Evaluating uncertain or conflicting assertions
 
@@ -556,15 +714,21 @@ Use documented/corroborated/probable/possible/reported/disputed/rejected/unknown
 
 ---
 
+<a id="ref-international-archives"></a>
+
+<a id="ref-international-archives--international-archival-coverage"></a>
+
 # International archival coverage
 
-Use this directory when a family's records cross national boundaries or when the initial Central/Eastern European and Holocaust [research directory](resource-catalog.md) does not cover the record class or locality. It is an expanding starting-point catalog, not a worldwide search engine. The additional resources were researched from archive/provider descriptions in December 2026; individual databases, record images, APIs and permissions must be checked at use. An institution listed here may have an online finding aid but no remotely accessible originals. Coverage varies by town, religion, year, record type and survival. Prefer free official resources; verify account, fee and access conditions before proceeding.
+Use this directory when a family's records cross national boundaries or when the initial Central/Eastern European and Holocaust [research directory](#ref-resource-catalog) does not cover the record class or locality. It is an expanding starting-point catalog, not a worldwide search engine. The additional resources were researched from archive/provider descriptions in December 2026; individual databases, record images, APIs and permissions must be checked at use. An institution listed here may have an online finding aid but no remotely accessible originals. Coverage varies by town, religion, year, record type and survival. Prefer free official resources; verify account, fee and access conditions before proceeding.
 
 Choose the historical jurisdiction **at the date of the event**, not merely modern citizenship. A Russian Imperial record may now be held in Poland, Ukraine, Belarus, Lithuania, Latvia, Estonia, Finland or another successor jurisdiction; a Habsburg record may be held in multiple modern countries. Search the creating institution, archive, collection, volume and local spelling. Record historical and current place separately, with calendar and script conventions.
 
+<a id="ref-international-archives--united-states-federal-state-local-and-community-records"></a>
+
 ## United States: federal, state, local and community records
 
-The [newspapers and directories guide](newspapers-and-directories.md) expands community newspapers, street-to-ED census research, historic phone and address directories, state/city marriage indexes, and occupations/union archives. The [original US resource directory](resource-catalog.md#3-immigration-citizenship-and-united-states-records) includes NARA, USCIS, NYC certificates, congressional records and immigration indexes. Extend it with these sources. State laws, record start years, public-access windows and custodians differ; federal archives generally do not hold state civil birth/marriage/death certificates.
+The [newspapers and directories guide](#ref-newspapers-and-directories) expands community newspapers, street-to-ED census research, historic phone and address directories, state/city marriage indexes, and occupations/union archives. The [original US resource directory](#ref-resource-catalog--3-immigration-citizenship-and-united-states-records) includes NARA, USCIS, NYC certificates, congressional records and immigration indexes. Extend it with these sources. State laws, record start years, public-access windows and custodians differ; federal archives generally do not hold state civil birth/marriage/death certificates.
 
 | Resource | Record classes and use |
 |---|---|
@@ -584,6 +748,8 @@ The [newspapers and directories guide](newspapers-and-directories.md) expands co
 | [NARA Bureau of Indian Affairs tribal rolls](https://www.archives.gov/research/native-americans/rolls) | Selected tribal agency and enrollment records, not a comprehensive membership list. Respect community sovereignty and restrictions; do not conflate lineage with enrollment or citizenship. |
 | [NARA military records](https://www.archives.gov/research/military) | Service, draft, pension and related files where publicly accessible; next-of-kin, spouses and dependents may appear. Check the National Personnel Records Center and limitations for modern files. |
 | [VA Nationwide Gravesite Locator](https://www.cem.va.gov/nationwide-gravesite-locator/) | Participating burial listings, especially veterans; verify with gravestone images, burial records or death certificates. Not a universal cemetery database. |
+
+<a id="ref-international-archives--russia-and-former-russian-empire--ussr"></a>
 
 ## Russia and former Russian Empire / USSR
 
@@ -608,9 +774,11 @@ The [newspapers and directories guide](newspapers-and-directories.md) expands co
 
 Russian-language search terms: метрические книги (religious vital registers), ревизские сказки (tax/revision lists), исповедные ведомости (confession lists), посемейные списки (family lists), перепись (census), фонд / опись / дело / лист (fonds / inventory / file / folio). Search patronymics and feminine surname endings, pre-reform spelling, transliteration and both Julian/Gregorian dates where applicable. Do not assume spelling or calendar differences are contradictions. Imperial or Soviet military databases do not cover every person; access may be limited by location, service availability or archive rules.
 
+<a id="ref-international-archives--central-southern-and-western-europe"></a>
+
 ## Central, Southern and Western Europe
 
-For Poland, Slovakia, Romania and historic Hungary, start with the detailed [original source directory](resource-catalog.md#2-civil-records-historical-locality-census-and-archive-catalogs). Add:
+For Poland, Slovakia, Romania and historic Hungary, start with the detailed [original source directory](#ref-resource-catalog--2-civil-records-historical-locality-census-and-archive-catalogs). Add:
 
 | Resource | Record classes and use |
 |---|---|
@@ -629,6 +797,8 @@ For Poland, Slovakia, Romania and historic Hungary, start with the detailed [ori
 | [CBG WieWasWie](https://cbg.nl/wiewaswie-whowaswho/) | Netherlands historical civil, church and population records; use underlying archive citation. |
 | [Open Archives](https://www.openarchieven.nl/) / [public API documentation](https://www.openarchieven.nl/api/docs/?lang=en) | Search Dutch and participating neighboring archival datasets, including civil and church records. Keep name and location separate in structured searches; verify original link and dataset. |
 
+<a id="ref-international-archives--united-kingdom-ireland-and-nordic-countries"></a>
+
 ## United Kingdom, Ireland and Nordic countries
 
 | Resource | Record classes and use |
@@ -645,6 +815,8 @@ For Poland, Slovakia, Romania and historic Hungary, start with the detailed [ori
 | [Norway Digitalarkivet](https://www.digitalarkivet.no/en/) | Census, parish records and migration sources; consult searchable transcripts or digitized images and verify farm names as locations rather than fixed surnames. |
 | [Danish National Archives Arkivalieronline](https://arkivalieronline.rigsarkivet.dk/en/collection/theme/1) / [censuses](https://arkivalieronline.rigsarkivet.dk/en/collection/theme/2) | Church registers and census schedules organized by parish and year; inspect images and linked holdings. |
 
+<a id="ref-international-archives--canada-latin-america-and-oceania"></a>
+
 ## Canada, Latin America and Oceania
 
 | Resource | Record classes and use |
@@ -657,9 +829,11 @@ For Poland, Slovakia, Romania and historic Hungary, start with the detailed [ori
 | [National Archives of Australia RecordSearch](https://www.naa.gov.au/help-your-research/getting-started/recordsearch-overview) | Immigration, naturalization, military, passenger, personal and administrative files. State/territory registries hold many vital certificates. |
 | [Archives New Zealand family history](https://www.archives.govt.nz/discover-our-stories/family-history-resources) | Migration, probate, military, government and other archival holdings. Follow [life-events guide](https://www.archives.govt.nz/research-guidance/research-guides/identity/life-events) for register custodians. |
 
+<a id="ref-international-archives--israel-asia-and-africa-selected-starting-points"></a>
+
 ## Israel, Asia and Africa: selected starting points
 
-Israel and Jewish diaspora research also rely on the [original Jewish and wartime directory](resource-catalog.md), which includes Yad Vashem, Central Zionist Archives, JDC, cemetery and library portals.
+Israel and Jewish diaspora research also rely on the [original Jewish and wartime directory](#ref-resource-catalog), which includes Yad Vashem, Central Zionist Archives, JDC, cemetery and library portals.
 
 | Resource | Record classes and use |
 |---|---|
@@ -672,9 +846,11 @@ Israel and Jewish diaspora research also rely on the [original Jewish and wartim
 | [Singapore Archives Online](https://www.nas.gov.sg/archivesonline/) | Government files, photographs, maps, oral histories and Straits Settlements records; use exact archival references. |
 | [National Archives and Records Service of South Africa](https://www.nationalarchives.gov.za/index.php/search-collections) | National/provincial archive collection discovery, including government and estate-related series; consult regional custodians and access limits. |
 
+<a id="ref-international-archives--worldwide-discovery"></a>
+
 ## Worldwide discovery
 
-For additional national, regional and community-specific collection routes, see the [expanded country directory](expanded-country-directory.md), with 56 selected entries from 32 countries and a link to Dan Munz’s broader directory covering 110 countries and territories. These are starting points, not confirmed record-level coverage.
+For additional national, regional and community-specific collection routes, see the [expanded country directory](#ref-expanded-country-directory), with 56 selected entries from 32 countries and a link to Dan Munz’s broader directory covering 110 countries and territories. These are starting points, not confirmed record-level coverage.
 
 - [FamilySearch Catalog](https://www.familysearch.org/en/search/catalog): place-based discovery for civil, church, court, census and other records in many countries; collection or film coverage is not a guarantee of remote access.
 - For countries not specifically listed, retrieve the official national/regional archive and civil-registration directory, then use local-language archive titles and historical geography. Search original institutions and available digitized catalogs; disclose gaps rather than promising worldwide completeness.
@@ -683,9 +859,15 @@ For additional national, regional and community-specific collection routes, see 
 
 ---
 
+<a id="ref-jewish-genealogy"></a>
+
+<a id="ref-jewish-genealogy--jewish-family-history-research-names-graves-migration-and-missing-relatives"></a>
+
 # Jewish family-history research: names, graves, migration and missing relatives
 
-Apply when relevant; Jewish communities differ across region, religious practice, period, language and legal jurisdiction. None of these patterns proves an individual's identity or ancestry by itself. Start with [research coverage](research-coverage.md), [identity resolution](identity-resolution.md), and [source directory](resource-catalog.md). The [international archives](international-archives.md) guide locates the historical record-creating jurisdictions.
+Apply when relevant; Jewish communities differ across region, religious practice, period, language and legal jurisdiction. None of these patterns proves an individual's identity or ancestry by itself. Start with [research coverage](#ref-research-coverage), [identity resolution](#ref-identity-resolution), and [source directory](#ref-resource-catalog). The [international archives](#ref-international-archives) guide locates the historical record-creating jurisdictions.
+
+<a id="ref-jewish-genealogy--a-practical-identity-checklist"></a>
 
 ## A practical identity checklist
 
@@ -696,6 +878,8 @@ Apply when relevant; Jewish communities differ across region, religious practice
 - **Pre-surname records.** Fixed hereditary names were imposed or adopted at different periods and under different laws, often in parts of Central and Eastern Europe in the late eighteenth or nineteenth centuries. Before fixed names, use patronymics, occupation, locality, house number, community/family register, spouse, witnesses and siblings. Don't invent a standardized surname for someone whose record shows only a given name and father.
 - **Dates.** The Hebrew calendar day starts at sunset. For an event near sunset or with unknown time, preserve both date systems and adjacent Gregorian possibilities. Distinguish death, burial, birth, circumcision, registration, religious ceremony, civil marriage and filing dates. Hebrew year numerals may omit the thousands and Jewish dates may be transcribed imperfectly. Check the [Jewish calendar guide](https://jewishgen.org/InfoFiles/m_calint.htm) and independently confirm candidate date conversions. For Russian/European records check Julian vs Gregorian where historically appropriate. A small discrepancy calls for review, not silent correction or automatic rejection.
 - **Places, addresses and networks.** Build a locality table with each historical name, script, historical border and district/parish/registry responsible at the event date. Search town, exact address, witnesses, spouse, siblings, congregation, burial society, school and occupation as well as surname. Family ties need proof even when people share an address or town.
+
+<a id="ref-jewish-genealogy--region-and-record-strategy"></a>
 
 ## Region and record strategy
 
@@ -711,7 +895,9 @@ Apply when relevant; Jewish communities differ across region, religious practice
 | Israel and Mandatory Palestine | Israel State Archives, IGRA All Israel Database, Atlit clandestine immigration research center, Gravez, local burial societies, National Library of Israel, Central Zionist Archives. For missing relatives also check tracing archives; prepared inquiries require approval. |
 | Emigration | Passenger manifests, departure and arrival lists, naturalization and immigration files, emigrant siblings, landsmanshaft (hometown society) records including burial sections, memorials, minutes and membership lists; cemetery lot cards, community press and directories. |
 
-For specific entry points, access notes and official source links consult [resource catalog](resource-catalog.md) and [international archives](international-archives.md). No site is exhaustive; a matching surname or an entry in several derivative databases still needs identification.
+For specific entry points, access notes and official source links consult [resource catalog](#ref-resource-catalog) and [international archives](#ref-international-archives). No site is exhaustive; a matching surname or an entry in several derivative databases still needs identification.
+
+<a id="ref-jewish-genealogy--holocaust-record-interpretation"></a>
 
 ## Holocaust record interpretation
 
@@ -719,18 +905,26 @@ Perpetrator documents were produced by a persecuting administrative system, not 
 
 Write about people who were murdered, persecuted, displaced or whose fates remain unknown with precision and dignity. Do not dramatize or invent thoughts, motives or suffering; factual historical context and carefully attributed testimony are appropriate. Distinguish victims' testimony, perpetrator claims and historian synthesis.
 
+<a id="ref-jewish-genealogy--before-declaring-a-dead-end"></a>
+
 ## Before declaring a dead end
 
-For each unresolved claim, attempt at least five materially different and relevant avenues where available: (1) names/script and date variants, (2) original historical civil/religious and neighboring jurisdiction records, (3) sibling/parent/spouse/associate records, (4) alternate record classes such as school, work, burial, military or directory, and (5) later immigration, testimony/tracing, land or probate sources. Vary record creators rather than counting five spellings of one query. Record these independently, including blocked/unsearched routes with reason. If fewer than five genuinely applicable avenues can be attempted, explain the constraints; don't claim exhaustiveness. Check [advanced discovery](advanced-discovery.md) for substitute routes.
+For each unresolved claim, attempt at least five materially different and relevant avenues where available: (1) names/script and date variants, (2) original historical civil/religious and neighboring jurisdiction records, (3) sibling/parent/spouse/associate records, (4) alternate record classes such as school, work, burial, military or directory, and (5) later immigration, testimony/tracing, land or probate sources. Vary record creators rather than counting five spellings of one query. Record these independently, including blocked/unsearched routes with reason. If fewer than five genuinely applicable avenues can be attempted, explain the constraints; don't claim exhaustiveness. Check [advanced discovery](#ref-advanced-discovery) for substitute routes.
 
 If a useful record remains inaccessible, draft a concise inquiry in the archive's working language and an accurate translation for the researcher. Include only relevant deceased-person details, exact date ranges, historical place, collection/file/folio/act identifiers, specific record sought, and an explicit no-cost/no-action-without-approval constraint where applicable. State whether you need a catalog lookup or actual copy and ask about access/fees; **never send it without explicit user approval**. Do not include living relatives' identifying information in letters or public output. If the user has authorized free accounts, use existing authorized access or create a free account only when needed, using the minimum required information and no payment method or paid trial. Do not subscribe to marketing or submit family data for account creation. Standard CAPTCHA/human verification may be completed once only with the user’s permission and the site/tool’s permitted procedure; stop on the first rejection or block and never retry, circumvent, evade or abuse. If account access requires user verification, payment or a block remains, stop that route, give the exact page, what’s required and the next action; do not bypass. Record it as not searched (blocked) or partial if some pages genuinely were inspected; keep working on other available routes.
 
 
 ---
 
+<a id="ref-newspapers-and-directories"></a>
+
+<a id="ref-newspapers-and-directories--newspapers-directories-address-based-census-and-occupational-research"></a>
+
 # Newspapers, directories, address-based census and occupational research
 
 When a birth or marriage record is blocked, look for independently created local records. A person's name, a neighborhood, a relative's married name, an occupation, and a recurring directory identifier can unlock a family branch. This works for any heritage, not just Jewish communities.
+
+<a id="ref-newspapers-and-directories--community-newspapers-and-notices"></a>
 
 ## Community newspapers and notices
 
@@ -739,6 +933,8 @@ When a birth or marriage record is blocked, look for independently created local
 - Search each discoverable relevant issue and its attached PDF or scanned page, not just the publisher's website. When OCR is poor, browse the issue around the date and section, inspect column headings and nearby pages, and try spelling/character variants. A text extraction is not visual inspection. Record issue date, volume/number, printed page, image/PDF frame, column or table row, exact URL and extraction/inspection type.
 - Context matters: a surname in the place name, congregation, hometown association or business sign is not proof of kinship. A storefront photograph establishes a business at an address and time, not the identities of its proprietors. Find contemporaneous advertisements, legal registration, trade notices or a directory that names the owners. Deeds show property ownership, not necessarily business ownership or occupancy; search the local business-certificate or assumed-name files as well as corporate registries and property records. For a historical synagogue or congregation, look at its dated bulletins and memorial-donation lists; determine who is speaking and whose relationship is described before assigning any kinship.
 - Save originals or page crops only within access and reproduction terms. Keep restrictions, attribution and original locator; use link-only citation if reproduction is barred. Obituaries and shiva listings can identify living relatives and current addresses; do not publish them or use them for locating living people.
+
+<a id="ref-newspapers-and-directories--from-a-name-hit-to-a-verified-clipping"></a>
 
 ## From a name hit to a verified clipping
 
@@ -749,17 +945,23 @@ When a birth or marriage record is blocked, look for independently created local
 5. **Build a dated chain.** Search the next several issues after a death. A first condolence may say only “our director.” Later notices can give the employee’s name, relationship or society. Keep the first notice provisional. For ads, compare the same trade name and phone in consecutive editions and verify any address change against dated directories. A shop address, a reply address and a residence have different meanings.
 6. **Separate publication from identification.** Record what the paper printed, the case for a match, conflicting details and the next discriminating check. A name and a city can fit several families. Two contributors on the same page need not have met. A speech, a notice and a law may refer to the same event. Check origin before counting independent sources. Put unlinked names in a lead list outside the pedigree.
 
+<a id="ref-newspapers-and-directories--optional-local-ocr-review"></a>
+
 ### Optional local OCR review
 
-The [press search helper](../scripts/press_search.py) accepts UTF-8 plain text obtained with permission. From the skill folder run, for example, `python scripts/press_search.py --term Nordfeld --term Nordfeldówna issues/*.txt > private-review.jsonl`. Keep this output private. Each row records the file, search time, exact terms, available SHA-256 and a status. It folds case and diacritics, checks whole words and joins some visibly hyphenated line breaks. Context stays in the original spelling. A block is separated by form feeds and line numbers start at one within it. Neither is a verified page number. Inspect the page image for each candidate, including apparent joins across columns.
+The [press search helper](https://github.com/anihakutin/genealogy-research-skill/blob/main/genealogy-research/scripts/press_search.py) accepts UTF-8 plain text obtained with permission. From the skill folder run, for example, `python scripts/press_search.py --term Nordfeld --term Nordfeldówna issues/*.txt > private-review.jsonl`. Keep this output private. Each row records the file, search time, exact terms, available SHA-256 and a status. It folds case and diacritics, checks whole words and joins some visibly hyphenated line breaks. Context stays in the original spelling. A block is separated by form feeds and line numbers start at one within it. Neither is a verified page number. Inspect the page image for each candidate, including apparent joins across columns.
 
 The helper flags common error responses and blanks. Check file completeness separately against the archive inventory. A file omitted by the shell pattern cannot be counted. A legible fragment may still be truncated. Run a known positive from the same title through the same process, inspect a few misses and log independent coverage in the research ledger. A no-match result concerns only the given text and terms. Never infer a person’s absence from it.
+
+<a id="ref-newspapers-and-directories--historical-directories-and-civil-indexes"></a>
 
 ## Historical directories and civil indexes
 
 Phone books and address directories have different coverage. A phone book may omit unlisted households, people without a phone, or a business listed under a different name. A reverse-address book may locate tenants even when the name is misspelled. Inspect the heading and edition's abbreviation key for street-number shorthand, directional streets and listings spanning columns. Record printed page and viewer frame separately. Compare adjacent years: exact name plus a recurring historical telephone listing, address, occupation, or spouse may connect two listed records. An address change alone does not establish the date of a move; it may be a business, shared line or stale listing. Never call a historical number or use it for locating living people.
 
 Alphabetical index images are often organized by initial surname letters, half-year, borough, bride/groom, or phonetic codes. Determine which sorting scheme applies before searching. For US Soundex-style indexes, calculate the code for every variant with the repository's rules; visually locate the entire code group and name range, including adjacent frames, supplements and crossed-out or handwritten entries. Different spellings may have the same code, and coding errors are possible. Verify a known entry in the same group or explicit beginning/end boundaries; distinguish sampled and complete group inspection. OCR failure is not a negative search. If a surname is absent, also try its alternate code and the other spouse's index. Particular localities may maintain separate city, county and state indexes, so verify legal coverage rather than assuming the statewide index includes the city.
+
+<a id="ref-newspapers-and-directories--address-first-census"></a>
 
 ## Address-first census
 
@@ -771,11 +973,15 @@ A street-specific search can be performed by the user or agent without requiring
 3. Identify the page/frame and address columns, review all relevant household rows, and compare occupation and birthplace with the candidate.
 4. Log precisely which pages and house ranges were actually read, which were blocked, and why. Do not represent a list of EDs as an exhaustive census read.
 
+<a id="ref-newspapers-and-directories--occupational-and-community-association-records"></a>
+
 ## Occupational and community association records
 
 Start with the trade and time/place rather than the name alone. Trade directories, city/business licenses, factory inspection reports, labor union locals, membership and benefit records, employment ads, apprenticeship records, trade magazines and corporate filings may provide employer names, work addresses and links to migration or relatives. Use city directories and census occupation terms (e.g. cutter, tailor, garment worker, neckwear) to find alternative vocabulary. Unions and factories are distinct organizations; a collection about a trade is not proof of individual employment or membership. Find the responsible organization, exact archival collection and applicable access conditions. Do not contact unions, employers, archives, or living relatives or pay without specific authorization.
 
 Hometown societies (landsmanshaftn), religious congregations, burial societies and community yearbooks can connect immigrant neighborhoods to European or other towns. Find the original membership/plot or society record, verify the individual and distinguish affiliation from ancestry.
+
+<a id="ref-newspapers-and-directories--practical-discovery-resources"></a>
 
 ## Practical discovery resources
 
@@ -799,11 +1005,17 @@ These sources are starting points and do not imply complete coverage, free acces
 
 ---
 
+<a id="ref-research-coverage"></a>
+
+<a id="ref-research-coverage--research-coverage-and-durable-search-ledger"></a>
+
 # Research coverage and durable search ledger
 
 "No stones left unturned" is an auditable coverage goal, not a promise that records exist. For each open question, state search space, what was actually inspected, unresolved barriers, and the next highest-yield route.
 
-For archive selection, use [research website directory](resource-catalog.md) and [international archival coverage](international-archives.md). When an initial search stalls, apply [advanced discovery](advanced-discovery.md) to trace emigrant siblings, alternate spellings, unindexed documents and substitute record classes.
+For archive selection, use [research website directory](#ref-resource-catalog) and [international archival coverage](#ref-international-archives). When an initial search stalls, apply [advanced discovery](#ref-advanced-discovery) to trace emigrant siblings, alternate spellings, unindexed documents and substitute record classes.
+
+<a id="ref-research-coverage--build-a-plan"></a>
 
 ## Build a plan
 
@@ -820,6 +1032,8 @@ Start from one proven event and move in both directions. Inspect original images
 | Death, survival, burial | Contemporary death register, burial record, cemetery/grave image, survivor testimony | Hospital/camp death registers, probate, obituaries, repatriation, displaced persons/missing inquiries and memorial testimony; a memorial alone may report presumed death |
 | Earlier generations, historical lineage | Contemporary civil/religious registers and archival deeds | Published genealogies, rabbinic/community histories, local historiography and manuscripts as leads; prove each generational link |
 
+<a id="ref-research-coverage--jewish-and-european-wartime-research-when-relevant"></a>
+
 ### Jewish and European wartime research (when relevant)
 
 Use official source descriptions and current interfaces. Search the original civil and religious repositories for the locality; national/regional archives may hold the ledger even if an index appears elsewhere. Relevant discovery starting points:
@@ -835,9 +1049,13 @@ Use official source descriptions and current interfaces. Search the original civ
 
 Repositories change policies, fees, interfaces and coverage. Verify access at use. No archive is universally complete. Search prewar and postwar both even when the last record is wartime. Keep missing persons as unknown unless evidence proves fate. A transport *order* or application denial isn't a completed transport; a later issuance or receipt may change the timeline, and still doesn't establish later survival.
 
+<a id="ref-research-coverage--collateral-and-geography"></a>
+
 ### Collateral and geography
 
 If parents' event year is absent, search a sibling or cousin with a surviving year, a spouse's marriage, a parent's death or burial, school records or census. Cross-check same-address relatives rather than attach every occupant. Search both sides of a renamed/divided locality and historic jurisdictions. When a town's birth ledger is missing, find duplicates (civil/religious copy, district archive, marriage attachment) rather than infer parentage. Trace those who survived, relocated, submitted testimony or searched for relatives without presuming family consent for contacting living people.
+
+<a id="ref-research-coverage--search-execution-and-auditing"></a>
 
 ### Search execution and auditing
 
@@ -850,7 +1068,9 @@ For each pass create a matrix with questions as rows; windows/collections/varian
 
 Record collection range versus actual range inspected. For a huge unindexed ledger, narrow via alphabetical index, act number, date range, or film; report partial coverage. If a site fails, verify ordinary access, try an authorized alternative repository/catalog or request route, and record the limitation. Follow actual tool and service authorization rules. Do not circumvent restrictions or guess hidden endpoints.
 
-Apply the [controlled-negative and page-read workflow](research-integrity.md); record pages actually inspected separately from files downloaded. When multiple researchers work independently, share the baseline IDs and ledger; assign nonoverlapping question/collection slices and one researcher per provider; stop that provider for all researchers at the first access block; require returned sources, negative results and conflicts; aggregate after verifying each result. Do not combine confidence by counting agents, especially when they accessed the same underlying index. Reconcile recurring researchers' work by search ID/coverage.
+Apply the [controlled-negative and page-read workflow](#ref-research-integrity); record pages actually inspected separately from files downloaded. When multiple researchers work independently, share the baseline IDs and ledger; assign nonoverlapping question/collection slices and one researcher per provider; stop that provider for all researchers at the first access block; require returned sources, negative results and conflicts; aggregate after verifying each result. Do not combine confidence by counting agents, especially when they accessed the same underlying index. Reconcile recurring researchers' work by search ID/coverage.
+
+<a id="ref-research-coverage--closure-and-follow-ups"></a>
 
 ### Closure and follow-ups
 
@@ -859,9 +1079,15 @@ Close a question only when the proposition is supported at the necessary specifi
 
 ---
 
+<a id="ref-research-integrity"></a>
+
+<a id="ref-research-integrity--research-integrity-interviews-controls-and-independent-review"></a>
+
 # Research integrity: interviews, controls and independent review
 
 This guide incorporates methods inspired by [Paper Trail](https://github.com/nachoiacovino/skills/tree/9a9be07684e10a620a16ce75a9b9b12787850ffe/skills/paper-trail), by Nacho Iacovino (MIT). It strengthens rather than replaces the identity-resolution, consent and five-angle rules in this skill.
+
+<a id="ref-research-integrity--begin-with-the-family-not-a-search-engine"></a>
 
 ## Begin with the family, not a search engine
 
@@ -870,6 +1096,8 @@ For a new tree with insufficient anchors, collect information in small conversat
 Read back the starting facts briefly, with source and uncertainty; ask for corrections. If there is a usable anchor, start searching without delaying for a complete pedigree. If none exists, prepare a short unsent message for a knowledgeable relative, in their language with translation, asking three to five focused questions. Keep existing family files private and reuse the existing workspace; do not send or publish without approval.
 
 Work from the nearest adequately identified deceased ancestor toward earlier generations. Recent death records, obituaries, burial inscriptions and migration documents may reveal the exact home town and therefore the correct older registers. Do not leap over an unsupported parent-child link.
+
+<a id="ref-research-integrity--control-a-negative-search"></a>
 
 ## Control a negative search
 
@@ -885,6 +1113,8 @@ Example (fictional): Births, Exampletown 1880–1885, searched index for A. Exam
 
 **Downloaded is not examined.** Maintain an actual-read ledger, one entry per examined page or frame, including relevant text or what was actually on the page, the locator, date, reader and legibility. A page count derived from a PDF or finding aid is not a count of pages read. Keep unread downloads separately. For every negative claim specify whether the reader checked only an index, actual images or another layer. Do not write boilerplate pretending a page was read.
 
+<a id="ref-research-integrity--optional-local-ledger-helper"></a>
+
 ### Optional local ledger helper
 
 The no-code workflow can use a private table or conversation log. For coding environments, `scripts/research_log.py` validates one entry and appends it to an explicitly selected private JSONL ledger; it rejects `no_match` without an actual positive-control result and locator, and page entries without an observation. It validates required fields, not the truth of the observations. Use one coordinator for writes, and keep the ledger outside the public repository.
@@ -897,6 +1127,8 @@ Fictional search entry (adapt to the actual investigation):
 
 Save as a private JSON file and run `python scripts/research_log.py --ledger /private/path/ledger.jsonl /private/path/entry.json` from the skill folder. For a page observation use kind `page`, id, researcher, repository, collection, locator, page, observed_content and legibility. For blocked or partial searches use the corresponding status plus limitation and next_step. Do not invent a control to satisfy validation.
 
+<a id="ref-research-integrity--independent-transcription-and-adversarial-review"></a>
+
 ## Independent transcription and adversarial review
 
 For a high-impact or difficult-to-read document (especially the only support for a proposed parent link), ask another authorized reader/model to transcribe the relevant page without the expected person's name, hypothesis, first transcript or suggestive file name. Use a neutral local working copy, keep the original and provenance key privately, and remove metadata on the copy only where appropriate. Names written on a page remain visible. Metadata stripping is not anonymization; do not send private or restricted records to another provider or person without authorization. If no independent reader is available, mark that limitation and ask the user to inspect the disputed handwriting.
@@ -905,17 +1137,23 @@ Reconcile the readings by comparing the original pixels, handwriting elsewhere i
 
 Read marginalia, backlinks, document reverse sides and distinct contemporaneous copies; copies can contain added facts, but their shared origin is not independent corroboration. Do not exclude a candidate solely on an unreliable date discrepancy without examining plausible explanations and conflicting identity details.
 
+<a id="ref-research-integrity--coordinate-researchers-without-multiplying-archive-requests"></a>
+
 ## Coordinate researchers without multiplying archive requests
 
 Partition by unresolved question and independent collection, not by opening multiple sessions against the same provider. Share a private baseline, search/page ledger and stable IDs. Before accessing a provider, coordinate a single researcher for that provider, honoring its terms, rate limits and official access methods. Other researchers can read already obtained, authorized local pages offline without additional site traffic. A lead reconciles evidence and approves changes; researchers do not independently merge or publish.
 
 Use a common access-status ledger (provider, owner, scope, last request, permitted next step). On the **first** rejection, rate limit, access block or explicit site restriction, all researchers stop accessing that route and log the reason. No timed retry, different account/browser/address, hidden API or parallel session to evade a block. Resume only through an explicitly permitted route after the access problem is legitimately resolved. A permitted verification challenge can be attempted once only with user/site/tool permission; stricter provider rules take precedence. No access lock or delay is itself authorization.
 
+<a id="ref-research-integrity--audit-an-existing-tree-and-prioritize-the-weakest-link"></a>
+
 ## Audit an existing tree and prioritize the weakest link
 
 Use a private GEDCOM export or existing structured data. Trace parent edges from the focal person using stable identifiers; check missing parents, references, cycles, dates and citations. Flag approximate dates, different calendars and nonbiological relationships for human review, not automatic deletion. A matching source ID without page/event specificity is not proof, and even a shared act citation must be read. Rank by closeness to the focal person and number of downstream ancestral claims that depend on that edge. Fix the highest-impact unresolved relationship first. Record what was strengthened, weakened, excluded or still unknown. For GEDCOM, the optional local `scripts/audit_gedcom.py` makes a read-only triage report; it does not validate paternity or historical truth. For native JSON, use the existing bundle validator.
 
 When considering a paid record, first state exactly which proposition the record may resolve, what it would likely contain, whether a free alternative exists, and how a negative result should be reported. Ask before spending or commissioning any search. For all final reports distinguish the newly supported claims, new leads, falsified assumptions, verified search coverage, blockers and the single highest-yield next source.
+
+<a id="ref-research-integrity--optional-related-projects"></a>
 
 ## Optional related projects
 
@@ -932,15 +1170,21 @@ No third-party scripts are required for the no-code workflow.
 
 ---
 
+<a id="ref-resource-catalog"></a>
+
+<a id="ref-resource-catalog--research-website-directory"></a>
+
 # Research website directory
 
 A practical directory based on the repositories, catalogs, indexes and source leads exercised during a multibranch Central/Eastern European Jewish family-history research project. These are general-purpose entry points, not a family's personal records. Some yielded original records, some indexes or historical context, and some were promising but inaccessible or returned no match. Do not imply that every site was exhaustively searched or that every listed result was validated. Availability, record rights, search scope, and fees change: verify the current service before use.
 
-For broader country-by-country coverage, including US federal/state archives, the Russian Empire, Europe, Canada, Latin America, Oceania and selected Asian and African sources, consult [international archival coverage](international-archives.md). For difficult searches and migration bridges, consult [advanced discovery](advanced-discovery.md).
+For broader country-by-country coverage, including US federal/state archives, the Russian Empire, Europe, Canada, Latin America, Oceania and selected Asian and African sources, consult [international archival coverage](#ref-international-archives). For difficult searches and migration bridges, consult [advanced discovery](#ref-advanced-discovery).
 
-For Jewish and other community newspapers, telephone/address directories, marriage-index scans, street-based census searches and union records, see the [newspapers and directories guide](newspapers-and-directories.md).
+For Jewish and other community newspapers, telephone/address directories, marriage-index scans, street-based census searches and union records, see the [newspapers and directories guide](#ref-newspapers-and-directories).
 
-For Jewish-specific name patterns, gravestone interpretation, calendar and religious-marriage discrepancies, see [Jewish family-history research](jewish-genealogy.md).
+For Jewish-specific name patterns, gravestone interpretation, calendar and religious-marriage discrepancies, see [Jewish family-history research](#ref-jewish-genealogy).
+
+<a id="ref-resource-catalog--1-holocaust-wartime-and-displaced-person-records"></a>
 
 ## 1. Holocaust, wartime and displaced-person records
 
@@ -971,11 +1215,13 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [Archivportal-D Wiedergutmachung person search guide](https://cms.archivportal-d.de/de/aktuelles/wiedergutmachung/suche-nach-personen-im-themenportal-wiedergutmachung) | German restitution/compensation file discovery, including claims after the war; locate responsible archive and original file, subject to access restrictions. An index listing is not permission to see the file. |
 | [JewishGen Yizkor book database](https://www.jewishgen.org/yizkor/database.html) / [necrology](https://www.jewishgen.org/databases/Yizkor/) | Memorial books, towns and named members; compare actual book page and date with original records and informant. |
 
+<a id="ref-resource-catalog--2-civil-records-historical-locality-census-and-archive-catalogs"></a>
+
 ## 2. Civil records, historical locality, census and archive catalogs
 
 | Website | What to search / how to use |
 |---|---|
-| [FamilySearch Full-Text Search](https://www.familysearch.org/en/search/full-text) / [Historical Records](https://www.familysearch.org/en/search/) | Distinct transcript-based and indexed searches. Use names and keywords, DGS, locality and year filters; check the original and scope. See [FamilySearch discovery guide](familysearch.md) for access constraints and catalog/image routes. |
+| [FamilySearch Full-Text Search](https://www.familysearch.org/en/search/full-text) / [Historical Records](https://www.familysearch.org/en/search/) | Distinct transcript-based and indexed searches. Use names and keywords, DGS, locality and year filters; check the original and scope. See [FamilySearch discovery guide](#ref-familysearch) for access constraints and catalog/image routes. |
 | [FamilySearch Catalog Learning Center](https://www.familysearch.org/en/help/helpcenter/familysearch-catalog-learning-center) / [Center finder](https://locations.familysearch.org/) | Locate film and item, identify viewing restrictions and legitimate on-site options when records cannot be viewed remotely. |
 | [Polish national archives: Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/) | Civil/religious registers, municipal records, identity cards, residence registrations, city files, maps, property records. Search Polish collection titles, historic place spelling, archival signature and scan number. |
 | [National Archives in Kraków](https://ank.gov.pl/) / [Archiwalne Opowieści exhibits](https://archiwalneopowiesci.ank.gov.pl/) | Direct archive collection guides and digitized research exhibitions that often demonstrate what an original file contains. Comparative examples establish procedures, not facts about another person. |
@@ -1004,6 +1250,8 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [Małopolska Genealogical Society](https://www.mtg-malopolska.org.pl/) | Genealogy and digitized historical telephone/address directories; match street, trade and date, not just family name. |
 | [Zeydele town guides](https://zeydele.com/towns/) | Locality discovery and pointers; independently validate any historical or genealogical assertion. |
 
+<a id="ref-resource-catalog--3-immigration-citizenship-and-united-states-records"></a>
+
 ## 3. Immigration, citizenship and United States records
 
 | Website | What to search / how to use |
@@ -1020,6 +1268,8 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [New York Death Index](https://newyorkdeathindex.com/) | Death-index entries, including name and date; cross-check cemetery, official vital record or obituary. |
 | [Internet Archive](https://archive.org/) | Digital marriage-index scans, historical newspapers and books. Search by year, borough and surname range; inspect image pages, not only OCR. |
 | [Ancestry](https://www.ancestry.com/) | Collection descriptions and indexes (including USHMM partner datasets); may require subscription. Do not pay or bypass restrictions without authorization. |
+
+<a id="ref-resource-catalog--4-israel-cemeteries-burial-and-community-sources"></a>
 
 ## 4. Israel, cemeteries, burial and community sources
 
@@ -1041,6 +1291,8 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [IGRA All Israel Database](https://genealogy.org.il/AID/) / [collection directory](https://genealogy.org.il/list-of-databases-with-descriptions/) | Israeli and Mandatory Palestine immigration, marriage, missing-relatives and other named-person indexes; free registration required for search, and some images require paid membership. Verify collection-specific access and original repository. |
 | [JewishGen KehilaLinks](https://kehilalinks.jewishgen.org/) | Search by town and landsmanshaft/n (hometown societies): burial societies, community records, migration associations, membership and memorial publications. |
 
+<a id="ref-resource-catalog--5-historical-books-local-press-secondary-leads-and-discovery"></a>
+
 ## 5. Historical books, local press, secondary leads and discovery
 
 | Website | What to search / how to use |
@@ -1060,6 +1312,8 @@ For Jewish-specific name patterns, gravestone interpretation, calendar and relig
 | [GEDBAS](https://genealogienetz.de/gedbas/suche) | German genealogical database and contributed pedigrees; inspect the stated sources rather than infer relationships. |
 
 Some original scan URLs use document delivery hosts (e.g. Yad Vashem assets, JDC names assets, public AWS/Flipdocs and ShulCloud file hosting). They are not independent sources. Do not publish temporary signed URLs, full personal record URLs, private inbox links, original files with unclear rights or access tokens. Prefer a stable repository catalog entry and exact public locator.
+
+<a id="ref-resource-catalog--practical-search-sequence"></a>
 
 ## Practical search sequence
 

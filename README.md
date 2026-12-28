@@ -18,7 +18,7 @@ I originally built this to research my own family history, where all the relativ
 
 > Use the attached genealogy research guide as your workflow. Start with the family information I provide. Ask only for missing details that matter, search the relevant archives, verify links between people, preserve citations and uncertainties, and keep a coverage log. Keep my uploaded records private unless I explicitly ask to share them.
 
-Start with one person or question. For example: "My grandmother was born around 1920 in Kraków. I only know her married name. Help me find her parents." The guide works as a conversation attachment, not an automatically installed skill. Actual web research depends on tools available in your chat.
+Start with one person or question. For example: "My grandmother was born around 1920 in Kraków. I only know her married name. Help me find her parents." The guide includes a linked contents list and working links between its embedded references, so the single file is also easy to read on its own. The guide works as a conversation attachment, not an automatically installed skill. Actual web research depends on tools available in your chat.
 
 ### Option 2 — Install it as a ChatGPT plugin
 

@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "genealogy-research",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "description": "Evidence-first historical family research and collaborative lineage verification.",
   "author": {
     "name": "Heshie Brody",
@@ -41,7 +41,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Added local and Jewish press, obituaries and community notices, historic telephone/address directories, Soundex marriage index navigation, street-based census research, labor/occupation archives, and regional census/directory sources."
+        "release_notes": "Fixed standalone guide navigation with a linked contents list, document-scoped section links and working links to optional repository files. The plugin retains its normal reference layout."
       }
     }
   }
