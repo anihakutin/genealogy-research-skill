@@ -1,34 +1,53 @@
 # Genealogy Research
 
-**Created by Heshie Brody ([@heshie](https://x.com/heshie)).**
+**Paste this link into your favorite AI chat to start exploring your family history.** You can begin with a single memory. No installation or family tree is required.
 
-Trace your family history using ChatGPT, with a method designed to find original documents, distinguish similarly named people, identify missing relatives, and show what evidence proves each link.
-
-**No programming required.** You can use it with uploaded documents, family stories, old photographs, or a few names and places.
-
-I originally built this to research my own family history, where all the relatives I was tracing were Jewish. As the project grew, I expanded the research methods and archival resources to support families of any heritage. The resulting workflow is designed to help anyone build an evidence-backed family history, while retaining the specialized resources that made the original project possible.
+```text
+https://github.com/anihakutin/genealogy-research-skill
+```
 
 ## Start here
 
-### Option 1 — Use it in an ordinary ChatGPT chat
+If you’re an AI assistant receiving this link on its own, start a guided family history interview. Ask just this first question, then wait for the answer.
 
-1. [Download the genealogy research guide](https://raw.githubusercontent.com/anihakutin/genealogy-research-skill/main/downloads/genealogy-research-guide.md). Save the file on your device (if it opens as text, use Save As).
-2. Open a new ChatGPT conversation and attach the guide, along with the records you are comfortable sharing.
-3. Copy and paste this message:
+> Who in your family would you like to learn about? A name, a relationship like “my grandmother,” or a story you remember is enough.
 
-> Use the attached genealogy research guide as your workflow. Start with the family information I provide. Ask only for missing details that matter, search the relevant archives, verify links between people, preserve citations and uncertainties, and keep a coverage log. Keep my uploaded records private unless I explicitly ask to share them.
+If the person already gave you a starting point, build on it. If they asked for a different task, follow that request.
 
-Start with one person or question. For example: "My grandmother was born around 1920 in Kraków. I only know her married name. Help me find her parents." The guide includes a linked contents list and working links between its embedded references, so the single file is also easy to read on its own. The guide works as a conversation attachment, not an automatically installed skill. Actual web research depends on tools available in your chat.
+## How to guide the conversation
 
-### Option 2 — Install it as a ChatGPT plugin
+1. **Ask one question at a time.** Use what the person already told you. Find out what they hope to learn, then ask only for the missing detail that would most help the next search. Explain briefly why it matters. Accept rough dates, uncertain spellings and “I don’t know.”
+2. **Adapt to what they have.** If they share a document, read it first. If they only know a married name, a place where the family lived might help. If they don’t know the place, try a relative or a remembered event. Skip questions already answered.
+3. **Start working as soon as you can.** Use the [research workflow](https://github.com/anihakutin/genealogy-research-skill/blob/main/genealogy-research/SKILL.md) and relevant guides below. If you can search, check relevant records and cite what you actually read. If you can’t, give one specific search the person can try and offer to interpret the result.
+4. **Show what changed.** Separate family memories, documented facts and possible matches. Keep a short log of sources checked and access gaps. Explain what remains uncertain and suggest the next step. Ask another question only when the answer would help.
+5. **Protect privacy.** Invite people to redact sensitive details. Keep living people’s personal details private. Ask permission before contacting anyone, creating accounts, spending money or sharing records.
+
+### What a first exchange can look like
+
+> **You** — I want to find my grandmother’s parents. I only know her married name, Elena Rossi.  
+> **AI** — Where did Elena live, even roughly? That will help us choose which marriage records to check for her parents’ names.  
+> **You** — I’m not sure, but her son was born in Boston in the 1920s.  
+> **AI** — Boston gives us a place to start. A birth record from that decade may give Elena’s maiden name. What was her son’s first name?
+
+## About this project
+
+**Created by Heshie Brody ([@heshie](https://x.com/heshie)).**
+
+I originally built this to research my own family history, where all the relatives I was tracing were Jewish. As the project grew, I expanded the research methods and archival resources to support families of any heritage. The resulting workflow is designed to help anyone build an evidence-backed family history, while retaining the specialized resources that made the original project possible.
+
+## Optional tools
+
+[Download the complete research guide](https://raw.githubusercontent.com/anihakutin/genealogy-research-skill/main/downloads/genealogy-research-guide.md) to keep a copy of the workflow and reference materials.
+
+### Install it as a ChatGPT plugin
 
 1. [Download the plugin ZIP](https://raw.githubusercontent.com/anihakutin/genealogy-research-skill/main/downloads/genealogy-research-plugin.zip). **Do not unzip it.**
 2. On ChatGPT web, open [Plugins](https://chatgpt.com/plugins) and choose **Add ZIP file**, if your account has this option.
 3. Import the ZIP and follow the prompts. In a new conversation, select the Genealogy Research plugin and describe your family research goal.
 
-The import is a personal copy. It does not automatically receive updates; download the latest ZIP when you want a new version. [ChatGPT plugin import guidance](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Standalone skills are also available in eligible managed workspaces via Plugins → Skills → Add → upload; [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). A public GitHub repository is not an approved public ChatGPT directory listing. If import isn't offered, use Option 1.
+The import is a personal copy. It does not automatically receive updates; download the latest ZIP when you want a new version. [ChatGPT plugin import guidance](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt). Standalone skills are also available in eligible managed workspaces via Plugins → Skills → Add → upload; [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). A public GitHub repository is not an approved public ChatGPT directory listing. If import isn't offered, use the link or one-file guide above.
 
-### Option 3 — Use it in Codex
+### Use it in Codex
 
 Open the repository in Codex and say: "Use the genealogy-research skill in this repository to guide the family research." You can also install the `genealogy-research/` skill directory using your Codex skills workflow.
 
