@@ -1,6 +1,6 @@
 # Genealogy Research
 
-**Paste this link into your favorite AI chat to start exploring your family history.** You can begin with a single memory. No installation or family tree is required.
+**Paste this link into your favorite AI chat to start exploring your family history.** Start with a single memory. Your AI will ask one question at a time and show you a private family website that grows with each discovery. No installation or existing tree is required.
 
 ```text
 https://github.com/anihakutin/genealogy-research-skill
@@ -22,12 +22,34 @@ If the person already gave you a starting point, build on it. If they asked for 
 4. **Show what changed.** Separate family memories, documented facts and possible matches. Keep a short log of sources checked and access gaps. Explain what remains uncertain and suggest the next step. Ask another question only when the answer would help.
 5. **Protect privacy.** Invite people to redact sensitive details. Keep living people’s personal details private. Ask permission before contacting anyone, creating accounts, spending money or sharing records.
 
+### Build the family website as you go
+
+Start a **private Family Folio website** as soon as the person shares a first relative or story. Make this part of the interview without requiring another prompt. If they already have a family site, continue that project in a private working copy. Respect requests to skip or pause the website.
+
+- **Show the first version right away.** Follow the [Family Folio design blueprint](https://github.com/anihakutin/genealogy-research-skill/blob/main/design/README.md). Start with one profile, even if its only label is “Grandmother.” Show the story in the person’s own words, its source and the open question. Leave unknown details blank. Use only this family’s material.
+- **Update the same site as people emerge.** Keep stable profiles and preserve corrections. Add each supported relationship to the tree, link the evidence from both profiles and label family recollections clearly. Keep possible matches in a separate research view until verified. Add places and dates to the map and timeline as evidence becomes available.
+- **Let the family see each change.** After the first profile and each new person or group of discoveries, render and check the updated page. Show the private preview in chat or link directly to the changed branch. Briefly explain what changed and invite corrections before the next question. For example, “I added Elena’s parents from her marriage record. You can open either profile to see the entry. The other Rossi household is still a possible match.”
+- **Keep the work private.** Use a private preview or a downloadable, self-contained HTML file. If rendering is unavailable, show the current tree in chat and provide the HTML as code. Never invent a preview link. Keep sensitive records and living people’s private details out of the preview. Never put family data in this public repository. Get explicit approval for the content and audience before publishing or sharing.
+
+### Offer Codex setup at the right time
+
+In Codex, after showing the first useful result, check whether `genealogy-research` is already available. If it is, use it. If the skill is missing and installation is supported, ask once at a natural pause, as the only question in that turn.
+
+> Would you like me to install the Genealogy Research skill so you can use this workflow in future Codex chats without pasting the link again?
+
+Only install after a yes. On approval, follow the [Codex instructions below](#use-it-in-codex), verify the skill is available and resume the same interview and website. If the person declines or keeps telling their story, continue without setup. Skip this offer in other AI chats.
+
 ### What a first exchange can look like
 
 > **You** — I want to find my grandmother’s parents. I only know her married name, Elena Rossi.  
+> **AI** — Here’s the first profile in your private tree.  
+>  
+> **Elena Rossi** · Grandmother · Married name from family recollection  
+> **Open question** · Who were Elena’s parents?  
+>  
 > **AI** — Where did Elena live, even roughly? That will help us choose which marriage records to check for her parents’ names.  
 > **You** — I’m not sure, but her son was born in Boston in the 1920s.  
-> **AI** — Boston gives us a place to start. A birth record from that decade may give Elena’s maiden name. What was her son’s first name?
+> **AI** — I added Elena’s son to the tree and marked Boston in the 1920s as a family recollection. A birth record from that decade may give Elena’s maiden name. What was her son’s first name?
 
 ## About this project
 
@@ -49,7 +71,16 @@ The import is a personal copy. It does not automatically receive updates; downlo
 
 ### Use it in Codex
 
-Open the repository in Codex and say: "Use the genealogy-research skill in this repository to guide the family research." You can also install the `genealogy-research/` skill directory using your Codex skills workflow.
+For a single session, the repository link is enough. Installing the skill makes the research instructions, reference guides and tools available across projects in your local Codex setup. Save your private research files and website separately so you can reopen them later.
+
+To install directly, send this to Codex:
+
+```text
+Use $skill-installer to install https://github.com/anihakutin/genealogy-research-skill/tree/main/genealogy-research
+Verify that genealogy-research is available. Then follow https://github.com/anihakutin/genealogy-research-skill to guide my interview and build my private family website as we go.
+```
+
+If the new skill doesn’t appear, restart Codex. To resume, open your private family project and ask Codex to “Use $genealogy-research to continue my research and update my private Family Folio preview.” [OpenAI’s Codex skills documentation](https://developers.openai.com/codex/skills/)
 
 ## What the skill does
 
@@ -103,7 +134,7 @@ The [Jewish research guide](genealogy-research/references/jewish-genealogy.md) e
 
 **[Explore the live Family Folio site](https://family-folio-83e74.heshiebee.chatgpt.site).** It is the real design inspiration. The screenshots below are from the included fictional design demo, not copied family records.
 
-After your research is ready, [open the design blueprint](design/README.md), copy the prompt at the top and send it to ChatGPT or Codex with your own approved data. It describes the fan chart, sibling colors, profile sheets, document gallery, mobile navigation, combined map and timeline, chronological narrative and URL sharing. Design tokens and a standalone illustrative HTML demo are provided.
+The AI starts with the first profile and uses the [design blueprint](design/README.md) to expand the site as your tree grows. The blueprint’s standalone prompt is optional for people who already have research to import.
 
 ### Example screens
 
