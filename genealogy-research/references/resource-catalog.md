@@ -2,6 +2,8 @@
 
 A practical directory based on the repositories, catalogs, indexes and source leads exercised during a multibranch Central/Eastern European Jewish family-history research project. These are general-purpose entry points, not a family's personal records. Some yielded original records, some indexes or historical context, and some were promising but inaccessible or returned no match. Do not imply that every site was exhaustively searched or that every listed result was validated. Availability, record rights, search scope, and fees change: verify the current service before use.
 
+For targeted searches, see [collection links by research question](collection-links.md), including cemetery surveys, passenger lists, notarial books and refugee files.
+
 For broader country-by-country coverage, including US federal/state archives, the Russian Empire, Europe, Canada, Latin America, Oceania and selected Asian and African sources, consult [international archival coverage](international-archives.md). For difficult searches and migration bridges, consult [advanced discovery](advanced-discovery.md).
 
 For Jewish and other community newspapers, telephone/address directories, marriage-index scans, street-based census searches and union records, see the [newspapers and directories guide](newspapers-and-directories.md).

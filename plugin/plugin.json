@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "genealogy-research",
-  "version": "1.6.2",
+  "version": "1.6.3",
   "description": "Evidence-first historical family research and collaborative lineage verification.",
   "author": {
     "name": "Heshie Brody",
