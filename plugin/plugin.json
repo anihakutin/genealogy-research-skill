@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "genealogy-research",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "description": "Evidence-first historical family research and collaborative lineage verification.",
   "author": {
     "name": "Heshie Brody",
@@ -41,7 +41,7 @@
         ]
       },
       "publication": {
-        "release_notes": "Refined U.S. Alien File and AR-2 research, Slovak census access, Polish Soviet repression indexes, and scholarly citation-to-archive research. Preserves standalone guide navigation."
+        "release_notes": "Follow later civil-register annotations to original acts, account for missing post-digitization notes, and distinguish archive intake, registered queues, quotations, and verified results. Adds official Paris, Gdańsk and Kalisz archival guidance; retains expanded collection directory and standalone guide."
       }
     }
   }
